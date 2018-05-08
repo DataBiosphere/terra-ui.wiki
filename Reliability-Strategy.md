@@ -1,4 +1,3 @@
-# Saturn UI Reliability Strategy
 David Mohs  
 April 9, 2018  
 Updated May 7, 2018
