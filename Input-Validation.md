@@ -27,7 +27,7 @@ Con:
         - Presumes max of 1 error at a time
 
 ### Tooltip
-Pro: 
+Pro:
 
 - Doesn't move content
 - Can be made visible when input has focus and hidden when not relevant
@@ -50,7 +50,9 @@ Modifiers for any option:
 
 ### On focus lost
 
-- This counts on ease of shift-tab, a shortcut that (anecdotally) a lot of people don't know about
+- Disrupts the user's flow, since validation occurs only after the user has indicated they are done with the field.
+  - Unless the user knows about the shift-tab shortcut
+- Focus is also lost when the window loses focus, such as when a user switches to Slack to answer a direct message.
 
 ### On submit
 
@@ -65,3 +67,12 @@ Modifiers for any option:
     - Can be very visually busy/distracting
 - Mark valid only
     - No indication that inputs are invalid if they all are
+
+## Chosen Strategy
+### Timing
+
+We will validate input while the user types after some time delay in an attempt to wait until the user has paused typing. We will also validate the input immediately when the input loses focus.
+
+### Marking
+
+We will show an error message below the input in a space reserved for this purpose. We will ensure the error message does not cause the elements below to move down.
