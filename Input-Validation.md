@@ -1,5 +1,3 @@
-# Input Validation Philosophy and Strategy
-
 Recommended reading:
 
 - https://uxdesign.cc/forms-need-validation-2ecbccbacea1
