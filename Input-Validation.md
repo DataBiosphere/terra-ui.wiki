@@ -13,6 +13,8 @@ Interrupting flow is annoying. We should try to give users validation informatio
 
 Whenever moving elements on the page or changing the user's focused element, we should use animations to avoid losing context.
 
+We should consider automatically stripping trailing whitespace.
+
 ## Position Options
 ### Below the input
 Pro:
