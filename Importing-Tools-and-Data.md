@@ -1,4 +1,4 @@
-The [Saturn UI](https://bvdp-saturn-prod.appspot.com/) provides interfaces for importing tools (e.g., WDL-based workflows) and data (e.g., samples and metadata) into a project. The purpose of these interfaces is to allow tool and data repositories to allow exporting into this system without having to build a UI flow for doing so. Instead, each repository can simply re-use the UI created explicitly for this purpose within the Saturn UI.
+The [Saturn UI](https://bvdp-saturn-prod.appspot.com/) provides interfaces for importing tools (e.g., WDL-based workflows) and data (e.g., samples and metadata) into a project. The purpose of these interfaces is to allow tool and data repositories to export into this system without having to build a UI flow for doing so. Instead, each repository can simply re-use the UI created explicitly for this purpose within Saturn.
 
 ## Importing a Tool
 
