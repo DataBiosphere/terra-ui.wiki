@@ -1,1 +1,1 @@
-Saturn UI Wiki. [Dev is here](https://bvdp-saturn-dev.appspot.com) and [prod is here](https://bvdp-saturn-prod.appspot.com).
+Saturn UI Wiki.
