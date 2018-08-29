@@ -54,4 +54,10 @@ Part 2: More detail
 * Give the user more background about what went wrong and if there is something they can do better or differently
   * Ex: _This JSON file is not formatted correctly._
 
-**_When in doubt, ask Brad!_**
+### Labels
+Omit colons after labels, they shouldn't be necessary
+
+## Helpful resources
+* [Google's Material writing guidelines](https://material.io/design/communication/writing.html#principles)
+
+**_And when in doubt, ask Brad!_**
