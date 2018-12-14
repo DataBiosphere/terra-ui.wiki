@@ -24,7 +24,11 @@ Notes:
 
     * **Tip**: Make sure you stop FiaB before shutting down the host
 
-* The only pre-populated data is a set of registered test users. See [The Testerson Family and the Order of the QA](https://broadinstitute.atlassian.net/wiki/spaces/GAWB/pages/115259774/The+Testerson+Family+and+the+Order+of+the+QA) for a list of users. The password can be retrieved using `vault read secret/dsde/firecloud/dev/common/users`.
+* The only pre-populated data is a set of registered test users. See [The Testerson Family and the Order of the QA](https://broadinstitute.atlassian.net/wiki/spaces/GAWB/pages/115259774/The+Testerson+Family+and+the+Order+of+the+QA) for a list of users. The password can be retrieved using:
+
+        vault read secret/dsde/firecloud/dev/common/users
+
+    You can also register any account that you would usually register in FireCloud dev.
 
 * You will need to create a billing project and any workspaces you need for testing.
 
