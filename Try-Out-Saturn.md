@@ -1,1 +1,1 @@
-Saturn is under-development. If you are interested in contributing feedback as part of our user panel, please email saturn-dev@broadinstitute.org
+Saturn is under-development. If you are interested in contributing feedback as part of our user panel, please email info@terra.bio
