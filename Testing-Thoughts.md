@@ -28,3 +28,6 @@
             * waiting
                 * avoid arbitrary timeouts whenever possible, wait for element to appear or disappear
                 * when not possible, fix the app so it is.
+
+
+###### From Brett and Isaac meeting on 3/14/19 (pi day!)
