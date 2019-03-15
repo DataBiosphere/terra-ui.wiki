@@ -21,7 +21,7 @@
             * e.g. list of cards and want to open the menu for a specific one:
                 * desired description to test: within card that contains text “x”, click the menu icon (css selectors + jest selectors)
         * concerns:
-            * if you change text the text will break
+            * if you change text the test will break
                 * it should, this is when the test should be updated 
                 * not expected to happen often
                 * false positives from this are more useful than false negatives from using `data-` prop abstraction
