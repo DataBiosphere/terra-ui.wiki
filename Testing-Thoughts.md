@@ -1,11 +1,12 @@
 * purpose: information signalling/monitoring
 * should not be able to block a merge or deploy programatically by failing
-* should be in its own repo
-    * clear it’s Terra test, not Terra UI test
+* ~~should be in its own repo~~ _should be in same repo_
+    * _for the time being, copy things if reusing for other service rather than centralize, e.g. Job Manager_
+    * ~~clear it’s Terra test, not Terra UI test~~
     * Saturn team should own it, QA should feel ownership as well
-    * `npm install -D github:DataBiosphere/terra-test#commit-ish` 
-        * `npm ln ../terra-test` for local dev
-    * separately delivered
+    * ~~`npm install -D github:DataBiosphere/terra-test#commit-ish`~~
+        * ~~`npm ln ../terra-test` for local dev~~
+    * ~~separately delivered~~
 * `data-test-id` not ideal
     * moves further from realistic testing
         * users aren’t using that prop, they’re reading text
@@ -31,3 +32,4 @@
 
 
 ###### From Brett and Isaac meeting on 3/14/19 (pi day!)
+###### Edited after Brett/Isaac/Nicole 3/15/19
