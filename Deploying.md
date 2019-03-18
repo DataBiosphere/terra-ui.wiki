@@ -16,3 +16,5 @@ This process is documented [here](https://github.com/DataBiosphere/saturn-ui-pro
     $ npm run build
     $ gcloud app deploy --project=bvdp-saturn-prod --promote --quiet
     ```
+3. If you don't have permission for either of these steps, find someone who does.
+    * Seek out someone from @DataBiosphere/broadadmin or @DataBiosphere/terra-devs
