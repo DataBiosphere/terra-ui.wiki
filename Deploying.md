@@ -7,3 +7,12 @@ These deploy processes are documented [here](https://github.com/DataBiosphere/sa
 #### Prod
 Prod is deployed every weekday morning, by finding the artifact in Circle from the most recent Dev deploy.  
 This process is documented [here](https://github.com/DataBiosphere/saturn-ui-prod-deploy/blob/master/.circleci/config.yml).
+
+### Manual deploys (prod)
+1. Try going to [the circle page for the deploy repo](https://circleci.com/gh/DataBiosphere/saturn-ui-prod-deploy/tree/master), clicking the latest deploy job, and hitting "Rerun workflow" in the top right.
+2. If that doesn't work (Circle is down, etc), follow the deploy steps from the config files linked above:
+    ```bash
+    $ npm install
+    $ npm run build
+    $ gcloud app deploy --project=bvdp-saturn-prod --promote --quiet
+    ```
