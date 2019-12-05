@@ -29,6 +29,7 @@
             * waiting
                 * avoid arbitrary timeouts whenever possible, wait for element to appear or disappear
                 * when not possible, fix the app so it is.
+* should go and click things on external sites, overriding return URL's when necessary **(12/5/19)**
 
 
 ###### From Brett and Isaac meeting on 3/14/19 (pi day!)
