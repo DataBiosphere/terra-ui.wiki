@@ -133,7 +133,7 @@ We would like our contributors to understand the principles behind our code base
     * We prefer slowing down and iterating several times on a PR to ensure the code is right and in line with our standards rather than quickly pushing code through
     * We emphasize a high level of code quality in our codebase to prevent technical debt and keep the application easy to develop
     * We encourage comments and discussion in PR's to release high quality, understandable code
-    * To merge the code with our dev branch, at least 1 PR approval from a member of the Saturn team is needed
+    * **To merge the code with our dev branch, at least 1 PR approval from a member of the Saturn team is needed**
 
 5. Do not be afraid to change existing code to make it easier to work with
     * If you find yourself trying to work around existing code think about what improvements could be 
