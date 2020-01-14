@@ -145,3 +145,6 @@ We would like our contributors to understand the principles behind our code base
     * **Once code is merged to dev, it is considered production ready and deployable**
     * We release every weekday. Once you have merged your code it will be live in production around 10:00AM
     * A frequent release cycle helps us to keep our deployment process simple which allows us to rapidly fix issues as they arise
+
+# Other Resources 
+[Simple Made Easy - Rich Hickey](https://www.infoq.com/presentations/Simple-Made-Easy/)
