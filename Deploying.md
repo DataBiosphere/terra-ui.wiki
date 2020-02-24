@@ -12,8 +12,8 @@ This process is documented [here](https://github.com/DataBiosphere/saturn-ui-pro
 1. Try going to [the circle page for the deploy repo](https://circleci.com/gh/DataBiosphere/saturn-ui-prod-deploy/tree/master), clicking the latest deploy job, and hitting "Rerun workflow" in the top right.
 2. If that doesn't work (Circle is down, etc), follow the deploy steps from the config files linked above:
     ```bash
-    $ npm install
-    $ npm run build
+    $ yarn install
+    $ yarn build
     $ gcloud app deploy --project=bvdp-saturn-prod --promote --quiet
     ```
 3. If you don't have permission for either of these steps, find someone who does.
