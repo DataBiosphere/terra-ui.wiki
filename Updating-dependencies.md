@@ -15,6 +15,7 @@ _This needs to be done twice, once at the root of the repo and once in integrati
 ***
 
 ## Special case packages
+*These are all in the root package.json; the integration-tests package is free of special cases.*
 
 * react, react-dom, react-test-renderer
   * These need to be the same version. For react-dom, however, we use a [version that adds hot reload](https://www.npmjs.com/package/@hot-loader/react-dom), which isn't updated as frequently, so that limits us. At some point in the future, [react-refresh](https://github.com/esetnik/customize-cra-react-refresh) will be available as a rewire plugin to use instead (and someday hopefully will be built in to react-scripts), so we won't have this limitation anymore, hopefully.
