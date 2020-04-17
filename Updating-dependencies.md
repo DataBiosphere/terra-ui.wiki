@@ -10,6 +10,8 @@ _This needs to be done twice, once at the root of the repo and once in integrati
 
 4. Run `yarn upgrade-interactive --latest` and select the packages you've identified to upgrade. The `--latest` flag causes yarn to upgrade the version specified in the package.json, not just in the lockfile, which is useful as an easy source of record. However, it also causes yarn to upgrade directly to the latest version and ignore the version range specified in the package.json, so if you don't want to go all the way to latest, it's easier to just edit the package.json directly and then run `yarn install`.
 
+5. `npx yarn-deduplicate; yarn install` will simplify the sub-dependency tree to use the latest version of a package that satisfies all of their version range requirements, rather than keeping any number of old versions around. This is unlikely to introduce a problem in itself, although it's possible. It's purpose is to keep our sub-dependency tree as clean (and small) as reasonably possible.
+
 5. **TEST TEST TEST**. Manually and integration. If the changes for a given package are just minor bugfixes, you generally won't have problems, but sometimes issues sneak through and introduce new bugs, so we should always verify.
 
 ***
