@@ -9,7 +9,8 @@ Prod is deployed every weekday morning, by finding the artifact in Circle from t
 This process is documented [here](https://github.com/DataBiosphere/saturn-ui-prod-deploy/blob/master/.circleci/config.yml).
 
 ### Preventing scheduled deploys (prod)
-Go to [the environment variables page in Circle for the prod deploy repo](https://circleci.com/gh/DataBiosphere/saturn-ui-prod-deploy/edit#env-vars) and create a variable called `PREVENT_DEPLOY` with the value `true`. As long as this variable exists with that value, scheduled prod deploys will not happen.
+1. Go to [the environment variables page in Circle for the prod deploy repo](https://circleci.com/gh/DataBiosphere/saturn-ui-prod-deploy/edit#env-vars) and create a variable called `PREVENT_DEPLOY` with the value `true`. As long as this variable exists with that value, scheduled prod deploys will not happen.
+2. Create a ticket on the Terra-UI Sprint board titled "re-enable prod deploys" so that we are tracking that someone needs to turn prod back on by deleting the `PREVENT_DEPLOY` variable.
 
 ### Manual deploys (prod)
 1. Try going to [the circle page for the deploy repo](https://circleci.com/gh/DataBiosphere/saturn-ui-prod-deploy/tree/master), clicking the latest deploy job, and hitting "Rerun workflow" in the top right.
