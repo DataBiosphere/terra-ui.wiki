@@ -16,6 +16,8 @@
 
 6. Before you merge, make sure there isn't a workshop ongoing or a similar release protection window.
 
+_**This needs to be done twice, once at the root of the repo and once in integration-tests.**_
+
 ***
 
 ## Special case packages
