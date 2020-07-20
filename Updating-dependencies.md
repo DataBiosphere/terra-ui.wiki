@@ -1,6 +1,6 @@
 ## Here's what to do when preparing a dep update PR.
 
-_This needs to be done twice, once at the root of the repo and once in integration-tests._
+**_This needs to be done twice, once at the root of the repo and once in integration-tests._**
 
 1. Run `yarn outdated` to get a list of dependencies with updates.
 
