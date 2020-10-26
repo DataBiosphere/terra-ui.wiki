@@ -13,7 +13,7 @@ This process is documented [here](https://github.com/DataBiosphere/saturn-ui-pro
 2. Create a ticket on the Terra-UI Sprint board titled "re-enable prod deploys" so that we are tracking that someone needs to turn prod back on by deleting the `PREVENT_DEPLOY` variable.
 
 ### Manual deploys (prod)
-1. Try going to [the circle page for the deploy repo](https://circleci.com/gh/DataBiosphere/saturn-ui-prod-deploy/tree/master), clicking the latest deploy job, and hitting "Rerun workflow" in the top right.
+1. Try going to [the circle page for the deploy repo](https://app.circleci.com/pipelines/github/DataBiosphere/saturn-ui-prod-deploy?branch=dev), clicking the latest deploy job, and hitting "Rerun workflow" in the top right.
 2. If that doesn't work (Circle is down, etc), follow the deploy steps from the config files linked above:
     ```bash
     $ yarn install
