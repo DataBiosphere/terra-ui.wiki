@@ -1,4 +1,4 @@
-# Intro to UI development
+# Preamble 
 
 This document has a lot of key words, and is not necessarily written to be digested alone, but with an accompanying presentation. That being said, there are a lot of concepts that come with web development, and knowledge of their existence + independent investigation will undoubtably prove valuable in terms of personal web development growth.  
 
