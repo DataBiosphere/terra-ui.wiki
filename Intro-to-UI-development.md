@@ -10,9 +10,9 @@ This document has a lot of key words, and is not necessarily written to be diges
 * Intro to EcmaScript https://en.wikipedia.org/wiki/ECMAScript
   * Babel, transpilation, and webpack
   * Functions are first class
+  * A word about objects https://www.w3schools.com/js/js_object_definition.asp
 * ES5+
   * Classes (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes - functions with sugar)
-  * A word about objects https://www.w3schools.com/js/js_object_definition.asp
 * ES9
   * Spread operator (`..var`)
   * destructuring, i.e `const { namespace, onSuccess, currentCluster } = this.props`
