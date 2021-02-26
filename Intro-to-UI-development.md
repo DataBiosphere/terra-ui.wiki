@@ -8,7 +8,6 @@ This document has a lot of key words, and is not necessarily written to be diges
 * Client-side vs Server-side 
   * Where does JavaScript run?
 * Intro to EcmaScript https://en.wikipedia.org/wiki/ECMAScript
-  * Babel, transpilation, and webpack
   * Functions are first class
   * A word about objects https://www.w3schools.com/js/js_object_definition.asp
 * ES5+
@@ -20,7 +19,8 @@ This document has a lot of key words, and is not necessarily written to be diges
 * HTML, CSS, JavaScript 
   * https://www.w3schools.com/howto/howto_js_slideshow.asp
   * The bread and butter of early-day web development. Provides separation of responsibilities, but still brittle and hard to re-use...
-
+* Productionalization
+  * Babel, transpilation, and webpack (uglification and minification too!)
 # Web frameworks
 * Angular, Vue, React, Aurelia, Ember, etc
 * Frameworks allow re-useable components!!
