@@ -1,6 +1,10 @@
 ### Terra UI Integration Tests use GCP Service Accounts
 
-These service accounts accumulate as tests are run and can run up against quotas set up in GCP.  This can be remedied by [manually cleaning up SAs](#how-to-manually-clean-up-service-accounts) and/or [requesting a quota increase](#how-to-request-a-quota-increase-for-service-accounts).
+These service accounts accumulate as tests are run and can run up against quotas set up in GCP. This can result in integration test failures where the screenshot looks like this:
+
+[[images/run-notebook-failure.png]]
+
+This can be remedied by [manually cleaning up SAs](#how-to-manually-clean-up-service-accounts) and/or [requesting a quota increase](#how-to-request-a-quota-increase-for-service-accounts).
 
 #### Prerequisite
  - a `@test.firecloud.org` account that has gmail enabled
