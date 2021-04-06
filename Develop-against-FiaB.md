@@ -1,5 +1,7 @@
 With some caveats, it is possible to run the Terra UI against FiaB.
 
+1. Make sure you're on the Broad VPN (vpn.broadinstitute.org) as some of the links below are behind the Broad firewall.
+
 1. Create a FiaB host if you don't already have one.
 
     1. To check, visit https://console.cloud.google.com/compute/instances?project=broad-dsde-dev and filter by your slack username. This will also tell you whether or not it's running.
