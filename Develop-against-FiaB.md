@@ -1,6 +1,6 @@
 With some caveats, it is possible to run the Terra UI against FiaB.
 
-1. Make sure you're on the Broad VPN (vpn.broadinstitute.org) as some of the links below are behind the Broad firewall.
+1. Make sure you're on the Broad VPN (`vpn.broadinstitute.org`) as some of the links below are behind the Broad firewall.
 
 1. Create a FiaB host if you don't already have one.
 
