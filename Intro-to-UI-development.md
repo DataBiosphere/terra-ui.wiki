@@ -45,6 +45,7 @@ This document has a lot of key words, and is not necessarily written to be diges
   * Source tab, Breakpoints!
   * Console tab, aka REPL
   * Network tab and Curl 
+  * pointing the UI to your fiab
 
 ## Miscellaneous (outdated) topics (that may come up in your web adventures)
 * XML HTTP Requests
