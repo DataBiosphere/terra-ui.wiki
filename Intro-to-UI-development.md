@@ -46,6 +46,7 @@ This document has a lot of key words, and is not necessarily written to be diges
   * Console tab, aka REPL
   * Network tab and Curl 
 * pointing the UI to your fiab
+* The web ha great documentation! (w3schools, mozilla, react docs, etc)
 
 ## Miscellaneous (outdated) topics (that may come up in your web adventures)
 * XML HTTP Requests
