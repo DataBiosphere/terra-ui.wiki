@@ -37,7 +37,7 @@ This document has a lot of key words, and is not necessarily written to be diges
 
 # Libraries/Concepts we use
 * Lodash (FP https://lodash.com/)
-* Hooks (https://reactjs.org/docs/hooks-overview.html)
+* Functional Components/Hooks (https://reactjs.org/docs/hooks-overview.html)
 * Await/async keywords (https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
 
 # Development tips and tricks
