@@ -1,12 +1,7 @@
-This is the official record of which team is responsible for handling security and general maintenance requests for the Terra UI codebase. When the quarter rolls over, please update the current quarter, and rotate in the next team (moving the current one back to the bottom).
+This is the official record of which team is responsible for handling security and general maintenance requests for the Terra UI codebase. 
+[note, this section is linked to from the [Application Vulnerability Management - Process Improvement Proposal](https://docs.google.com/document/d/15wu7AZimo66Av70tB-E0CtHLlsBs2d31zEwoPPuaww8/edit?ts=601d8eaa#heading=h.rvrv1xx2mbyy)]
 
-## Current quarter
-Q2 2021
-
-## Current team
-App Services
-
-## Next in rotation:
-* Cloud Integrations
-* Interactive Analysis
-* Batch Analysis
+* Q1 - Batch: Workflows
+* Q2 - App Services
+* Q3 - Cloud Integrations
+* Q4 - Interactive Analysis
