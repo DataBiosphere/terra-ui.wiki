@@ -1,6 +1,14 @@
-This is the official record of which team is responsible for handling security and general maintenance requests for the Terra UI codebase. 
-[note, this section is linked to from the [Application Vulnerability Management - Process Improvement Proposal](https://docs.google.com/document/d/15wu7AZimo66Av70tB-E0CtHLlsBs2d31zEwoPPuaww8/edit?ts=601d8eaa#heading=h.rvrv1xx2mbyy)]
+[note, this is linked to from the [Application Vulnerability Management - Process Improvement Proposal](https://docs.google.com/document/d/15wu7AZimo66Av70tB-E0CtHLlsBs2d31zEwoPPuaww8/edit?ts=601d8eaa#heading=h.rvrv1xx2mbyy)]
 
+We rotate the responsibility for handling maintenance for the Terra UI codebase amongst teams. 
+Maintenance responsibilities includes:
+* handling security updates
+* general maintenance requests that are not tied to a specific project
+* triaging automated tests
+* * they are responsible for looking at test failures and assigning them appropriately
+* * If the failure is flaky due to shared resources (including the testing infrastructure) the maintenance team would take ownership of the fix
+
+Rotation:
 * Q1 - Batch: Workflows
 * Q2 - App Services
 * Q3 - Cloud Integrations
