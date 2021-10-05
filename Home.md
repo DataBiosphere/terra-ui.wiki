@@ -1,1 +1,1 @@
-Select a page from the list.
+Select a page from the sidebar.
