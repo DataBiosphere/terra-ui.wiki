@@ -8,7 +8,7 @@
 
 5. The target url value listed under `Services to deploy` is the one you're looking for.
 It will look something like `https://pr-0-dot-bvdp-saturn-dev.appspot.com`.
-These are all backed by dev, so you should use a non-prod account to log in.
+These are all backed by `dev`, so you should use a non-prod account to log in.
 
 ### N.B.
 1. Occasionally there won’t be a target URL, even though the deploy step appears to have completed. This is because the latest commit was pushed _before_ the PR was actually opened on GitHub. Clicking `Rebuild` in the upper right corner of the Circle CI page should cause the deploy to happen.
