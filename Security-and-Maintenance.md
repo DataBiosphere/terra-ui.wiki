@@ -23,4 +23,4 @@ Every three months, the service account key used by CircleCI to deploy Terra UI 
 * Select `Create new key`.
 * Make sure `JSON` is selected as key type, and click on `CREATE`.
 * Make sure the `.json` file was downloaded onto your computer.
-* Create a new browser tab, and go to [CircleCI's Environment Variables page](https://app.circleci.com/settings/project/github/DataBiosphere/saturn-ui-prod-deploy/environment-variables?return-to=https%3A%2F%2Fapp.circleci.com%2Fpipelines%2Fgithub%2FDataBiosphere%2Fsaturn-ui-prod-deploy%2F579%2Fworkflows%2Fbb673b74-e9c6-4b7d-a659-c3c03ff35537%2Fjobs%2F2134).
+* Create a new browser tab, and go to CircleCI's [Environment Variables page](https://app.circleci.com/settings/project/github/DataBiosphere/saturn-ui-prod-deploy/environment-variables?return-to=https%3A%2F%2Fapp.circleci.com%2Fpipelines%2Fgithub%2FDataBiosphere%2Fsaturn-ui-prod-deploy%2F579%2Fworkflows%2Fbb673b74-e9c6-4b7d-a659-c3c03ff35537%2Fjobs%2F2134).
