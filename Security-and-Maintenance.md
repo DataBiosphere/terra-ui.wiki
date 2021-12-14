@@ -4,9 +4,9 @@
 We rotate the responsibility for handling maintenance for the Terra UI codebase amongst teams. 
 
 ## Responsibilities
-* handling security updates
-* general maintenance requests that are not tied to a specific project
-* triaging automated tests
+* Handling security updates
+* General maintenance requests that are not tied to a specific project
+* Triaging integration test failures
   * The maintaining team is responsible for looking at test failures and assigning them appropriately.
   * If the failure is flaky due to shared resources (including the testing infrastructure) the maintaining team would take ownership of the fix.
 
