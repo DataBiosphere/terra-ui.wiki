@@ -4,7 +4,13 @@
 We rotate the responsibility for handling maintenance for the Terra UI codebase amongst teams. 
 
 ## Responsibilities
-* Handling security updates
+* Handling security updates. Recommended steps:
+  * If the library is one of our direct dependencies, update the version in `package.json` and generate an updated `yarn.lock` file as detailed below.
+  * If the library is a transitive dependency, delete entries in `yarn.lock` files that reference the library with the security update (note that we have 2 `yarn.lock` files).
+  * Run `yarn install` to generate the new content in `yarn.lock`. Verify the library versions satisfy the security update.
+  * Run `yarn dedupe` to remove duplicated content from the `yarn.lock` file.
+  * Create a PR with the modified `yarn.lock` file(s).
+  * Bonus: update our direct dependencies (`package.json` files) that introduce the transitive dependency to their most recent versions.
 * General maintenance requests that are not tied to a specific project
 * Triaging integration test failures
   * The maintaining team is responsible for looking at test failures and assigning them appropriately.
