@@ -4,13 +4,7 @@
 We rotate the responsibility for handling maintenance for the Terra UI codebase amongst teams. 
 
 ## Responsibilities
-* Handling security updates. Recommended steps:
-  * If the library is one of our direct dependencies, update the version in `package.json` and generate an updated `yarn.lock` file as detailed below.
-  * If the library is a transitive dependency, delete entries in `yarn.lock` files that reference the library with the security update (note that we have 2 `yarn.lock` files).
-  * Run `yarn install` to generate the new content in `yarn.lock`. Verify the library versions satisfy the security update.
-  * Run `yarn dedupe` to remove duplicated content from the `yarn.lock` file.
-  * Create a PR with the modified `yarn.lock` file(s).
-  * Bonus: update our direct dependencies (`package.json` files) that introduce the transitive dependency to their most recent versions.
+* Handling security updates. See [[Dependabot Security Updates]] below.
 * General maintenance requests that are not tied to a specific project
 * Triaging integration test failures
   * The maintaining team is responsible for looking at test failures and assigning them appropriately.
@@ -39,5 +33,23 @@ Every three months, the service account key used by CircleCI to deploy Terra UI 
 * To be sure, rerun the prod deploy job and verify that everything still works.
 * Set a Slack reminder on `#terra-ui` channel for the next maintaining team by typing something like `/remind :alert_red_light: Reminder to rotate the service account key for prod deploys by following these instructions at 9:00 Thursday, March 10th, 2022`.
 * Consider adding the new `.json` key file (that you downloaded at the beginning) to `Vault` (e.g. `vault write secret/dsp/service-accts/bvdp-saturn-prod-sa-2021-12-14.json @/Users/kyuksel/Downloads/bvdp-saturn-prod-sa-2021-12-14.json`).
+
+# Dependabot Security Updates
+In order to see Dependabot alerts, your account must be added by a maintainer to the list of people who get notified. 
+
+A lot of the Dependabot alerts can be safely dismissed. These are all valid reasons for dismissing the alerts:
+* The alert is in our integration-test `yarn.lock` file. These are dependencies for running our integration tests, so none of this code is exposed to users.
+* The alert is for a library version that is only used by development tools, and thus not exposed to users. To figure this out, use `yarn why -R LIBRARY_NAME`.
+* The alert is for a library version that is only used in the packaging of our code (for example, packaging CSS). To figure this out, use `yarn why -R LIBRARY_NAME`.
+* The alert is for a library version required by our pinned version of `react-scripts`. Unfortunately we cannot upgrade `react-scripts` at this time due to the fact that the newer major version breaks things.
+* The alert is incorrect. By examining the `yarn.lock` file and using `yarn why LIBRARY_NAME` it is clear that we actually don't use the library version that the alert is warning about.
+
+If the library version does need to be upgraded because it is exposed to users in Terra's UI, these are the recommended steps:
+  * If the library is one of our direct dependencies, update the version in `package.json` and generate an updated `yarn.lock` file as detailed below.
+  * If the library is a transitive dependency, delete entries in `yarn.lock` files that reference the library with the security update (note that we have 2 `yarn.lock` files).
+  * Run `yarn install` to generate the new content in `yarn.lock`. Verify the library versions satisfy the security update.
+  * Run `yarn dedupe` to remove duplicated content from the `yarn.lock` file.
+  * Create a PR with the modified `yarn.lock` file(s).
+  * Bonus: update our direct dependencies (`package.json` files) that introduce the transitive dependency to their most recent versions.
 
 # Adding PR Sites
