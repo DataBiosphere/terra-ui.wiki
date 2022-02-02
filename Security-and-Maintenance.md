@@ -4,7 +4,7 @@
 We rotate the responsibility for handling maintenance for the Terra UI codebase amongst teams. 
 
 ## Responsibilities
-* Handling security updates. See Dependabot Security Updates below.
+* Handling security updates. See [Dependabot Security Updates](https://github.com/DataBiosphere/terra-ui/wiki/Security-and-Maintenance#dependabot-security-updates) below.
 * General maintenance requests that are not tied to a specific project
 * Triaging integration test failures
   * The maintaining team is responsible for looking at test failures and assigning them appropriately.
