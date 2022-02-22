@@ -12,8 +12,8 @@ We rotate the responsibility for handling maintenance for the Terra UI codebase 
 
 ## Schedule
 * Q1: Batch - Workflows
-* Q2: App Services
-* Q3: Cloud Integrations
+* Q2: Cloud Integrations
+* Q3: Workspaces
 * Q4: Interactive Analysis
 
 # Service Account Key Rotation
