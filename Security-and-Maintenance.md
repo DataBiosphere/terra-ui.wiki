@@ -52,4 +52,10 @@ If the library version does need to be upgraded because it is exposed to users i
   * Create a PR with the modified `yarn.lock` file(s).
   * Bonus: update our direct dependencies (`package.json` files) that introduce the transitive dependency to their most recent versions.
 
+Compliance timeframe for addressing security alerts:
+  * Critical: 14 days from discovery
+  * High: 30 days from discovery
+  * Moderate: 90 days from discovery
+  * Low: 180 days from discovery
+
 # Adding PR Sites
