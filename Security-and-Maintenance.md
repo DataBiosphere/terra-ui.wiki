@@ -18,11 +18,17 @@ We rotate the responsibility for handling maintenance for the Terra UI codebase 
 
 # Service Account Key Rotation
 Every three months, the service account key used by CircleCI to deploy Terra UI to `prod` needs to be rotated for security purposes, by the maintaining team. The steps below describe the process:
+
+## Create new key in Google Cloud Console
+
 * Having logged in with your `@firecloud.org` account, go to Google Cloud Console's [CircleCI Service Account Keys page](https://console.cloud.google.com/iam-admin/serviceaccounts/details/114370214435665611415/keys?project=bvdp-saturn-prod) of the `IAM & Admin` section for project `BVDP Saturn Prod`. If you receive a permissions error, ask on `#terra-ui` Slack channel to be granted `Editor` role on Google project `BVDP Saturn Prod`.
 * Click on the `ADD KEY` button.
 * Select `Create new key`.
 * Make sure `JSON` is selected as key type, and click on `CREATE`.
 * Make sure the `.json` file was downloaded onto your computer.
+
+## Update Circle CI's GCP_SA_KEY environment Variable
+
 * Create a new browser tab, and go to CircleCI's [Environment Variables page](https://app.circleci.com/settings/project/github/DataBiosphere/saturn-ui-prod-deploy/environment-variables?return-to=https%3A%2F%2Fapp.circleci.com%2Fpipelines%2Fgithub%2FDataBiosphere%2Fsaturn-ui-prod-deploy%2F579%2Fworkflows%2Fbb673b74-e9c6-4b7d-a659-c3c03ff35537%2Fjobs%2F2134). If you can't view this page, ask on `#terra-ui` Slack channel to be added to GitHub team [SaturnDeployers](https://github.com/orgs/DataBiosphere/teams/saturndeployers).
 * Delete the environment variable named `GCP_SA_KEY` by clicking on `X` to the right of it.
 * Click on the button `Add Environment Variable` and fill out `Name` and `Value` on the dialog that pops up. 
@@ -31,9 +37,18 @@ Every three months, the service account key used by CircleCI to deploy Terra UI 
 * Manually redeploy to `prod` to verify the new SA key works by following the instructions[here](https://github.com/DataBiosphere/terra-ui/wiki/Deploying#manual-deploys-prod).
 * Observe on the [saturn-ui-prod-deploy CircleCI page](https://app.circleci.com/pipelines/github/DataBiosphere/saturn-ui-prod-deploy) that the job has succeeded.
 * Go to https://app.terra.bio/#workspaces; click on the hamburger menu on the upper left; click on the link to the right of `Built on:` on the buttom; verify that the latest GitHub commit is on the new tab that pops up.
+
+## Disable the old deployment key
+
 * Now you can disable the old key(s). It's not possible to disable a SA key on the GCP console. You will need to use `gcloud` on your local system (e.g. `Terminal` on MacOS). After making sure you're authenticated with your `@firecloud.org` account on your local system, run `gcloud iam service-accounts keys disable <service_account_key_name> --iam-account=circleci@bvdp-saturn-prod.iam.gserviceaccount.com --project bvdp-saturn-prod`. Substitute into that command, the key obtained from `Key` column on the [GCP console page for SA keys](https://console.cloud.google.com/iam-admin/serviceaccounts/details/114370214435665611415/keys?project=bvdp-saturn-prod). More details on disabling service account keys can be found [here](https://cloud.google.com/iam/docs/creating-managing-service-account-keys#disabling). If you get `ERROR: (gcloud.iam.service-accounts.keys) Invalid choice: 'disable'.`, try upgrading your SDK via `gcloud components update`. Verify on the GCP console page that the key's `Status` is now `Disabled` (as opposed to `Active`).
 * To be sure, rerun the prod deploy job and verify that everything still works.
-* Set a Slack reminder on `#terra-ui` channel for the next maintaining team by typing something like `/remind :alert_red_light: Reminder to rotate the service account key for prod deploys by following these instructions at 9:00 Thursday, March 10th, 2022`.
+
+## Prepare for the next rotation
+
+* Set a Slack reminder on `#terra-ui` channel for the next maintaining team by typing something like `/remind :alert_red_light: Reminder to rotate the service account key for prod deploys by following these instructions in 85 days`.
+
+## Update vault with the new key
+
 * Consider adding the new `.json` key file (that you downloaded at the beginning) to `Vault` (e.g. `vault write secret/dsp/service-accts/bvdp-saturn-prod-sa-2021-12-14.json @/Users/kyuksel/Downloads/bvdp-saturn-prod-sa-2021-12-14.json`).
 
 # Dependabot Security Updates
