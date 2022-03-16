@@ -18,7 +18,7 @@ We rotate the responsibility for handling maintenance for the Terra UI codebase 
 
 # Service Account Key Rotation
 Every three months, the service account key used by CircleCI to deploy Terra UI to `prod` needs to be rotated for security purposes, by the maintaining team. The steps below describe the process:
-* Having logged in with your `@firecloud.org` account, go to Google Cloud Console's [CircleCI Service Account Keys page](https://console.cloud.google.com/iam-admin/serviceaccounts/details/114370214435665611415/keys?project=bvdp-saturn-prod) of the `IAM & Admin` section for project `BVDP Saturn Prod`.
+* Having logged in with your `@firecloud.org` account, go to Google Cloud Console's [CircleCI Service Account Keys page](https://console.cloud.google.com/iam-admin/serviceaccounts/details/114370214435665611415/keys?project=bvdp-saturn-prod) of the `IAM & Admin` section for project `BVDP Saturn Prod`. If you receive a permissions error, ask on `#terra-ui` Slack channel to be granted `Editor` role on Google project `BVDP Saturn Prod`.
 * Click on the `ADD KEY` button.
 * Select `Create new key`.
 * Make sure `JSON` is selected as key type, and click on `CREATE`.
