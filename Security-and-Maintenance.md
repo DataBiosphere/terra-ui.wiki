@@ -45,7 +45,7 @@ Every three months, the service account key used by CircleCI to deploy Terra UI 
 
 ## Prepare for the next rotation
 
-* Set a Slack reminder on `#terra-ui` channel for the next maintaining team by typing something like `/remind :alert_red_light: Reminder to rotate the service account key for prod deploys by following these instructions in 85 days`.
+* Set a Slack reminder on `#terra-ui` channel for the next maintaining team by typing something like `/remind :alert_red_light: Reminder to rotate the service account key for prod deploys by following these (https://github.com/DataBiosphere/terra-ui/wiki/Security-and-Maintenance#service-account-key-rotation) instructions in 85 days`.
 
 ## Update vault with the new key
 
