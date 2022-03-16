@@ -50,7 +50,7 @@ Every three months, the service account key used by CircleCI to deploy Terra UI 
 
 ## Update vault with the new key
 
-* Consider adding the new `.json` key file (that you downloaded at the beginning) to `Vault` (e.g. `vault write secret/dsp/service-accts/bvdp-saturn-prod-sa-2021-12-14.json @/Users/<your username>/Downloads/<new sa file name>.json`).
+* Add the new `.json` key file (that you downloaded at the beginning) to `Vault` (e.g. `vault write secret/dsp/service-accts/bvdp-saturn-prod-sa-2021-12-14.json @/Users/<your username>/Downloads/<new sa file name>.json`).
 
 # Dependabot Security Updates
 In order to see Dependabot alerts, your account must be added by a maintainer to the list of people who get notified. 
