@@ -25,7 +25,9 @@ Every three months, the service account key used by CircleCI to deploy Terra UI 
 * Make sure the `.json` file was downloaded onto your computer.
 * Create a new browser tab, and go to CircleCI's [Environment Variables page](https://app.circleci.com/settings/project/github/DataBiosphere/saturn-ui-prod-deploy/environment-variables?return-to=https%3A%2F%2Fapp.circleci.com%2Fpipelines%2Fgithub%2FDataBiosphere%2Fsaturn-ui-prod-deploy%2F579%2Fworkflows%2Fbb673b74-e9c6-4b7d-a659-c3c03ff35537%2Fjobs%2F2134).
 * Delete the environment variable named `GCP_SA_KEY` by clicking on `X` to the right of it.
-* Click on the button `Add Environment Variable` and fill out `Name` and `Value` on the dialog that pops up. `Value` is supposed to be the text content of the `.json` file you had downloaded.
+* Click on the button `Add Environment Variable` and fill out `Name` and `Value` on the dialog that pops up. 
+  * `Name` should be `GCP_SA_KEY`
+  * `Value` is supposed to be the text content of the `.json` file you had downloaded.
 * Manually redeploy to `prod` to verify the new SA key works by following the instructions[here](https://github.com/DataBiosphere/terra-ui/wiki/Deploying#manual-deploys-prod).
 * Observe on the [saturn-ui-prod-deploy CircleCI page](https://app.circleci.com/pipelines/github/DataBiosphere/saturn-ui-prod-deploy) that the job has succeeded.
 * Go to https://app.terra.bio/#workspaces; click on the hamburger menu on the upper left; click on the link to the right of `Built on:` on the buttom; verify that the latest GitHub commit is on the new tab that pops up.
