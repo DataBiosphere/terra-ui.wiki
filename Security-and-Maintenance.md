@@ -69,6 +69,6 @@ If the library version does need to be upgraded because it is exposed to users i
   * Create a PR with the modified `yarn.lock` file(s).
   * Bonus: update our direct dependencies (`package.json` files) that introduce the transitive dependency to their most recent versions.
 
-Compliance timeframe for addressing security alerts can be found [under 'Vulnerability Remediation'](https://docs.google.com/document/d/1I61lPJ5_NQCvBKBbIrWZfEQXcGlIvSgEKmNaAhj5fKM/edit#):
+Compliance timeframe for addressing security alerts can be found [under 'Vulnerability Remediation'](https://docs.google.com/document/d/1I61lPJ5_NQCvBKBbIrWZfEQXcGlIvSgEKmNaAhj5fKM/edit#).
 
 # Adding PR Sites
