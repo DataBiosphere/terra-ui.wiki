@@ -59,7 +59,6 @@ A lot of the Dependabot alerts can be safely dismissed. These are all valid reas
 * The alert is in our integration-test `yarn.lock` file. These are dependencies for running our integration tests, so none of this code is exposed to users.
 * The alert is for a library version that is only used by development tools, and thus not exposed to users. To figure this out, use `yarn why -R LIBRARY_NAME`.
 * The alert is for a library version that is only used in the packaging of our code (for example, packaging CSS). To figure this out, use `yarn why -R LIBRARY_NAME`.
-* The alert is for a library version required by our pinned version of `react-scripts`. Unfortunately we cannot upgrade `react-scripts` at this time due to the fact that the newer major version breaks things.
 * The alert is incorrect. By examining the `yarn.lock` file and using `yarn why LIBRARY_NAME` it is clear that we actually don't use the library version that the alert is warning about.
 
 If the library version does need to be upgraded because it is exposed to users in Terra's UI, these are the recommended steps:
