@@ -9,6 +9,8 @@ We rotate the responsibility for handling maintenance for the Terra UI codebase 
 * Triaging integration test failures
   * The maintaining team is responsible for looking at test failures and assigning them appropriately.
   * If the failure is flaky due to shared resources (including the testing infrastructure) the maintaining team would take ownership of the fix.
+* Rotating service account keys quarterly
+* Adjusting prod deploy times for daylight savings time changes bi-annually
 
 ## Schedule
 * Q1: Batch - Workflows
@@ -70,5 +72,8 @@ If the library version does need to be upgraded because it is exposed to users i
   * Bonus: update our direct dependencies (`package.json` files) that introduce the transitive dependency to their most recent versions.
 
 Compliance timeframe for addressing security alerts can be found [under 'Vulnerability Remediation'](https://docs.google.com/document/d/1I61lPJ5_NQCvBKBbIrWZfEQXcGlIvSgEKmNaAhj5fKM/edit#).
+
+# Adjusting Prod Deploy Time for Daylight Savings Time Changes
+Prod deploy time has been chosen as `11am Eastern Time`. See [this PR](https://github.com/DataBiosphere/saturn-ui-prod-deploy/pull/14/files) for start of DST and [this PR](https://github.com/DataBiosphere/saturn-ui-prod-deploy/pull/17) for end of DST.
 
 # Adding PR Sites
