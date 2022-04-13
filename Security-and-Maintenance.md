@@ -63,13 +63,13 @@ A lot of the Dependabot alerts can be safely dismissed. These are all valid reas
 
 If the library version does need to be upgraded because it is exposed to users in Terra's UI, these are the recommended steps:
   * If the library is one of our direct dependencies, update the version in `package.json` and generate an updated `yarn.lock` file as detailed below.
-  * If the library is a transitive dependency, delete entries in `yarn.lock` files that reference the library with the security update (note that we have 2 `yarn.lock` files).
+  * If the library is a transitive dependency, delete entries in `yarn.lock` file that reference the library with the security update .
   * Run `yarn install` to generate the new content in `yarn.lock`. Verify the library versions satisfy the security update.
   * Run `yarn dedupe` to remove duplicated content from the `yarn.lock` file.
-  * Create a PR with the modified `yarn.lock` file(s).
-  * Bonus: update our direct dependencies (`package.json` files) that introduce the transitive dependency to their most recent versions.
+  * Create a PR with the modified `yarn.lock` file.
+  * Extra points for updating our direct dependencies (`package.json` files) that introduce the transitive dependency to their most recent versions 🥇 😃 
 
-Compliance timeframe for addressing security alerts can be found [under 'Vulnerability Remediation'](https://docs.google.com/document/d/1I61lPJ5_NQCvBKBbIrWZfEQXcGlIvSgEKmNaAhj5fKM/edit#).
+Compliance timeframe for addressing security alerts can be found in [Terra Vulnerability Management Plan](https://docs.google.com/document/d/1I61lPJ5_NQCvBKBbIrWZfEQXcGlIvSgEKmNaAhj5fKM/edit#).
 
 # Adjusting Prod Deploy Time for Daylight Savings Time Changes
 Prod deploy time has been chosen as `11am Eastern Time`. See [this PR](https://github.com/DataBiosphere/saturn-ui-prod-deploy/pull/14/files) for start of DST and [this PR](https://github.com/DataBiosphere/saturn-ui-prod-deploy/pull/17) for end of DST.
