@@ -55,7 +55,7 @@ Every three months, the service account key used by CircleCI to deploy Terra UI 
 * Add the new `.json` key file (that you downloaded at the beginning) to `Vault` (e.g. `vault write secret/dsp/service-accts/bvdp-saturn-prod-sa-2021-12-14.json @/Users/<your username>/Downloads/<new sa file name>.json`).
 
 # Dependabot Security Updates
-In order to see Dependabot alerts, your account must be added by a maintainer to the list of people who get notified. 
+In order to see [Dependabot alerts](https://github.com/DataBiosphere/terra-ui/security/dependabot), your account must be added by a maintainer to the list of people who get notified. 
 
 A lot of the Dependabot alerts can be safely dismissed. These are all valid reasons for dismissing the alerts:
 * The alert is in our integration-test `yarn.lock` file. These are dependencies for running our integration tests, so none of this code is exposed to users.
