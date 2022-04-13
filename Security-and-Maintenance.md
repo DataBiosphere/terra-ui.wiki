@@ -58,7 +58,6 @@ Every three months, the service account key used by CircleCI to deploy Terra UI 
 In order to see [Dependabot alerts](https://github.com/DataBiosphere/terra-ui/security/dependabot), your account must be added by a maintainer to the list of people who get notified. 
 
 A lot of the Dependabot alerts can be safely dismissed. These are all valid reasons for dismissing the alerts:
-* The alert is in our integration-test `yarn.lock` file. These are dependencies for running our integration tests, so none of this code is exposed to users.
 * The alert is for a library version that is only used by development tools, and thus not exposed to users. To figure this out, use `yarn why -R LIBRARY_NAME`.
 * The alert is for a library version that is only used in the packaging of our code (for example, packaging CSS). To figure this out, use `yarn why -R LIBRARY_NAME`.
 * The alert is incorrect. By examining the `yarn.lock` file and using `yarn why LIBRARY_NAME` it is clear that we actually don't use the library version that the alert is warning about.
