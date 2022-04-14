@@ -69,7 +69,7 @@ If the library version does need to be upgraded because it is exposed to users i
   * Create a PR with the modified `yarn.lock` file.
   * Extra points for updating our direct dependencies (`package.json` files) that introduce the transitive dependency to their most recent versions 🥇 😃 
 
-Compliance timeframe for addressing security alerts can be found in [Terra Vulnerability Management Plan](https://docs.google.com/document/d/1I61lPJ5_NQCvBKBbIrWZfEQXcGlIvSgEKmNaAhj5fKM/edit#).
+Compliance timeframe for addressing security alerts can be found in [Terra Vulnerability Management Plan](https://docs.google.com/document/d/1I61lPJ5_NQCvBKBbIrWZfEQXcGlIvSgEKmNaAhj5fKM/edit#heading=h.7zh1ynyzyg38).
 
 # Adjusting Prod Deploy Time for Daylight Savings Time Changes
 Prod deploy time has been chosen as `11am Eastern Time`. See [this PR](https://github.com/DataBiosphere/saturn-ui-prod-deploy/pull/14/files) for start of DST and [this PR](https://github.com/DataBiosphere/saturn-ui-prod-deploy/pull/17) for end of DST.
