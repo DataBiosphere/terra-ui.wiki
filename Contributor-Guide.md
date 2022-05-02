@@ -168,6 +168,11 @@ If you have the time, try using VoiceOver (on Mac) to check if your page is unde
 1. [Screenreader Questions and Answers](https://webaim.org/articles/screenreader_testing/)
 1. [Using VoiceOver](https://webaim.org/articles/voiceover/)
 
+General Accessibility Training/Resources:
+1. [W3C Introduction to Web Accessibility](https://www.edx.org/course/web-accessibility-introduction)
+1. [Accessibility Overview](https://drive.google.com/file/d/1vh9EVg__nAc31_fV6VsTY_SYWeh7-4EU/view?usp=sharing)
+1. [WCAG Standards](https://www.w3.org/WAI/standards-guidelines/wcag/)
+
 # Visual Design Notes
 This section is a work in progress. We will add notes on visual design preferences as questions come up from contributors.
 
