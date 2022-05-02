@@ -153,7 +153,7 @@ We would like our contributors to understand the principles behind our code base
 
 # Accessibility
 When writing and reviewing PRs, remember to check your interface for accessibility. Here is a list of common issues that you should check (note that this is certainly not an exhaustive list):
-1. Color contrast meets WCAG standards
+1. Color contrast meets [WCAG standards](https://webaim.org/articles/contrast/)
 1. Color is not the sole indication of state or information
 1. All input elements have labels
 1. All interactive elements are keyboard focusable with a logical tab order (try interacting with your interface without the mouse!)
@@ -167,7 +167,7 @@ There are several static analysis tools that you can use to catch many of the co
 1. Lighthouse, built into Chrome dev tools
 
 If you have the time, try using VoiceOver (on Mac) to check if your page is understandable and usable with a screen reader. Screen reader resources:
-1. [Screenreader Questions and Answers](https://webaim.org/articles/screenreader_testing/)
+1. [Screen reader Questions and Answers](https://webaim.org/articles/screenreader_testing/)
 1. [Using VoiceOver](https://webaim.org/articles/voiceover/)
 
 General Accessibility Training/Resources:
