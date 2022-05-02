@@ -164,16 +164,17 @@ When writing and reviewing PRs, remember to check your interface for accessibili
 There are several static analysis tools that you can use to catch many of the common issues. For example:
 1. [axe Dev Tools](https://www.deque.com/axe/)
 1. [ANDI](https://www.ssa.gov/accessibility/andi/help/install.html)
-1. Lighthouse, built into Chrome dev tools
+1. [Lighthouse](https://developers.google.com/web/tools/lighthouse), built into Chrome dev tools
 
 If you have the time, try using VoiceOver (on Mac) to check if your page is understandable and usable with a screen reader. Screen reader resources:
 1. [Screen reader Questions and Answers](https://webaim.org/articles/screenreader_testing/)
 1. [Using VoiceOver](https://webaim.org/articles/voiceover/)
 
 General Accessibility Training/Resources:
-1. [W3C Introduction to Web Accessibility](https://www.edx.org/course/web-accessibility-introduction)
-1. [Accessibility Overview](https://drive.google.com/file/d/1vh9EVg__nAc31_fV6VsTY_SYWeh7-4EU/view?usp=sharing)
-1. [WCAG Standards](https://www.w3.org/WAI/standards-guidelines/wcag/)
+1. [W3C Introduction to Web Accessibility Course](https://www.edx.org/course/web-accessibility-introduction)
+1. [WebAIM Introduction to Accessibility](https://webaim.org/intro/)
+1. [Accessibility Overview by Mark Sadecki](https://drive.google.com/file/d/1vh9EVg__nAc31_fV6VsTY_SYWeh7-4EU/view?usp=sharing)
+1. [WCAG 2 Standards](https://www.w3.org/WAI/standards-guidelines/wcag/)
 
 # Visual Design Notes
 This section is a work in progress. We will add notes on visual design preferences as questions come up from contributors.
