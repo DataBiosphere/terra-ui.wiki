@@ -158,6 +158,8 @@ When writing and reviewing PRs, remember to check your interface for accessibili
 1. All input elements have labels
 1. All interactive elements are keyboard focusable with a logical tab order (try interacting with your interface without the mouse!)
 1. Your HTML is semantic or has the proper aria roles defined
+1. All images have the `alt` attribute present (if image is only decorative, use empty string for value)
+1. Headings are used logically in descending order (H1, H2, H3, etc.)
 
 There are several static analysis tools that you can use to catch many of the common issues. For example:
 1. [axe Dev Tools](https://www.deque.com/axe/)
