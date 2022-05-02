@@ -162,16 +162,17 @@ When writing and reviewing PRs, remember to check your interface for accessibili
 There are several static analysis tools that you can use to catch many of the common issues. For example:
 1. [axe Dev Tools](https://www.deque.com/axe/)
 1. [ANDI](https://www.ssa.gov/accessibility/andi/help/install.html)
-1. Lighthouse built into Chrome dev tools
+1. Lighthouse, built into Chrome dev tools
 
-If you have the time, try using VoiceOver (on Mac) to check if your page is understandable and usable with a screen reader.
+If you have the time, try using VoiceOver (on Mac) to check if your page is understandable and usable with a screen reader. Screen reader resources:
+1. [Screenreader Questions and Answers](https://webaim.org/articles/screenreader_testing/)
+1. [Using VoiceOver](https://webaim.org/articles/voiceover/)
 
 # Visual Design Notes
 This section is a work in progress. We will add notes on visual design preferences as questions come up from contributors.
 
 1. Minimum width
    * The application has a minimum width defined in the [style.css](https://github.com/DataBiosphere/terra-ui/blob/dev/src/style.css) file. This width was determined from the real world screen sizes we were seeing from users of the app.
-
 
 # Other Resources 
 [Simple Made Easy - Rich Hickey](https://www.infoq.com/presentations/Simple-Made-Easy/)
