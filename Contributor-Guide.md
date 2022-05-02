@@ -152,12 +152,17 @@ We would like our contributors to understand the principles behind our code base
     * A frequent release cycle helps us to keep our deployment process simple which allows us to rapidly fix issues as they arise
 
 # Accessibility
-When writing and reviewing PRs, remember to check your interface for accessibility. Here is a list of common issues that you should check (note that this is not an exhaustive list):
+When writing and reviewing PRs, remember to check your interface for accessibility. Here is a list of common issues that you should check (note that this is certainly not an exhaustive list):
 1. Color contrast means WCAG 2.0 standards
 1. Color is not the sole indication of state or information
 1. All input elements have labels
 1. All interactive elements are keyboard focusable with a logical tab order (try interacting with your interface without the mouse!)
 1. Your HTML is semantic or has the proper aria roles defined
+
+There are several static analysis tools that you can use to catch many of the common issues. For example:
+1. [axe Dev Tools](https://www.deque.com/axe/)
+1. [ANDI](https://www.ssa.gov/accessibility/andi/help/install.html)
+1. Lighthouse built into Chrome dev tools
 
 If you have the time, try using VoiceOver (on Mac) to check if your page is understandable and usable with a screen reader.
 
