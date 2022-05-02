@@ -4,7 +4,7 @@
 - [Our Coding Philosophy](#our-coding-philosophy)
 - [Coding Style](#coding-style)
 - [Coding Practices](#coding-practices)
-- [Accessibility](#accessibility
+- [Accessibility](#accessibility)
 - [Visual Design Notes](#visual-design-notes)
 - [Other Resources](#other-resources)
 
