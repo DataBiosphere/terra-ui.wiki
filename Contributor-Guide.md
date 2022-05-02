@@ -43,7 +43,7 @@ We would like our contributors to understand the principles behind our code base
 4. Be willing to give and receive feedback
     * Being able to give and receive feedback is an excellent way to improve your skills as an individual and support the project
 
-5. Usability and Accessibility are a high priority
+5. Usability and [Accessibility](#accessibility) are a high priority
     * Ensure our application is accessible so everyone can use it
     * Accessible applications tend to be more usable for all
     * Accessible pages are easier to test
@@ -150,6 +150,16 @@ We would like our contributors to understand the principles behind our code base
     * **Once code is merged to dev, it is considered production ready and deployable**
     * We release every weekday. Once you have merged your code it will be live in production around 11:00AM
     * A frequent release cycle helps us to keep our deployment process simple which allows us to rapidly fix issues as they arise
+
+# Accessibility
+When writing and reviewing PRs, remember to check your interface for accessibility. Here is a list of common issues that you should check (note that this is not an exhaustive list):
+1. Color contrast means WCAG 2.0 standards
+1. Color is not the sole indication of state or information
+1. All input elements have labels
+1. All interactive elements are keyboard focusable with a logical tab order (try interacting with your interface without the mouse!)
+1. Your HTML is semantic or has the proper aria roles defined
+
+If you have the time, try using VoiceOver (on Mac) to check if your page is understandable and usable with a screen reader.
 
 # Visual Design Notes
 This section is a work in progress. We will add notes on visual design preferences as questions come up from contributors.
