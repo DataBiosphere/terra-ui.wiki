@@ -153,7 +153,7 @@ We would like our contributors to understand the principles behind our code base
 
 # Accessibility
 When writing and reviewing PRs, remember to check your interface for accessibility. Here is a list of common issues that you should check (note that this is certainly not an exhaustive list):
-1. Color contrast means WCAG 2.0 standards
+1. Color contrast meets WCAG standards
 1. Color is not the sole indication of state or information
 1. All input elements have labels
 1. All interactive elements are keyboard focusable with a logical tab order (try interacting with your interface without the mouse!)
