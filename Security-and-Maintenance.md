@@ -32,7 +32,7 @@ Every three months, the service account key used by CircleCI to deploy Terra UI 
 
 * Set a Slack reminder on `#terra-ui` channel for the next maintaining team by typing something like `/remind :alert_red_light: Reminder to rotate the service account key for prod deploys by following these (https://github.com/DataBiosphere/terra-ui/wiki/Security-and-Maintenance#service-account-key-rotation) instructions in 85 days`.
 
-## Update vault with the new key
+## Update Vault with the new key
 
 * Add the new `.json` key file (that you downloaded at the beginning) to `Vault` (e.g. `vault write secret/dsp/service-accts/bvdp-saturn-prod-sa-2021-12-14.json @/Users/<your username>/Downloads/<new sa file name>.json`).
 
