@@ -1,17 +1,4 @@
-# Team Rotation
-We rotate the responsibility for handling maintenance for the Terra UI codebase amongst teams. 
-
-## Responsibilities
-* Handling security updates. See [Dependabot Security Updates](https://github.com/DataBiosphere/terra-ui/wiki/Security-and-Maintenance#dependabot-security-updates) below.
-* General maintenance requests that are not tied to a specific project
-* Triaging integration test failures
-  * The maintaining team is responsible for looking at test failures and assigning them appropriately.
-  * If the failure is flaky due to shared resources (including the testing infrastructure) the maintaining team would take ownership of the fix.
-* Rotating service account keys quarterly
-* Adjusting prod deploy times for daylight savings time changes bi-annually
-
-## Schedule
-See [this table](https://docs.google.com/document/d/1Wc4Mz6JV6OyoiTWnCfkFG_wrsUTyMEUx9cIi7oKt0QI/edit#heading=h.t2qda4qhykii).
+Please refer to [Terra UI Maintenance](https://docs.google.com/document/d/1Wc4Mz6JV6OyoiTWnCfkFG_wrsUTyMEUx9cIi7oKt0QI) regarding the maintenance rotation and the related responsibilities.
 
 # Service Account Key Rotation
 Every three months, the service account key used by CircleCI to deploy Terra UI to `prod` needs to be rotated for security purposes, by the maintaining team. The steps below describe the process:
