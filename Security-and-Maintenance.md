@@ -13,10 +13,7 @@ We rotate the responsibility for handling maintenance for the Terra UI codebase 
 * Adjusting prod deploy times for daylight savings time changes bi-annually
 
 ## Schedule
-* Q1: Batch - Workflows
-* Q2: Cloud Integrations
-* Q3: Workspaces
-* Q4: Interactive Analysis
+See [this table](https://docs.google.com/document/d/1Wc4Mz6JV6OyoiTWnCfkFG_wrsUTyMEUx9cIi7oKt0QI/edit#heading=h.t2qda4qhykii).
 
 # Service Account Key Rotation
 Every three months, the service account key used by CircleCI to deploy Terra UI to `prod` needs to be rotated for security purposes, by the maintaining team. The steps below describe the process:
