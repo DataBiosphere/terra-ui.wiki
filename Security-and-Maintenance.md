@@ -1,5 +1,3 @@
-**Note:** This page is linked to from the [Application Vulnerability Management - Process Improvement Proposal](https://docs.google.com/document/d/15wu7AZimo66Av70tB-E0CtHLlsBs2d31zEwoPPuaww8/edit?ts=601d8eaa#heading=h.rvrv1xx2mbyy).
-
 # Team Rotation
 We rotate the responsibility for handling maintenance for the Terra UI codebase amongst teams. 
 
