@@ -62,7 +62,7 @@ Terra UI is a Google App Engine application. Every time CircleCI deploys Terra U
 
 In prod, there is an automated script to handle the cleanup. In non-prod (dev, alpha, staging, and perf) there is a manual script which should be run instead:
 
-1. Ensure you have GNU `date` installed beforehand (on MacOS this can be installed from the homebrew [`coreutils`](https://formulae.brew.sh/formula/coreutils) package)
+1. Ensure you have GNU `date` installed beforehand (on MacOS this is available in the [`coreutils`](https://formulae.brew.sh/formula/coreutils) homebrew package)
 2. Ensure that you are logged in to the correct `gcloud` account that has app engine deletion permission
 3. `git clone` the Terra UI repository or download the script from https://github.com/DataBiosphere/terra-ui/tree/dev/scripts
 4. Run the `delete-old-app-engine-versions.sh` script and specify the environment to delete, which will prompt you to confirm deletion of old app engine resources in that environment
