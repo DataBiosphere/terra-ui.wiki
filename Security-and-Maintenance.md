@@ -58,18 +58,14 @@ Prod deploy time has been chosen as `11am Eastern Time`. See [this PR](https://g
 
 # Cleaning up old non-prod App Engine versions
 
-Terra UI is a Goole App Engine application. Every time CircleCI deploys Terra UI, it creates a new version. App Engine allows a maximum of 210 versions of any app. Therefore, we must periodically clean up old versions.
+Terra UI is a Google App Engine application. Every time CircleCI deploys Terra UI, it creates a new version. App Engine allows a maximum of 210 versions of any app. Therefore, we must periodically clean up old versions.
 
-Note: There is an automated script to handle this for prod, so these instructions only apply to non-prod: currently dev, alpha, staging, and perf.
+In prod, there is an automated script to handle the cleanup. In non-prod (dev, alpha, staging, and perf) there is a manual script which should be run instead:
 
-For each [`bvdp-saturn-dev`, `bvdp-saturn-alpha`, `bvdp-saturn-staging`, `bvdp-saturn-perf`],
-1. Go to the App Engine versions page in cloud console, e.g.: https://console.cloud.google.com/appengine/versions?project=bvdp-saturn-dev&serviceId=default
-1. Recommended: At the bottom of the list, select the maximum rows per page that you can.
-1. Select all versions. You can switch between pages if necessary. The UI will remember selections on previous pages as you go.
-1. Choose a date within the past week (I like to leave a few days buffer just in case we need to rollback) and _unselect_ any versions deployed after that date. This includes the current version that shows 100% traffic allocation.
-1. Alternately, with an empty selection, clicking one and shift clicking another will select all versions in between.
-1. Important, dev-only step: _Unselect_ all versions that begin with "pr-". These are the versions that are deployed when a PR is opened. As of this writing, there are 11 of these.
-1. Delete the selected versions.
+1. Ensure you have GNU `date` installed beforehand (on MacOS this can be installed from the homebrew [`coreutils`](https://formulae.brew.sh/formula/coreutils) package)
+2. Ensure that you are logged in to the correct `gcloud` account that has app engine deletion permission
+3. `git clone` the Terra UI repository or download the script from https://github.com/DataBiosphere/terra-ui/tree/dev/scripts
+4. Run the `delete-old-app-engine-versions.sh` script and specify the environment to delete, which will prompt you to confirm deletion of old app engine resources in that environment
 
 You're done! Thank you for your service!
 
