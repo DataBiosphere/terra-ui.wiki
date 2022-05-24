@@ -1,8 +1,8 @@
 # Developing
 - [[Contributor Guide]]
-- [[Editor Configuration|Developing#configuring-your-editor]]
+- [[Editor configuration]]
 - [[How to find a PR site]]
-- [[Firecloud in a Box|Developing]]
+- [[Firecloud in a Box]]
 - [[Time Sensitive Triage]]
 - [[Intro to UI development]]
 
