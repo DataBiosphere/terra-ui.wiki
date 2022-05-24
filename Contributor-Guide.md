@@ -17,6 +17,7 @@ You might start by checking out [this welcome slide show](https://docs.google.co
 3. [Lodash/fp](https://gist.github.com/jfmengels/6b973b69c491375117dc)
 4. [CircleCI](https://circleci.com/)
 5. [yarn](https://yarnpkg.com/lang/en/)
+6. [create-react-app](https://github.com/facebook/create-react-app) / [react-scripts](https://github.com/facebook/create-react-app/blob/main/packages/cra-template/template/README.md)
 
 # Our Coding Philosophy
 
