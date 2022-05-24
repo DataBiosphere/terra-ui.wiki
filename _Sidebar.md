@@ -6,7 +6,7 @@
 - [[Time Sensitive Triage]]
 - [[Intro to UI development]]
 
-# UX
+# UX considerations
 - [[Input validation]]
 - [[Writing guidelines]]
 
