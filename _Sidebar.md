@@ -26,5 +26,5 @@
 - [[Dependabot security updates|Security and Maintenance#dependabot-security-updates]]
 - [[Service account key rotation|Security and Maintenance#service-account-key-rotation]]
 - [[Cleaning up App Engine versions|Security and Maintenance#cleaning-up-old-non-prod-app-engine-versions]]
-- [[Adjusting deploy time for DST|Security and Maintenance#adjusting-prod-deploy-time-for-daylight-savings-time-changes]]
+- [[Adjusting scheduled deploy time for DST|Security and Maintenance#adjusting-prod-deploy-time-for-daylight-savings-time-changes]]
 - [[Integration Tests' Service Accounts]]
