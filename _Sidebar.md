@@ -1,4 +1,5 @@
 # Developing
+- [[Getting started]]
 - [[Contributor Guide]]
 - [[Editor configuration]]
 - [[How to find a PR site]]
