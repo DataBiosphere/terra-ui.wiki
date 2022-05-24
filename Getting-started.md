@@ -10,7 +10,7 @@ brew install node@16 yarn; brew link node@16 --force --overwrite
 yarn start
 ```
 
-# Testing:
+## Testing
 
 Run unit tests with:
 
@@ -18,7 +18,7 @@ Run unit tests with:
 yarn test
 ```
 
-# Code style and linting:
+## Code style and linting
 
 - On command line within the repo's root dir: `yarn lint`
   - Eslint will fix as many violations as possible. It will report any that it can't fix itself.
