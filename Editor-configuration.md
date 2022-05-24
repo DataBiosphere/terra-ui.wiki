@@ -1,6 +1,6 @@
-# Intellij Ultimate
+## Intellij Ultimate
 
-## Code Style and Linting
+### Code Style and Linting
 Right-click [.eslintrc.js](https://github.com/DataBiosphere/terra-ui/blob/dev/.eslintrc.js),
 click `Apply Eslint Code Style Rules`, and select `Automatic ESLint Configuration`; then
 go to `File -> Settings -> Editor -> Code Style -> Javascript`, click the gear next to
@@ -12,7 +12,7 @@ right-click in a window and click `Fix ESLint Problems`. You could also
 [create a macro](https://www.jetbrains.com/help/idea/using-macros-in-the-editor.html) to do this
 for you.
 
-## Debugging
+### Debugging
 Ensure that you've started a local development server (see [README.md](https://github.com/DataBiosphere/terra-ui/blob/dev/README.md)
 for details).
 
@@ -28,10 +28,10 @@ Note that breakpoints may not be hit the first time the browser loads as Intelli
 the source map form the browser. See [known limitations](https://www.jetbrains.com/help/idea/react.html#react_debugging_known_limitations)
 in the Intellij React help for more information.
 
-# Visual Studio Code
+## Visual Studio Code
 
-## Code Style and Linting
+### Code Style and Linting
 Install the [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) plugin.
 
-## Debugging
+### Debugging
 Install the [JavaScript Debugger](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-debug) plugin.
