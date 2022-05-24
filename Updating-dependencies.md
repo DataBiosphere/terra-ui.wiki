@@ -1,7 +1,5 @@
 ## Here's what to do when preparing a dep update PR.
 
-**_This needs to be done twice, once at the root of the repo and once in integration-tests._**
-
 1. Run `yarn outdated` to get a list of dependencies with updates.
 
 2. For each available update, open the URL displayed in the list and look for the CHANGELOG file, the Releases tab in Github, or whatever may be available that lists changes since the installed version. Failing availability of any clear list, read the descriptions of the commits between the versions in question.
@@ -15,8 +13,6 @@
 5. **TEST TEST TEST**. Find all the places in the codebase where we use the package, and test those components. Test manually locally, and then pay attention to the automatic integration tests when you push your branch. If the changes for a given package are just minor bugfixes, you generally won't have problems, but sometimes issues sneak through and introduce new bugs, so we should always verify.
 
 6. Before you merge, make sure there isn't a workshop ongoing or a similar release protection window.
-
-_**This needs to be done twice, once at the root of the repo and once in integration-tests.**_
 
 ***
 
