@@ -18,8 +18,8 @@
 - [[Testing Thoughts]]
 
 # Deploying
-- [[Automated deploys|Deploying]]
-- [[Manual deploys|Deploying]]
+- [[Automated deploys]]
+- [[Manual deploys to production]]
 
 # Security and Maintenance
 - [[Updating dependencies]]
