@@ -5,4 +5,4 @@
     $ yarn build
     $ gcloud app deploy --project=bvdp-saturn-prod --promote --quiet
     ```
-3. If you don't have permission for either of these steps, find someone who does. Seek out someone from [SaturnDeployers](https://github.com/orgs/DataBiosphere/teams/saturndeployers) or [@DataBiosphere/broadadmin](https://github.com/orgs/DataBiosphere/teams/broadadmin).
+3. If you don't have permission for either of these steps, find someone who does. Seek out someone from [@DataBiosphere/SaturnDeployers](https://github.com/orgs/DataBiosphere/teams/saturndeployers) or [@DataBiosphere/broadadmin](https://github.com/orgs/DataBiosphere/teams/broadadmin).
