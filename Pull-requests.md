@@ -1,6 +1,6 @@
 ## Required reviews
 
-Pull requests must be approved by at least two people. At least one of those reviews must be from a member of the [Terra UI Code Owners group](https://github.com/orgs/DataBiosphere/teams/terra-ui-code-owners). A reviewer from this group will be automatically assigned when a PR is opened.
+Pull requests must be approved by at least two people. At least one of those reviews must be from a member of the [Terra UI Code Owners group](https://github.com/orgs/DataBiosphere/teams/terra-ui-code-owners). A reviewer from this group will be automatically assigned when a PR is opened. Generally, the other reviewer would be someone from the PR author's team.
 
 ## Tests
 
