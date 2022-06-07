@@ -1,6 +1,7 @@
 # Developing
 - [[Getting started]]
 - [[Contributor Guide]]
+- [[Pull requests]]
 - [[Editor configuration]]
 - [[How to find a PR site]]
 - [[Firecloud in a Box]]
