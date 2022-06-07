@@ -4,4 +4,4 @@ Pull requests must be approved by at least two people. At least one of those rev
 
 ## Tests
 
-Integration tests against the dev environment will automatically be run when a PR is opened. Currently, branch protection rules do not require tests to pass in order for a PR to be merged. However, the general expectation is that tests should pass before merging unless there is a test or tests that are known to be frequently or consistently failing.
+Integration tests against the dev environment will automatically be run when a PR is opened. Currently, branch protection rules do not require tests to pass in order for a PR to be merged. However, the general expectation is that tests should pass before merging. In the case of flaky test failures that are apparently unrelated to the PR, re-running the tests a few times is preferred over merging with failing tests. If there is a test or tests that are known to be frequently or consistently failing it's fine to merge with those tests failing.
