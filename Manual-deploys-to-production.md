@@ -1,4 +1,7 @@
 1. Try going to [the CircleCI page for the saturn-ui-prod-deploy repo](https://app.circleci.com/pipelines/github/DataBiosphere/saturn-ui-prod-deploy?branch=dev), clicking the latest deploy job, and hitting "Rerun workflow" in the top right. Note that the commit to dev needs to have the `integration-tests-alpha` and `integration-tests-staging` jobs pass in [this](https://app.circleci.com/pipelines/github/DataBiosphere/terra-ui) circle-ci page for the prod-deploy job to promote it.
+
+<img width="1419" alt="image" src="https://user-images.githubusercontent.com/6465084/173918647-7124b8ca-81bb-4cf9-b1d1-663008f5676c.png">
+
 2. If that doesn't work (CircleCI is down, etc), follow the deploy steps from the config files linked above:
     ```bash
     $ yarn install
