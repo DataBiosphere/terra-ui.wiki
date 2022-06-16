@@ -2,6 +2,8 @@
 
 <img width="1419" alt="image" src="https://user-images.githubusercontent.com/6465084/173918647-7124b8ca-81bb-4cf9-b1d1-663008f5676c.png">
 
+# WARNING!!! The instructions below do now work reliably! There may be something else that needs to be done... I suspect maybe something with the config. -Brian Reilly
+
 2. If that doesn't work (CircleCI is down, etc), follow the deploy steps from the config files linked above:
     ```bash
     $ yarn install
