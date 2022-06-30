@@ -41,7 +41,9 @@ In order to see [Dependabot alerts](https://github.com/DataBiosphere/terra-ui/se
 
 A lot of the Dependabot alerts can be safely dismissed. These are all valid reasons for dismissing the alerts:
 * The alert is for a library version that is only used by integration tests, development tools or a library that is only used in the packaging of our code (for example, packaging CSS), and thus not exposed to users. To figure this out, use `yarn why -R LIBRARY_NAME`. For instance, if you see a root node name in the `yarn why` output that reads `terra-integration-tests@workspace:integration-tests`, we know that the library is used by `integration-tests`. `yarn why -R --json LIBRARY_NAME | jq '.value'` can also be helpful in seeing the root packages at a glance without the entire tree.
-* The alert is incorrect. By examining the `yarn.lock` file and using `yarn why LIBRARY_NAME` it is clear that we actually don't use the library version that the alert is warning about.
+* The alert is incorrect.
+  * The alert is based on `integration-tests/yarn.lock` (as opposed to `yarn.lock` at the root of the repo). Dependabot has a [bug](https://github.community/t/dependabot-alerting-on-file-which-not-exists-anymore/131537) where it may continue alerting based on files that no longer exists in a repo. This has happened for us with `integration-tests/yarn.lock` that had been removed.
+  * By examining the `yarn.lock` file and using `yarn why LIBRARY_NAME` it is clear that we actually don't use the library version that the alert is warning about.
 
 If the library version does need to be upgraded because it is exposed to users in Terra's UI, these are the recommended steps:
   * If the library is one of our direct dependencies, update the version in `package.json` and generate an updated `yarn.lock` file as detailed below.
