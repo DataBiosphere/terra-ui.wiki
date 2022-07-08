@@ -18,6 +18,7 @@
 # Testing
 - [[Reliability Strategy]]
 - [[Testing Thoughts]]
+- [[Mocking API Responses]]
 
 # Deploying
 - [[Automated deploys]]
