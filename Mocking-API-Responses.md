@@ -13,7 +13,7 @@ For example:
 window.ajaxOverridesStore.set([
   {
     filter: { url: /api\/billing\/v2$/ },
-    fn: () => () => Promise.resolve(new Response(JSON.stringify(projectListResult), { status: 200 }))
+    fn: window.ajaxOverrideUtils.makeSuccess(projectListResult)
   }
 ]
 ```
