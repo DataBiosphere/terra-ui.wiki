@@ -23,4 +23,4 @@ window.ajaxOverridesStore.set([
 - `makeError`: takes an object with two keys:
   - `status`: status code for the mock response
   - `frequency`: (optional) number 0-1 that controls what proportion of responses are replaced with mock errors
-- `makeSuccess` takes an object to return as the response
+- `makeSuccess`: takes an object to return as the response
