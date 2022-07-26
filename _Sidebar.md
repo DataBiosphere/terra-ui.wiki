@@ -17,6 +17,7 @@
 - [[Importing Tools and Data]]
 
 # Testing
+- [[Running Tests]]
 - [[Reliability Strategy]]
 - [[Testing Thoughts]]
 - [[Mocking API Responses]]
