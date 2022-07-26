@@ -11,4 +11,6 @@ To run tests, run `yarn test` from the root directory. This starts a process tha
 
 Integration and end to end tests are located in the `integration-tests` directory. These tests use [Puppeteer](https://pptr.dev/) to interact with Terra UI in a browser.
 
-To run tests locally, run `yarn test-local` from the `integration-tests` directory. To run a specific test, pass the test name as an argument (for example: `yarn test-local workspace-dashboard`).
+To run tests locally, start Terra UI with `yarn start` and then run `cd integration-tests && yarn test-local`.
+
+To run a specific test, pass the test name as an argument (for example: `yarn test-local workspace-dashboard`).
