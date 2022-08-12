@@ -177,6 +177,7 @@ General Accessibility Training/Resources:
 1. [WebAIM Introduction to Accessibility](https://webaim.org/intro/)
 1. [Accessibility Overview by Mark Sadecki](https://drive.google.com/file/d/1vh9EVg__nAc31_fV6VsTY_SYWeh7-4EU/view?usp=sharing)
 1. [WCAG 2 Standards](https://www.w3.org/WAI/standards-guidelines/wcag/)
+1. [Tutorial that covers basic concepts with simple exercises](https://teachaccess.github.io/tutorial/)
 
 # Visual Design Notes
 This section is a work in progress. We will add notes on visual design preferences as questions come up from contributors.
