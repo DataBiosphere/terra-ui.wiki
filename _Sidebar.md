@@ -21,6 +21,7 @@
 - [[Reliability Strategy]]
 - [[Testing Thoughts]]
 - [[Mocking API Responses]]
+- [[Test failure notifications]]
 
 # Deploying
 - [[Automated deploys]]
