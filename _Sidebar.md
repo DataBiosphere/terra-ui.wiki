@@ -8,6 +8,7 @@
 - [[Firecloud in a Box]]
 - [[Time Sensitive Triage]]
 - [[Intro to UI development]]
+- [[Mixpanel]]
 
 # UX considerations
 - [[Input validation]]
