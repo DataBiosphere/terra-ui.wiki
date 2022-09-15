@@ -23,7 +23,7 @@
 - [[Testing Thoughts]]
 - [[Mocking API Responses]]
 - [[Test failure notifications]]
-- [[Running e2e tests against alpha/staging]]
+- [[Running e2e tests against alpha and staging]]
 
 # Deploying
 - [[Automated deploys]]
