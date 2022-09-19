@@ -1,14 +1,22 @@
-To add a feature flag, add a function to src/libs/config.js:
+To add a feature flag, add an entry to the list in [src/libs/feature-previews-config.js](https://github.com/DataBiosphere/terra-ui/blob/dev/src/libs/feature-previews-config.js).
+
+Each entry should contain an object with the keys:
+- id: A unique ID for the feature
+- title: A short label for the feature
+- description: A longer description for the feature
+- groups (optional): A list containing names of Terra groups for which the feature is available
+
+
+To check if a feature preview is enabled, call `isFeaturePreviewEnabled` (imported from src/libs/feature-previews.js) and pass it the ID of the feature.
 
 ```js
-export const isMyFeatureEnabled = () => getConfig().isMyFeatureEnabled
-```
+isFeaturePreviewEnabled('my-feature')
+``` 
 
-Call that function to check if the feature is enabled.
+All features listed in feature-previews-config.js will be shown on the [feature previews page](https://app.terra.bio/#feature-preview). If a feature preview is configured with groups, the feature will only be shown if the user is a member of one of the groups.
 
-To enable the feature, users can run the following in the [browser console](https://developer.chrome.com/docs/devtools/open/#console) and refresh the page.
+To enable/disable a feature outside of the feature preview page, use the `toggleFeaturePreview` function imported from src/libs/feature-previews.js.
+
 ```js
-window.configOverridesStore.set({ isMyFeatureEnabled: true })
+toggleFeaturePreview('my-feature', true)
 ```
-
-While a feature is enabled like this, a "Config overrides are in effect" message will be shown in the lower right corner of the window. The message also has a "clear" button to disable the feature.
