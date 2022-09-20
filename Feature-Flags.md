@@ -5,6 +5,8 @@ Each entry should contain an object with the keys:
 - title: A short label for the feature
 - description: A longer description for the feature
 - groups (optional): A list containing names of Terra groups for which the feature is available
+- documentationUrl (optional): Link to documentation for the feature
+- feedbackUrl (optional): Link to submit feedback for the feature
 
 
 To check if a feature preview is enabled, call `isFeaturePreviewEnabled` (imported from src/libs/feature-previews.js) and pass it the ID of the feature.
