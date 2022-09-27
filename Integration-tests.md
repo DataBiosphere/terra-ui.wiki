@@ -2,13 +2,24 @@ Integration and end to end tests are located in the `integration-tests` director
 
 ## Running the tests
 
+To run tests against a local UI:
+
 ```sh
-TERRA_SA_KEY=[full key json] LYLE_SA_KEY=[full key json] yarn test
+yarn test-local
 ```
 
 To run a specific test, pass the test name as an argument (for example: `yarn test-local workspace-dashboard`).
 
+The `test-local` script wraps `test` and automatically reads service account keys from Vault. Alternatively, those keys can be provided as environment variables and `yarn test` run directly.
+
+```sh
+TERRA_SA_KEY=$(vault read --format=json secret/dsde/alpha/common/firecloud-account.pem | jq .data) \
+LYLE_SA_KEY=$(vault read --format=json secret/dsde/terra/envs/common/lyle-user-service-account-key | jq .data) \
+yarn test
+```
+
 ### Configuration
+
 The following environment variables are parsed by the tests:
 
 - Service account credentials **(required)**:
@@ -20,6 +31,7 @@ The following environment variables are parsed by the tests:
   - Or both of:
     - `GCP_PROJECT`: GCP project containing the above secrets in Secret Manager, i.e. `terra-bueller`
     - `GOOGLE_APPLICATION_CREDENTIALS`: key file for Google App Engine default service account for `GCP_PROJECT`
+
 - `ENVIRONMENT`: Terra UI instance to test. Options: `local`, `dev`, `alpha`, `perf`, `staging`
   * _Default `local`_, which sets:
     - `BILLING_PROJECT`: used for workspace creation.
@@ -28,28 +40,14 @@ The following environment variables are parsed by the tests:
       * _Default `localhost:3000`_
     - `WORKFLOW_NAME`: workflow/method used for tests. Expects published config named `[name]-configured`.
       * _Default `echo_to_file`_
+- `HEADLESS`: By default, the browser will run in headless mode. Set this to to "false" to show a browser window.
+- `LOG_DIR`: Directory where to save test logs.
+  * _Default_ `/tmp/test-results`
 - `LYLE_URL`: URL for the service account allocator.
   * _Default `https://terra-lyle.appspot.com`_
 - `SCREENSHOT_DIR`: without this, screenshots won't be saved on test failure.
-- `LOG_DIR`: Directory where to save test logs.
-  * _Default_ `/tmp/test-results`
 - `TERRA_USER_EMAIL`: account that already has access to `BILLING_PROJECT`
   * _Default `Scarlett.Flowerpicker@test.firecloud.org`_
-
-### Convenient one-liner:
-
-```sh
-TERRA_SA_KEY=$(vault read --format=json secret/dsde/alpha/common/firecloud-account.pem | jq .data) \
-LYLE_SA_KEY=$(vault read --format=json secret/dsde/terra/envs/common/lyle-user-service-account-key | jq .data) \
-yarn test
-```
-Optionally, additional useful options are:
-
-```sh
-HEADLESS=false \
-ENVIRONMENT=[local|dev|alpha|perf|staging] \
-```
-By default, the tests will run headless against Terra UI running on your local machine.
 
 ### Debugging
 
