@@ -18,7 +18,7 @@
 - [[Importing Tools and Data]]
 
 # Testing
-- [[Running Tests]]
+- Running Tests
   - [[Unit tests]]
   - [[Integration tests]]
 - [[Reliability Strategy]]
