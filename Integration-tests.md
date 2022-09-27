@@ -1,8 +1,12 @@
+Integration and end to end tests are located in the `integration-tests` directory. These tests use [Puppeteer](https://pptr.dev/) to interact with Terra UI in a browser.
+
 ## Running the tests
 
 ```sh
 TERRA_SA_KEY=[full key json] LYLE_SA_KEY=[full key json] yarn test
 ```
+
+To run a specific test, pass the test name as an argument (for example: `yarn test-local workspace-dashboard`).
 
 ### Configuration
 The following environment variables are parsed by the tests:
