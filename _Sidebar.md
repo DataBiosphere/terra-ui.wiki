@@ -19,6 +19,8 @@
 
 # Testing
 - [[Running Tests]]
+  - [[Unit tests]]
+  - [[Integration tests]]
 - [[Reliability Strategy]]
 - [[Testing Thoughts]]
 - [[Mocking API Responses]]
