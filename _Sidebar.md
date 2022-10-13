@@ -1,18 +1,18 @@
 # Developing
-- [[Getting started]]
+- [[Getting Started]]
 - [[Contributor Guide]]
-- [[Pull requests]]
-- [[Editor configuration]]
-- [[How to find a PR site]]
+- [[Pull Requests]]
+- [[Editor Configuration]]
+- [[How to Find a PR Site]]
 - [[Feature Flags]]
 - [[Firecloud in a Box]]
 - [[Time Sensitive Triage]]
-- [[Intro to UI development]]
+- [[Intro to UI Development]]
 - [[Mixpanel]]
 
-# UX considerations
-- [[Input validation]]
-- [[Writing guidelines]]
+# UX Considerations
+- [[Input Validation]]
+- [[Writing Guidelines]]
 
 # Using Terra
 - [[Importing Tools and Data]]
@@ -24,17 +24,17 @@
 - [[Reliability Strategy]]
 - [[Testing Thoughts]]
 - [[Mocking API Responses]]
-- [[Test failure notifications]]
-- [[Running e2e tests against alpha and staging]]
+- [[Test Failure Notifications]]
+- [[Running e2e Tests against Alpha and Staging]]
 
 # Deploying
-- [[Automated deploys]]
-- [[Manual deploys to production]]
+- [[Automated Deploys]]
+- [[Manual Deploys to Production]]
 
 # Security and Maintenance
-- [[Updating dependencies]]
-- [[Dependabot security updates|Security and Maintenance#dependabot-security-updates]]
-- [[Service account key rotation|Security and Maintenance#service-account-key-rotation]]
-- [[Cleaning up App Engine versions|Security and Maintenance#cleaning-up-old-non-prod-app-engine-versions]]
-- [[Adjusting scheduled deploy time for DST|Security and Maintenance#adjusting-prod-deploy-time-for-daylight-savings-time-changes]]
-- [[Integration Tests' Service Accounts]]
+- [[Updating Dependencies]]
+- [[Dependabot Security Updates|Security and Maintenance#dependabot-security-updates]]
+- [[Service Account Key Rotation|Security and Maintenance#service-account-key-rotation]]
+- [[Cleaning up App Engine Versions|Security and Maintenance#cleaning-up-old-non-prod-app-engine-versions]]
+- [[Adjusting Scheduled Deploy Time for DST|Security and Maintenance#adjusting-prod-deploy-time-for-daylight-savings-time-changes]]
+- [[Service Accounts Used by Integration Tests]]
