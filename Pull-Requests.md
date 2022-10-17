@@ -10,3 +10,32 @@ Occasionally, a change in dev causes one or more tests to consistently fail. Usu
 In these cases, it's ok to merge a PR with those tests failing. If an apparently unrelated test consistently fails on a PR after a few re-runs, post in the terra-ui Slack channel.
 
 ## Other Requirements and Guidelines
+
+### For Authors
+
+#### Required
+* Prefix JIRA ticket (for compliance reasons) on PR title, followed by a brief reason for the PR; e.g. [IA-1234] Display Spark UIs
+* If you’re adding a MixPanel event, make sure to go through the [MixPanel Documentation Guide](https://github.com/DataBiosphere/terra-ui/wiki/Mixpanel). For any questions, utilize the Slack channel #mixpanel-help.
+
+#### Strongly Recommended
+* Have clear Jira ticket descriptions and acceptance criteria.
+* Have clear PR descriptions:
+  * Include screenshots and/or videos on PR description when feasible.
+  * Show the old vs. new.
+  * Include logs of manual testing completed.
+* Do not squash commits until your PR is ready to merge. This helps when reviewers check out code and pull new changes incrementally as they review.
+* If you’re adding/modifying an integration test or suspect a non-test change is likely to affect test behaviour, make sure to
+  * run the test ~100 times before merging the PR using [flake shaker](https://github.com/DataBiosphere/terra-ui/tree/dev/integration-tests#detecting-flakiness), to spot and address any flakiness,
+  * add new tests to [Slack notification configuration](https://github.com/DataBiosphere/terra-ui/blob/dev/integration-tests/slack/slack-notify-channels.json).
+* Write unit tests, especially for new code.
+#### Tips
+* Use the [draft PR](https://github.blog/2019-02-14-introducing-draft-pull-requests/) feature.
+  * If you’d like to open a PR that isn’t ready for review yet, open it as a draft PR so it’s easier for folks to be aware.
+  * Also put [DRAFT] in the title of the PR. This makes it easier to immediately spot and ignore draft PRs when GitHub sends notification emails.
+* How to help PR makers and reviewers communicate at which stage they are?
+  * Thumb comments when you agree with a comment and feel no need to elaborate.
+  * [Re-request review](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/requesting-a-pull-request-review) when you’re done addressing comments so reviewers get notified.
+  * Conversations should be resolved only by the person who first commented when they believe the comment was addressed.
+* Remember that smaller PRs are reviewed faster, larger PRs are reviewed exponentially slower.
+* Keep the scope tight.
+* [Review and comment your own code](https://leeorengel.com/review-comment-your-pull-requests/#:~:text=If%20you%20follow%20the%20advice,often%20uncover%20faulty%20logic%20mistakes.), adding comments that are only meant to be read at review-time (See an example [here](https://github.com/DataBiosphere/terra-ui/pull/3361#discussion_r965959059). Of course, if the comment makes sense to future readers, consider adding the comment in the actual committed code itself). This should reduce the round trips (from teammate to reviewer back to teammate) which are expensive. It also lets you leverage your knowledge of your teammates and indicates that you are considerate of the concerns they would typically raise. This increases team trust and shipping velocity.
