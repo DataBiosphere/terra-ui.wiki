@@ -39,3 +39,22 @@ In these cases, it's ok to merge a PR with those tests failing. If an apparently
 * Remember that smaller PRs are reviewed faster, larger PRs are reviewed exponentially slower.
 * Keep the scope tight.
 * [Review and comment your own code](https://leeorengel.com/review-comment-your-pull-requests/#:~:text=If%20you%20follow%20the%20advice,often%20uncover%20faulty%20logic%20mistakes.), adding comments that are only meant to be read at review-time (See an example [here](https://github.com/DataBiosphere/terra-ui/pull/3361#discussion_r965959059). Of course, if the comment makes sense to future readers, consider adding the comment in the actual committed code itself). This should reduce the round trips (from teammate to reviewer back to teammate) which are expensive. It also lets you leverage your knowledge of your teammates and indicates that you are considerate of the concerns they would typically raise. This increases team trust and shipping velocity.
+
+### For Reviewers
+
+#### Strongly Recommended
+* Mention how you manually tested the PR on a locally deployed UI or a PR site. All team reviews are expected to include such testing.
+* While submitting a review, clarify any expectation around what must be changed, and whether the change is required to merge the PR or it can be done after merging the PR.
+
+#### Tips
+* It’s okay to approve a PR without waiting for a comment to be addressed, to speed things up, when one or both of the following apply:
+  * You didn't consider not addressing the comment a blocker to merge the PR.
+  * You trust that the author will address the comment prior to merging, and if they happen to not, it wouldn't be a huge deal.
+
+### References
+* [A Pull Request is a Conversation](https://medium.com/@_heathercodes/a-pull-request-is-a-conversation-8ab467c17b6b)
+* [How to Make Your Code Reviewer Fall in Love with You](https://mtlynch.io/code-review-love/)
+* [Compassionate—Yet Candid—Code Reviews](https://www.youtube.com/watch?v=Ea8EiIPZvh0)
+* [Implementing a Strong Code-Review Culture](https://www.youtube.com/watch?v=PJjmw9TRB7s)
+* [Review and comment your own code](https://leeorengel.com/review-comment-your-pull-requests/#:~:text=If%20you%20follow%20the%20advice,often%20uncover%20faulty%20logic%20mistakes.)
+* [Feedback Ladders: How We Encode Code Reviews at Netlify](https://www.netlify.com/blog/2020/03/05/feedback-ladders-how-we-encode-code-reviews-at-netlify)
