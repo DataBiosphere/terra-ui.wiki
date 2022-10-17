@@ -14,11 +14,11 @@ In these cases, it's ok to merge a PR with those tests failing. If an apparently
 ### For Authors
 
 #### Required
-* Prefix JIRA ticket (for compliance reasons) on PR title, followed by a brief reason for the PR; e.g. [IA-1234] Display Spark UIs
-* If you’re adding a MixPanel event, make sure to go through the [MixPanel Documentation Guide](https://github.com/DataBiosphere/terra-ui/wiki/Mixpanel). For any questions, utilize the Slack channel #mixpanel-help.
+* Prefix JIRA ticket (for compliance reasons) on PR title, followed by a brief reason for the PR; e.g. `[IA-1234] Display Spark UIs`
+* If you’re adding a MixPanel event, make sure to go through the [MixPanel Documentation Guide](https://github.com/DataBiosphere/terra-ui/wiki/Mixpanel). For any questions, utilize the Slack channel `#mixpanel-help`.
 
 #### Strongly Recommended
-* Have clear Jira ticket descriptions and acceptance criteria.
+* Have clear JIRA ticket descriptions and acceptance criteria.
 * Have clear PR descriptions:
   * Include screenshots and/or videos on PR description when feasible.
   * Show the old vs. new.
@@ -31,9 +31,9 @@ In these cases, it's ok to merge a PR with those tests failing. If an apparently
 #### Tips
 * Use the [draft PR](https://github.blog/2019-02-14-introducing-draft-pull-requests/) feature.
   * If you’d like to open a PR that isn’t ready for review yet, open it as a draft PR so it’s easier for folks to be aware.
-  * Also put [DRAFT] in the title of the PR. This makes it easier to immediately spot and ignore draft PRs when GitHub sends notification emails.
+  * Also put `[DRAFT]` in the title of the PR. This makes it easier to immediately spot and ignore draft PRs from the notification email body.
 * How to help PR makers and reviewers communicate at which stage they are?
-  * Thumb comments when you agree with a comment and feel no need to elaborate.
+  * 👍🏼 comments when you agree with a comment and feel no need to elaborate.
   * [Re-request review](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/requesting-a-pull-request-review) when you’re done addressing comments so reviewers get notified.
   * Conversations should be resolved only by the person who first commented when they believe the comment was addressed.
 * Remember that smaller PRs are reviewed faster, larger PRs are reviewed exponentially slower.
