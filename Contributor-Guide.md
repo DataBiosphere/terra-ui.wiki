@@ -163,7 +163,7 @@ When writing and reviewing PRs, remember to check your interface for accessibili
 1. All images have the `alt` attribute present (if image is only decorative, use empty string for value)
 1. Headings are used logically in descending order (H1, H2, H3, etc.)
 
-There are several static analysis tools that you can use to catch many of the common issues. For example:
+There are several static analysis tools that you can use to catch many of the common issues. Note that axe is enabled by default in development mode, so if you open the JavaScript console while running Terra locally you will see accessibility errors/warnings as you navigate Terra. Here are links to other options/plugins that can be run on demand in any environment:
 1. [axe Dev Tools](https://www.deque.com/axe/)
 1. [ANDI](https://www.ssa.gov/accessibility/andi/help/install.html)
 1. [Lighthouse](https://developers.google.com/web/tools/lighthouse), built into Chrome dev tools
@@ -178,6 +178,10 @@ General Accessibility Training/Resources:
 1. [Accessibility Overview by Mark Sadecki](https://drive.google.com/file/d/1vh9EVg__nAc31_fV6VsTY_SYWeh7-4EU/view?usp=sharing)
 1. [WCAG 2 Standards](https://www.w3.org/WAI/standards-guidelines/wcag/)
 1. [Tutorial that covers basic concepts with simple exercises](https://teachaccess.github.io/tutorial/)
+
+Automated testing options (automated testing can catch about half of all accessibility issues):
+1. Integration tests can call [verifyAccessibility](https://github.com/DataBiosphere/terra-ui/pull/3432/files#diff-3d37ab22f3f62488a5f2e31af2af8c2a5cfca845fdc4bf5c8195c6d5815de442R271) to check for accessibility errors anywhere on the current page. This will verify color contrast of enabled items, among catching other issues that can be statically detected.
+1. Unit tests that render components can use [toHaveNoViolations](https://github.com/DataBiosphere/terra-ui/pull/3449/files#diff-7d4292861b3947131d3928fff833cd84c19d84eae01bc3c90f467633d9129d0fR64) to look for accessibility issues in the rendered component. Note that color contrast _cannot_ be verified with this type of test, as the component rendered in a virtual DOM.  
 
 # Visual Design Notes
 This section is a work in progress. We will add notes on visual design preferences as questions come up from contributors.
