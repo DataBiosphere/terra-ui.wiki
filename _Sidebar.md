@@ -6,7 +6,6 @@
 - [[How to Find a PR Site]]
 - [[Feature Flags]]
 - [[Firecloud in a Box]]
-- [[Time Sensitive Triage]]
 - [[Intro to UI Development]]
 - [[Mixpanel]]
 
