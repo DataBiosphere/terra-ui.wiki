@@ -1,14 +1,17 @@
-1. We use Node 16 (the current LTS) and Yarn. On Darwin with Homebrew:
+1. We use Node.js 18 and Yarn. See https://nodejs.org/en/download/ for options for installing Node.js.
+2. Install "unplugged" dependencies.
 
 ```sh
-brew install node@16 yarn; brew link node@16 --force --overwrite
+yarn install
 ```
 
-2. Start development server, which will report any lint violations as well:
+3. Start development server, which will report any lint violations as well:
 
 ```sh
 yarn start
 ```
+
+4. Open http://localhost:3000 in a browser.
 
 ## Testing
 
