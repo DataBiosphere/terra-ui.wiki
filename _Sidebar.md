@@ -5,6 +5,7 @@
 - [[Editor Configuration]]
 - [[How to Find a PR Site]]
 - [[Feature Flags]]
+- [[BEEs]]
 - [[Firecloud in a Box]]
 - [[Intro to UI Development]]
 - [[Mixpanel]]
