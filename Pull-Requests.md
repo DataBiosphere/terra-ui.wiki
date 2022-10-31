@@ -15,7 +15,8 @@ In these cases, it's ok to merge a PR with those tests failing. If an apparently
 
 #### Required
 * Prefix JIRA ticket (for compliance reasons) on PR title, followed by a brief reason for the PR; e.g. `[IA-1234] Display Spark UIs`
-* If you’re adding a MixPanel event, make sure to go through the [MixPanel Documentation Guide](https://github.com/DataBiosphere/terra-ui/wiki/Mixpanel). For any questions, utilize the Slack channel `#mixpanel-help`.
+* If you are changing an existing file's name and/or path, make sure [CODEOWNERS](https://github.com/DataBiosphere/terra-ui/blob/dev/.github/CODEOWNERS) are updated accordingly if applicable.
+* If you are adding a MixPanel event, make sure to go through the [MixPanel Documentation Guide](https://github.com/DataBiosphere/terra-ui/wiki/Mixpanel). For any questions, utilize the Slack channel `#mixpanel-help`.
 
 #### Strongly Recommended
 * Have clear JIRA ticket descriptions and acceptance criteria.
