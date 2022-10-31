@@ -15,7 +15,6 @@ In these cases, it's ok to merge a PR with those tests failing. If an apparently
 
 #### Required
 * Prefix JIRA ticket (for compliance reasons) on PR title, followed by a brief reason for the PR; e.g. `[IA-1234] Display Spark UIs`
-* If you are changing an existing file's name and/or path, make sure [CODEOWNERS](https://github.com/DataBiosphere/terra-ui/blob/dev/.github/CODEOWNERS) are updated accordingly if applicable.
 * If you are adding a MixPanel event, make sure to go through the [MixPanel Documentation Guide](https://github.com/DataBiosphere/terra-ui/wiki/Mixpanel). For any questions, utilize the Slack channel `#mixpanel-help`.
 
 #### Strongly Recommended
@@ -29,6 +28,8 @@ In these cases, it's ok to merge a PR with those tests failing. If an apparently
   * run the test ~100 times before merging the PR using [flake shaker](https://github.com/DataBiosphere/terra-ui/tree/dev/integration-tests#detecting-flakiness), to spot and address any flakiness,
   * add new tests to [Slack notification configuration](https://github.com/DataBiosphere/terra-ui/blob/dev/integration-tests/slack/slack-notify-channels.json).
 * Write unit tests, especially for new code.
+* If you are changing an existing file's name and/or path, make sure [CODEOWNERS](https://github.com/DataBiosphere/terra-ui/blob/dev/.github/CODEOWNERS) are updated accordingly, if applicable.
+
 #### Tips
 * Use the [draft PR](https://github.blog/2019-02-14-introducing-draft-pull-requests/) feature.
   * If you’d like to open a PR that isn’t ready for review yet, open it as a draft PR so it’s easier for folks to be aware.
