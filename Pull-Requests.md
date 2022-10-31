@@ -28,7 +28,6 @@ In these cases, it's ok to merge a PR with those tests failing. If an apparently
   * run the test ~100 times before merging the PR using [flake shaker](https://github.com/DataBiosphere/terra-ui/tree/dev/integration-tests#detecting-flakiness), to spot and address any flakiness,
   * add new tests to [Slack notification configuration](https://github.com/DataBiosphere/terra-ui/blob/dev/integration-tests/slack/slack-notify-channels.json).
 * Write unit tests, especially for new code.
-* If you are changing an existing file's name and/or path, make sure [CODEOWNERS](https://github.com/DataBiosphere/terra-ui/blob/dev/.github/CODEOWNERS) are updated accordingly, if applicable.
 
 #### Tips
 * Use the [draft PR](https://github.blog/2019-02-14-introducing-draft-pull-requests/) feature.
