@@ -6,6 +6,14 @@ Pull requests must be approved by at least two people. You can request review fr
 
 Integration tests against the dev environment will automatically be run when a branch is pushed. Currently, branch protection rules do not require tests to pass in order for a PR to be merged. However, the general expectation is that tests should pass before merging. In the case of flaky test failures that are apparently unrelated to the PR, re-running the tests a few times is preferred over merging with failing tests.
 
+To rerun tests, go to the CircleCI page for the workflow (linked from "Details" in the PR status for integration tests).
+![Screen Shot 2022-11-01 at 9 54 42 AM](https://user-images.githubusercontent.com/1156625/199252805-319f72d6-1566-477e-ad4b-24ff5ab0e64d.png)
+
+Open the "Rerun" menu and click either "Rerun Workflow from Start" to rerun all steps (build, deploy PR, etc.) or "Rerun Workflow from Failed" to rerun only the failed jobs.
+![Screen Shot 2022-11-01 at 9 58 51 AM](https://user-images.githubusercontent.com/1156625/199252960-f0146aaf-2ee0-4860-998d-8b54fe37b32c.png)
+
+If you do not have permission to rerun workflows on CircleCI, login to CircleCI with your GitHub account.
+
 Occasionally, a change in dev causes one or more tests to consistently fail. Usually these are announced in the terra-ui Slack channel.
 In these cases, it's ok to merge a PR with those tests failing. If an apparently unrelated test consistently fails on a PR after a few re-runs, post in the terra-ui Slack channel.
 
