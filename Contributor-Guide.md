@@ -61,40 +61,7 @@ We would like our contributors to understand the principles behind our code base
     * Provide clear error messages where appropriate
 
 # Coding Style
-1. We use react-hyperscript-helpers rather than JSX to keep our code base cleaner
-     * Hyperscript helpers allows developers to remain in a javascript context rather than having to make a mental context switch to an XML templating language while developing
-
-2. Use Lodash/fp for data transformation and functional utility
-     * fp is the functional programming variant of Lodash designed for better composability, with immutability and auto currying built in
-     * This allows us to keep the data simple and not tie the data or shape of the data directly into our UI components
-     * We generally prefer Lodash utilities over native functions
-  
-3. Use function instead of class components
-     * Function components better support our functional coding style 
-     * Use React hooks instead of lifecycle methods in a function component
-       * If you need more custom behavior look at the code base for our custom hooks
-       * All custom hooks will be prefixed with "use" (e.g. useOnMount)
-       
-4. Reduce the amount of state in your functions and components - what is the minimum state needed?
-     * Don't save derived state: retain a single source of truth
-       
-5. We style our components directly using the `style` prop 
-     * This keeps the styling close to the code allowing developers to easily add styles without having to switch contexts to CSS or another file
-     * This also prevents developers from having to deal with CSS classes and side effects of the cascade
-
-6. Be sure any components you add to the page have the appropriate aria-labels and keyboard accessibility
-
-7. Destructure values down to the most atomic property in most cases
-
-8. Be mindful when using conditionals
-    * Use reasonable default values when appropriate rather than using imperative code or conditionals 
-    * We use [short circuit evaluation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_Operators#Short-circuit_evaluation) for conditionals with a boolean result
-
-9. Prefer `const` over `var` or `let`
-    * Re-assignable variables introduce additional state and potentially side effects into a function. This can make it difficult to reason about the code and potentially introduce bugs
-
-10. Lint your code using the [ESLint rule set](https://github.com/DataBiosphere/terra-ui/blob/dev/.eslintrc.js)
-    * Using an eslint plugin with your IDE will improve your developer experience while working with the codebase
+[This section is being revamped.](https://docs.google.com/document/d/1cwQ2IckdSBPqVYUGLjk-Z1zq6qwunml4wkavPoDH48s) Stay tuned!
 
 # Coding Practices
 
