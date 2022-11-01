@@ -35,10 +35,14 @@
 * Specific technologies:
   * JSON file, JSON formatted data
   * .ipynb file 
+* Use the string `OK` instead of `Ok` or `ok`.
 
 ### Commas
 * Oxford comma 
   * Ex: _This book is dedicated to my parents, Ayn Rand and God_ should be _This book is dedicated to my parents, Ayn Rand, and God_
+
+### Period (full stop)
+* End a user-facing complete sentence with a period (`.`), unless it's a question.
 
 ### Spacing
 * Use one space between sentences
