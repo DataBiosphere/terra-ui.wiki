@@ -20,7 +20,6 @@ You might start by checking out [this welcome slide show](https://docs.google.co
 6. [create-react-app](https://github.com/facebook/create-react-app) / [react-scripts](https://github.com/facebook/create-react-app/blob/main/packages/cra-template/template/README.md)
 
 # Our Coding Philosophy
-
 We would like our contributors to understand the principles behind our code base. With this information we hope to make it easier for you to contribute and understand why we have made certain decisions in our code. As you read through the document you should see these philosophies emerge in our coding style and practices.
 
 1. Write simple code: clear, concise and easy to understand
@@ -60,11 +59,88 @@ We would like our contributors to understand the principles behind our code base
     * Use tools that keep the environment simple and straightforward to use
     * Provide clear error messages where appropriate
 
-# Coding Style
-[This section is being revamped.](https://docs.google.com/document/d/1cwQ2IckdSBPqVYUGLjk-Z1zq6qwunml4wkavPoDH48s) Stay tuned!
+# Coding Guidelines
+## General
+* Use [react-hyperscript-helpers](https://github.com/Jador/react-hyperscript-helpers) rather than JSX or TSX.
+  * Hyperscript helpers allow developers to remain in a Javascript context rather than having to make a mental context switch to an XML templating language while developing.
+* Prefer `const` over `var` or `let`
+  * Re-assignable variables introduce additional state and potentially side effects into a function. This can make it difficult to reason about the code and increases the likelihood of bugs.
+* Use `!!` when a non-boolean constant is used in a logical operation
+  * e.g. `!!myObjects && doSomethingWith(myObjects))`
+  * Note that `!!0 === false` evaluates to `true`, so this is not a workaround for JavaScript's poor decisions around falsy values.
+  * `condition && element` is a [pattern frequently used to conditionally render elements in React](https://reactjs.org/docs/conditional-rendering.html#inline-if-with-logical--operator). `0`is falsy, but if `condition` is equal to `0`, then React will render a `0` as opposed to rendering nothing if `condition` is `false`, `null`, or `undefined`. Coercing to a boolean avoids this. 
+* While encoding URLs for network requests, use `qs.stringify` to properly format query strings: i.e. `qs.stringify({ thing1: 'hello', thing2: variable })` will give you `thing1=hello&thing2=${variable}`, but will take care of any escaping for you.
+  * Note that the question mark `?` is not included. The browser considers `http://localhost/` and `http://localhost/?` to be different URLs.
+* Consider destructuring values down to the most atomic property in most cases (e.g. `const { prop1, prop2 } = someObj`).
+  * Pulling out only what you need rather than taking the entire object even when you are not using it, makes code easier to reason about.
+  * It also allows for defining default values and aliases in one place rather than scattering them throughout call sites.
+  * Sometimes pulling out too many properties and/or nested properties can be cumbersome and make code more difficult to read. Therefore we are not recommending using this technique in every case.
+* Conditional logic adds complexity, so use it judiciously.
+  * Use reasonable default values when appropriate rather than using imperative code or conditionals.
+  * We use [short circuit evaluation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Logical_AND#short-circuit_evaluation) when the entire expression can fit into a single line.
+
+## Naming Conventions
+* Use verbs for methods and nouns for classes and constants.
+* Use camelCase (not UPPER_CASE) variable names, including for those whose values never change.
+  * Most variables should be declared with `const`, so there is no reason to give them special casing treatment.
+  * For components and classes, we capitalize the initial (a.k.a. TitleCase).
+* For folder names, use kebab-case.
+  * Kebab-case is preferred when constraints allow. snake_case readability suffers whenever it is displayed with a border or underline.
+* For strings, default to using the case from the API unless it’s only for display.
+  * The goal is to preserve the data’s fundamental structure as much as possible from get => render => post.
+
+## Images
+The steps below can substantially reduce the size of an image, which can improve usability in many cases, especially on slower network connections:
+* When checking in svg files to images folder, first run yarn optimize-image-svgs on them.
+* When checking in image files, first drag and drop them on the website [squoosh](https://squoosh.app/) or [tinypng](https://tinypng.com/), and then check in the optimized versions.
+
+## React
+* Use `function` instead of `class` components.
+  * Function components better support our functional coding style.
+  * They use React hooks instead of lifecycle methods in a function component.
+    * If you need more custom behavior, look at the code base for our custom hooks.
+    * Custom hooks will be prefixed with `use` (e.g. `useOnMount`).
+* Reduce the amount of state in your functions and components - what is the minimum state needed?
+  * Don't save derived state: retain a single source of truth.
+* Conserve vertical space. For example, prefer:
+```
+h(MyComponent, {
+  …
+}, [
+  …
+])
+```
+to:
+```
+h(
+  MyComponent,
+  {
+    …
+  },
+  [
+    …
+  ]
+)
+```
+  * Concision improves macro-readability by maximizing the amount of context visible in a given screen area.
+* Try to limit line length to 120.
+  * Line length is inversely correlated with readability and not all tools have acceptable soft-wrapping support.
+* Use CSS-native functions (e.g. calc) only when Javascript functions aren’t sufficient (e.g. when one needs to use a relative value like ‘rem’ as part of a calculation).
+  * This helps to limit the expertise required to be productive in the codebase.
+* Import as namespace when it's a lib of things with generic or context-specific names (e.g. `import * as Utils from 'src/libs/utils'`).
+  * Search for `import * as` in the codebase to see more examples.
+  * This practice helps with namespacing.
+
+## Styling
+* Style components directly using the `style` prop.
+  * This keeps the styling close to the code allowing developers to easily add styles without having to switch contexts to CSS or another file.
+  * We can take advantage of all existing tools and patterns to enable partitioning and sharing of styles, since they do not require special treatment.
+  * This also prevents developers from having to deal with CSS classes and side effects of the cascade.
+
+# Typescript
+This section is [WIP](https://docs.google.com/document/d/17jMMUyBABc6HFCsbfj6MURWHqpFxWC1f0zielaiw73s).
 
 # Coding Practices
-
 1. Keeping code simple is easier said than done. 
      * Some general thoughts on simplicity to take into account when contributing code
        * Could someone else explain your code?
