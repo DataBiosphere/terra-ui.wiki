@@ -69,6 +69,7 @@ We would like our contributors to understand the principles behind our code base
   * e.g. `!!myObjects && doSomethingWith(myObjects))`
   * Note that `!!0 === false` evaluates to `true`, so this is not a workaround for JavaScript's poor decisions around falsy values.
   * `condition && element` is a [pattern frequently used to conditionally render elements in React](https://reactjs.org/docs/conditional-rendering.html#inline-if-with-logical--operator). `0`is falsy, but if `condition` is equal to `0`, then React will render a `0` as opposed to rendering nothing if `condition` is `false`, `null`, or `undefined`. Coercing to a boolean avoids this. 
+* Only use `?` (optional chaining) if the object you are accessing a property or function from could legitimately be null or undefined, and your code is robust to the returned value of the optional chaining being undefined. Optional chaining prevents an exception from being thrown, but it should not be used indiscriminately.
 * While encoding URLs for network requests, use `qs.stringify` to properly format query strings: i.e. `qs.stringify({ thing1: 'hello', thing2: variable })` will give you `thing1=hello&thing2=${variable}`, but will take care of any escaping for you.
   * Note that the question mark `?` is not included. The browser considers `http://localhost/` and `http://localhost/?` to be different URLs.
 * Consider destructuring values down to the most atomic property in most cases (e.g. `const { prop1, prop2 } = someObj`).
