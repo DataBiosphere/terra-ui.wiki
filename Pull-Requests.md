@@ -38,6 +38,9 @@ In these cases, it's ok to merge a PR with those tests failing. If an apparently
 * Write unit tests, especially for new code.
 
 #### Tips
+* Keep the scope tight.
+  * Remember that smaller PRs are reviewed faster, larger PRs are reviewed exponentially slower.
+  * Whenever possible, make separate PRs for refactoring changes (e.g. linting rule changes/additions affecting existing code) vs. functional changes.
 * Use the [draft PR](https://github.blog/2019-02-14-introducing-draft-pull-requests/) feature.
   * If you’d like to open a PR that isn’t ready for review yet, open it as a draft PR so it’s easier for folks to be aware.
   * Also put `[DRAFT]` in the title of the PR. This makes it easier to immediately spot and ignore draft PRs from the notification email body.
@@ -45,8 +48,6 @@ In these cases, it's ok to merge a PR with those tests failing. If an apparently
   * 👍🏼 comments when you agree with a comment and feel no need to elaborate.
   * [Re-request review](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/requesting-a-pull-request-review) when you’re done addressing comments so reviewers get notified.
   * Conversations should be resolved only by the person who first commented when they believe the comment was addressed.
-* Remember that smaller PRs are reviewed faster, larger PRs are reviewed exponentially slower.
-* Keep the scope tight.
 * [Review and comment your own code](https://leeorengel.com/review-comment-your-pull-requests/#:~:text=If%20you%20follow%20the%20advice,often%20uncover%20faulty%20logic%20mistakes.), adding comments that are only meant to be read at review-time (See an example [here](https://github.com/DataBiosphere/terra-ui/pull/3361#discussion_r965959059). Of course, if the comment makes sense to future readers, consider adding the comment in the actual committed code itself). This should reduce the round trips (from teammate to reviewer back to teammate) which are expensive. It also lets you leverage your knowledge of your teammates and indicates that you are considerate of the concerns they would typically raise. This increases team trust and shipping velocity.
 
 ### For Reviewers
