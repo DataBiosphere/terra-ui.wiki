@@ -111,25 +111,25 @@ The steps below can substantially reduce the size of an image, which can improve
 * Reduce the amount of state in your functions and components - what is the minimum state needed?
   * Don't save derived state: retain a single source of truth.
 * Conserve vertical space. For example, prefer:
-```
-h(MyComponent, {
-  …
-}, [
-  …
-])
-```
-to:
-```
-h(
-  MyComponent,
-  {
+  ```
+  h(MyComponent, {
     …
-  },
-  [
+  }, [
     …
-  ]
-)
-```
+  ])
+  ```
+  to:
+  ```
+  h(
+    MyComponent,
+    {
+      …
+    },
+    [
+      …
+    ]
+  )
+  ```
   * Concision improves macro-readability by maximizing the amount of context visible in a given screen area.
 * Try to limit line length to 120.
   * Line length is inversely correlated with readability and not all tools have acceptable soft-wrapping support.
