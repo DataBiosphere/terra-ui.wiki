@@ -2,7 +2,7 @@
 - [Table of Contents](#table-of-contents)
 - [Libraries and Technologies](#libraries-and-technologies)
 - [Our Coding Philosophy](#our-coding-philosophy)
-- [Coding Style](#coding-style)
+- [Coding Guidelines](#coding-guidelines)
 - [Coding Practices](#coding-practices)
 - [Accessibility](#accessibility)
 - [Visual Design Notes](#visual-design-notes)
@@ -94,6 +94,13 @@ We would like our contributors to understand the principles behind our code base
 The steps below can substantially reduce the size of an image, which can improve usability in many cases, especially on slower network connections:
 * When checking in svg files to images folder, first run yarn optimize-image-svgs on them.
 * When checking in image files, first drag and drop them on the website [squoosh](https://squoosh.app/) or [tinypng](https://tinypng.com/), and then check in the optimized versions.
+
+## Lodash
+* We prefer [Lodash FP functions](https://github.com/lodash/lodash/wiki/FP-Guide) over native functions for the following reasons:
+  * Lodash FP functions have auto-currying built in. This is especially useful for composability. If someone wants to add functionality, it makes it easy to do something like add the function to a flow.
+  * Lodash FP will not mutate an array. In the case of native slice, it also returns a new array. Beware there are other functions that can mutate (e.g. `push`/`pop`).
+  * Mixing native and Lodash functions can lead to confusion about behavior.
+* Use `_.get()` for its auto-currying, or when describing a path in an object that contains multiple variables, and otherwise use optional chaining.
 
 ## React
 * Use `function` instead of `class` components.
