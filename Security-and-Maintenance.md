@@ -37,7 +37,7 @@ Every three months, the service account key used by CircleCI to deploy Terra UI 
 * Add the new `.json` key file (that you downloaded at the beginning) to `Vault` (e.g. `vault write secret/dsp/service-accts/bvdp-saturn-prod-sa-2021-12-14.json @/Users/<your username>/Downloads/<new sa file name>.json`).
 
 # Dependabot Security Updates
-In order to see [Dependabot alerts](https://github.com/DataBiosphere/terra-ui/security/dependabot), your account must be added by a maintainer to the list of people who get notified. 
+In order to see the [Dependabot alerts](https://github.com/DataBiosphere/terra-ui/security/dependabot), your GitHub handle must be added to the GitHub team [TerraUISecurityAlertAccess](https://github.com/orgs/DataBiosphere/teams/terrauisecurityalertaccess). You may also want to check your [personal notifications](https://docs.github.com/en/code-security/dependabot/dependabot-alerts/configuring-notifications-for-dependabot-alerts#configuring-notifications-for-dependabot-alerts) for any filtering.
 
 A lot of the Dependabot alerts can be safely dismissed. These are all valid reasons for dismissing the alerts:
 * The alert is for a library version that is only used by integration tests, development tools or a library that is only used in the packaging of our code (for example, packaging CSS), and thus not exposed to users. To figure this out, use `yarn why -R LIBRARY_NAME`. For instance, if you see a root node name in the `yarn why` output that reads `terra-integration-tests@workspace:integration-tests`, we know that the library is used by `integration-tests`. `yarn why -R --json LIBRARY_NAME | jq '.value'` can also be helpful in seeing the root packages at a glance without the entire tree.
