@@ -41,7 +41,8 @@ The following environment variables are parsed by the tests:
       * _Default `https://bvdp-saturn-dev.appspot.com`_
     - `WORKFLOW_NAME`: workflow/method used for tests. Expects published config named `[name]-configured`.
       * _Default `echo_to_file`_
-- `HEADLESS`: By default, the browser will run in headless mode. Set this to to "false" to show a browser window.
+- `HEADLESS`: By default, the browser will run in headless mode. Set this to `false` to show a browser window.
+- `SLOW`: Set to `true` for the test to pause briefly in between executing commands.
 - `LOG_DIR`: Directory where to save test logs.
   * _Default_ `/tmp/test-results`
 - `LYLE_URL`: URL for the service account allocator.
