@@ -1,6 +1,7 @@
 Integration and end to end tests are located in the `integration-tests` directory. These tests use [Puppeteer](https://pptr.dev/) to interact with Terra UI in a browser.
 
 ## Running the tests
+(From within the `integration-tests` folder)
 
 To run tests against a local UI:
 
