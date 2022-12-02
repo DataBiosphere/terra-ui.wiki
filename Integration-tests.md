@@ -1,12 +1,17 @@
 Integration and end to end tests are located in the `integration-tests` directory. These tests use [Puppeteer](https://pptr.dev/) to interact with Terra UI in a browser.
 
 ## Running the tests
-(From within the `integration-tests` folder)
 
-To run tests against a local UI:
+First, connect to the **VPN**. Run tests (from within the `integration-tests` folder) against a local UI:
 
 ```sh
 yarn test-local
+```
+
+To rerun failed tests:
+
+```sh
+yarn test-local --onlyFailures
 ```
 
 To run a specific test, pass the test name as an argument (for example: `yarn test-local workspace-dashboard`).
