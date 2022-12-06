@@ -63,12 +63,12 @@ Prod deploy time has been chosen as `11am Eastern Time`. See [this PR](https://g
 
 Terra UI is a Google App Engine application. Every time CircleCI deploys Terra UI, it creates a new version. App Engine allows a maximum of 210 versions of any app. Therefore, we must periodically clean up old versions.
 
-In prod, there is an automated script to handle the cleanup. In non-prod (dev, alpha, staging, and perf) there is a manual script which should be run instead:
+In `prod`, there is an automated script to handle the cleanup. In non-`prod` (`dev`, `alpha`, `staging`) there is a manual script which should be run instead:
 
-1. Ensure you have [`jq`](https://formulae.brew.sh/formula/jq) installed beforehand
-2. Ensure that you are logged in to the correct `gcloud` account that has app engine deletion permission
-3. `git clone` the Terra UI repository or download the script from https://github.com/DataBiosphere/terra-ui/tree/dev/scripts
-4. Run the `delete-old-app-engine-versions.sh` script and specify the environment to delete, which will prompt you to confirm deletion of old app engine resources in that environment
+1. Ensure you have [`jq`](https://formulae.brew.sh/formula/jq) installed beforehand.
+2. Ensure that you are logged in to the correct `gcloud` account that has app engine deletion permission.
+3. `git clone` the Terra UI repository or download the script from https://github.com/DataBiosphere/terra-ui/tree/dev/scripts.
+4. Run the `delete-old-app-engine-versions.sh` script and specify the environment to delete, which will prompt you to confirm deletion of old app engine resources in that environment.
 
 You're done! Thank you for your service!
 
