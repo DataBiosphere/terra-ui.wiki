@@ -4,6 +4,12 @@ Pull requests must be approved by at least two people. You can request review fr
 
 ## Tests
 
+Unit tests are run on PR creation and follow-up PR commits.  They must pass before merging.  Code/Branch coverage should be 80%/80% or above for new code.  A best effort is expected for existing code.
+
+More info in:
+  * [Unit Testing Guide - Typescript](https://docs.google.com/document/d/1bZ1uc6uSQ-CzydcVRDhcKpAqFIGh13yZNzu_lrSffqM/edit#)
+  * [Unit Testing Guide - JavaScript](https://docs.google.com/document/d/1IUk0OfVs1C6FTrbHFEpim_u3UJWcdHONpX5f59tNp3Q/edit#)
+
 Integration tests against the dev environment will automatically be run when a branch is pushed. Currently, branch protection rules do not require tests to pass in order for a PR to be merged. However, the general expectation is that tests should pass before merging. In the case of flaky test failures that are apparently unrelated to the PR, re-running the tests a few times is preferred over merging with failing tests.
 
 To rerun tests, go to the CircleCI page for the workflow (linked from "Details" in the PR status for integration tests).
