@@ -149,6 +149,13 @@ The steps below can substantially reduce the size of an image, which can improve
 This section is [WIP](https://docs.google.com/document/d/17jMMUyBABc6HFCsbfj6MURWHqpFxWC1f0zielaiw73s).
 
 # Coding Practices
+1. Write unit-testable code
+     * And write the unit tests for it
+     * Follow SOLID principles
+     * Avoid creating/keeping large components that do too much
+     * More info in:
+       * [Unit Testing Guide - Typescript](https://docs.google.com/document/d/1bZ1uc6uSQ-CzydcVRDhcKpAqFIGh13yZNzu_lrSffqM/edit#)
+       * [Unit Testing Guide - JavaScript](https://docs.google.com/document/d/1IUk0OfVs1C6FTrbHFEpim_u3UJWcdHONpX5f59tNp3Q/edit#)
 1. Keeping code simple is easier said than done. 
      * Some general thoughts on simplicity to take into account when contributing code
        * Could someone else explain your code?
