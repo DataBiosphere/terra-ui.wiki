@@ -1,3 +1,11 @@
+Unit tests can mock API calls, and other dependencies more directly with Jest’s module mocking capabilities.  See:
+  * [Unit Testing Guide - Typescript](https://docs.google.com/document/d/1bZ1uc6uSQ-CzydcVRDhcKpAqFIGh13yZNzu_lrSffqM/edit#)
+  * [Unit Testing Guide - JavaScript](https://docs.google.com/document/d/1IUk0OfVs1C6FTrbHFEpim_u3UJWcdHONpX5f59tNp3Q/edit#)
+
+But for tests in the Puppeteer test suite (end2end) or manual testing, The following pattern can be helpful.
+
+***
+
 API responses can be mocked by setting `window.ajaxOverridesStore`.
 
 The store should contain an array, where each item is an object with two properties:
