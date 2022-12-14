@@ -1,17 +1,20 @@
-* purpose: information signalling/monitoring
-* should not be able to block a merge or deploy programatically by failing
-* ~~should be in its own repo~~ _should be in same repo_
-    * _for the time being, copy things if reusing for other service rather than centralize, e.g. Job Manager_
-    * ~~clear it’s Terra test, not Terra UI test~~
-    * Saturn team should own it, QA should feel ownership as well
-    * ~~`npm install -D github:DataBiosphere/terra-test#commit-ish`~~
-        * ~~`npm ln ../terra-test` for local dev~~
-    * ~~separately delivered~~
-* `data-test-id` not ideal
-    * moves further from realistic testing
-        * users aren’t using that prop, they’re reading text
-    * gets littered around the codebase, rarely cleaned up
-* alternative: use content when possible
+* End2end or CUJ (Critical User Journey) Tests:
+  * purpose: information signalling/monitoring
+  * should not be able to block a merge or deploy programatically by failing
+  * ~~should be in its own repo~~ _should be in same repo_
+      * _for the time being, copy things if reusing for other service rather than centralize, e.g. Job Manager_
+      * ~~clear it’s Terra test, not Terra UI test~~
+      * Saturn team should own it, QA should feel ownership as well
+      * ~~`npm install -D github:DataBiosphere/terra-test#commit-ish`~~
+          * ~~`npm ln ../terra-test` for local dev~~
+      * ~~separately delivered~~
+  * should go and click things on external sites, overriding return URL's when necessary **(12/5/19)**
+* general (for end2end or unit tests)
+  * `data-test-id` not ideal
+      * moves further from realistic testing
+          * users aren’t using that prop, they’re reading text
+      * gets littered around the codebase, rarely cleaned up
+  * alternative: use content when possible
     * buttons based on text
     * coherent strategy for identifying icons
         * name available in the dom to use as selector
@@ -29,4 +32,3 @@
             * waiting
                 * avoid arbitrary timeouts whenever possible, wait for element to appear or disappear
                 * when not possible, fix the app so it is.
-* should go and click things on external sites, overriding return URL's when necessary **(12/5/19)**
