@@ -1,4 +1,4 @@
-# End2end or CUJ (Critical User Journey) Tests:
+# End-2-End or CUJ (Critical User Journey) Tests
   * purpose: information signalling/monitoring
   * should not be able to block a merge or deploy programatically by failing
   * ~~should be in its own repo~~ _should be in same repo_
@@ -10,7 +10,7 @@
       * ~~separately delivered~~
   * should go and click things on external sites, overriding return URL's when necessary **(12/5/19)**
 
-# General (for end2end or unit tests):
+# General - End-2-End or Unit Tests)
   * `data-test-id` not ideal
       * moves further from realistic testing
           * users aren’t using that prop, they’re reading text
