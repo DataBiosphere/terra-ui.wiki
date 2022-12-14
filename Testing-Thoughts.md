@@ -10,7 +10,7 @@
       * ~~separately delivered~~
   * should go and click things on external sites, overriding return URL's when necessary **(12/5/19)**
 
-# General - End-2-End or Unit Tests)
+# General - End-2-End or Unit Tests
   * `data-test-id` not ideal
       * moves further from realistic testing
           * users aren’t using that prop, they’re reading text
