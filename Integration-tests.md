@@ -2,7 +2,7 @@ Integration and end to end tests are located in the `integration-tests` director
 
 ## Running the tests
 
-First, connect to the **VPN**. Run tests (from within the `integration-tests` folder) against a local UI:
+Run tests (from within the `integration-tests` folder) against a local UI:
 
 ```sh
 yarn test-local
