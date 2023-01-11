@@ -51,7 +51,7 @@ If the library version does need to be upgraded because it is exposed to users i
   * Make sure running `yarn --version` outputs the same version as the one [here](https://github.com/DataBiosphere/terra-ui/blob/dev/.yarnrc.yml#L56).
   * Run `yarn install` to generate the new content in `yarn.lock`. Verify the library versions satisfy the security update.
   * Run `yarn dedupe` to remove duplicated content from the `yarn.lock` file.
-  * Create a PR with the modified `yarn.lock` file.
+  * Create a PR with the modified `.pnp.js`, `*.zip`, and `yarn.lock` files.
   * Extra points for updating our direct dependencies (`package.json` files) that introduce the transitive dependency to their most recent versions 🥇 😃 
 
 Compliance timeframe for addressing security alerts can be found in [Terra Vulnerability Management Plan](https://docs.google.com/document/d/1I61lPJ5_NQCvBKBbIrWZfEQXcGlIvSgEKmNaAhj5fKM/edit#heading=h.7zh1ynyzyg38).
