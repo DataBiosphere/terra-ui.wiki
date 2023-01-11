@@ -1,4 +1,4 @@
-If integration tests fail on a commit to the `dev` branch, a Slack notification will be sent to the team that owns the test.
+If integration tests fail on a commit to the `dev` branch or during a nightly test run, a Slack notification will be sent to the team that owns the test.
 
 Test ownership and channels used for notifications are configured in [integration-tests/slack/slack-notify-channels.json](https://github.com/DataBiosphere/terra-ui/blob/dev/integration-tests/slack/slack-notify-channels.json).
 
