@@ -151,6 +151,7 @@ This section is [WIP](https://docs.google.com/document/d/17jMMUyBABc6HFCsbfj6MUR
 # Coding Practices
 1. Write unit-testable code
      * And write the unit tests for it
+       * 80% code coverage and branch coverage or better on new or modified code
      * Follow SOLID principles
      * Avoid creating/keeping large components that do too much
      * More info in:
