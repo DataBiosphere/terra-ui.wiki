@@ -24,7 +24,7 @@ LYLE_SA_KEY=$(vault read --format=json secret/dsde/terra/envs/common/lyle-user-s
 yarn test
 ```
 
-By default, tests run locally will be run against dev. To run against a different environment (for example, staging), use:
+By default, tests run locally will be run against dev. To run against a different environment (for example, staging), the UI's configuration must match the environment used for testing. For example:
 
 ```
 cp config/staging.json public/config.json
