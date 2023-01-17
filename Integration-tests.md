@@ -19,7 +19,7 @@ To run a specific test, pass the test name as an argument (for example: `yarn te
 The `test-local` script wraps `test` and automatically reads service account keys from Vault. Alternatively, those keys can be provided as environment variables and `yarn test` run directly.
 
 ```sh
-TERRA_SA_KEY=$(vault read --format=json secret/dsde/alpha/common/firecloud-account.pem | jq .data) \
+TERRA_SA_KEY=$(vault read --format=json secret/dsde/firecloud/alpha/common/firecloud-account.json | jq .data) \
 LYLE_SA_KEY=$(vault read --format=json secret/dsde/terra/envs/common/lyle-user-service-account-key | jq .data) \
 yarn test
 ```
