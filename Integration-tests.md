@@ -71,7 +71,7 @@ The following environment variables are parsed by the tests:
 To open a debug port into the jest tests run the following in the integration-tests folder
 
 ```sh
-TERRA_SA_KEY=$(vault read --format=json secret/dsde/alpha/common/firecloud-account.pem | jq .data) \
+TERRA_SA_KEY=$(vault read --format=json secret/dsde/firecloud/alpha/common/firecloud-account.json | jq .data) \
 LYLE_SA_KEY=$(vault read --format=json secret/dsde/terra/envs/common/lyle-user-service-account-key | jq .data) \
 node --inspect-brk node_modules/.bin/jest [test name] --runInBand
 ```
@@ -80,7 +80,7 @@ To disable headless mode while debugging
 
 ```sh
 HEADLESS=false \
-TERRA_SA_KEY=$(vault read --format=json secret/dsde/alpha/common/firecloud-account.pem | jq .data) \
+TERRA_SA_KEY=$(vault read --format=json secret/dsde/firecloud/alpha/common/firecloud-account.json | jq .data) \
 LYLE_SA_KEY=$(vault read --format=json secret/dsde/terra/envs/common/lyle-user-service-account-key | jq .data) \
 node --inspect-brk node_modules/.bin/jest [test name] --runInBand
 ```
