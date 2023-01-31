@@ -92,7 +92,7 @@ We would like our contributors to understand the principles behind our code base
 
 ## Images
 The steps below can substantially reduce the size of an image, which can improve usability in many cases, especially on slower network connections:
-* When checking in svg files to images folder, first run yarn optimize-image-svgs on them.
+* When checking in svg files to images folder, first run `yarn optimize-image-svgs` on them.
 * When checking in image files, first drag and drop them on the website [squoosh](https://squoosh.app/) or [tinypng](https://tinypng.com/), and then check in the optimized versions.
 
 ## Lodash
