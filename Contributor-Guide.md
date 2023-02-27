@@ -65,6 +65,8 @@ We would like our contributors to understand the principles behind our code base
   * Hyperscript helpers allow developers to remain in a Javascript context rather than having to make a mental context switch to an XML templating language while developing.
 * Prefer `const` over `var` or `let`
   * Re-assignable variables introduce additional state and potentially side effects into a function. This can make it difficult to reason about the code and increases the likelihood of bugs.
+* Try to limit line length to 120.
+  * Line length is inversely correlated with readability and not all tools have acceptable soft-wrapping support.
 * Use `!!` when a non-boolean constant is used in a logical operation
   * e.g. `!!myObjects && doSomethingWith(myObjects))`
   * Note that `!!0 === false` evaluates to `true`, so this is not a workaround for JavaScript's poor decisions around falsy values.
@@ -89,6 +91,9 @@ We would like our contributors to understand the principles behind our code base
   * Kebab-case is preferred when constraints allow. snake_case readability suffers whenever it is displayed with a border or underline.
 * For strings, default to using the case from the API unless it’s only for display.
   * The goal is to preserve the data’s fundamental structure as much as possible from get => render => post.
+* Import as namespace when it's a lib of things with generic or context-specific names (e.g. `import * as Utils from 'src/libs/utils'`).
+  * Search for `import * as` in the codebase to see more examples.
+  * This practice helps with namespacing.
 
 ## Images
 The steps below can substantially reduce the size of an image, which can improve usability in many cases, especially on slower network connections:
@@ -131,13 +136,8 @@ The steps below can substantially reduce the size of an image, which can improve
   )
   ```
   * Concision improves macro-readability by maximizing the amount of context visible in a given screen area.
-* Try to limit line length to 120.
-  * Line length is inversely correlated with readability and not all tools have acceptable soft-wrapping support.
 * Use CSS-native functions (e.g. calc) only when Javascript functions aren’t sufficient (e.g. when one needs to use a relative value like ‘rem’ as part of a calculation).
   * This helps to limit the expertise required to be productive in the codebase.
-* Import as namespace when it's a lib of things with generic or context-specific names (e.g. `import * as Utils from 'src/libs/utils'`).
-  * Search for `import * as` in the codebase to see more examples.
-  * This practice helps with namespacing.
 
 ## Styling
 * Style components directly using the `style` prop.
