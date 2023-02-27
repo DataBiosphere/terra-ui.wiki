@@ -1,14 +1,12 @@
-1. Go to a PR of interest that is open.
+Look for the "This branch was successfully deployed" card above the PR checks. Click "Show environments" and then "View deployment". The linked URL should look something like `https://pr-0-dot-bvdp-saturn-dev.appspot.com`.
 
-2. Click on `Show all checks`, located below all the comments, if it wasn't clicked on before.
+![Screenshot 2023-02-27 at 3 55 50 PM](https://user-images.githubusercontent.com/1156625/221684203-3a96851f-b78a-4d38-a0fb-1d101b30cea6.png)
 
-3. Click on `Details` next to the `ci/circleci: deploy-pr` step.
+If that card is not present, check that the `ci/circleci: deploy-pr` check successfully passed. Click "Details" to see output from the deploy-pr job.
 
-4. On the Circle CI page that comes up, expand the `Deploy PR` step. 
+There are a limited number of PR environments and thus the environment may get recycled for a new PR. If that happens, the card will say "This branch was previously deployed" instead of "This branch was successfully deployed". Re-run the CircleCI workflow to redeploy the branch to a new environment.
 
-5. The target url value listed under `Services to deploy` is the one you're looking for.
-It will look something like `https://pr-0-dot-bvdp-saturn-dev.appspot.com`.
-These are all backed by `dev`, so you should use a non-prod account to log in.
+All PR environments are backed by `dev`, so you should use a non-prod account to log in.
 
 ### N.B.
 1. Occasionally there won’t be a target URL, even though the deploy step appears to have completed. This is because the latest commit was pushed _before_ the PR was actually opened on GitHub. Clicking `Rebuild` in the upper right corner of the Circle CI page should cause the deploy to happen.
