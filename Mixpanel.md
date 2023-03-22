@@ -17,3 +17,12 @@ Note: Only project owners and admins are able to add and manage descriptions in 
 2. Every event must be marked as expected.
 
 As of September 2022, the Terra Analytics projects are configured to use the Data Audit tool to "[Hide unexpected events and properties from reports](https://help.mixpanel.com/hc/en-us/articles/360028823552#decide-howmixpanel-handles-unexpected-data)" by default. This prevents garbage data from [penetration testing](https://en.wikipedia.org/wiki/Penetration_test) or other hacking attempts from skewing reports. As a result, new events must be [marked as expected](https://help.mixpanel.com/hc/en-us/articles/360028823552#manage-unexpected-data) when they are added. This applies to any new event, *including page view events for new pages*.
+
+Events can be marked as expected by finding them in the Data Audit section of the lexicon under "unexpected events."
+
+### NB: events won't show up in prod until they are triggered IN PROD, so you will need to wait for your change to be deployed before you can mark events as expected in the prod project. 
+
+* [Data Audit Dev](https://mixpanel.com/project/2085496/view/19055/app/lexicon#audit)
+* [Data Audit Prod](https://mixpanel.com/project/2120588/view/19059/app/lexicon#audit)
+
+You can also find the unexpected events list by clicking on the database icon, and selecting "data audit" for whichever project you are updating. You should be sure to do this for both dev and prod! 
