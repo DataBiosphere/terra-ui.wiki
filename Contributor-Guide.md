@@ -147,7 +147,7 @@ The steps below can substantially reduce the size of an image, which can improve
   * This also prevents developers from having to deal with CSS classes and side effects of the cascade.
 
 # Ongoing Efforts
-* A number of ongoing efforts are active to make code structure and related improvements to Terra UI.  Developers should be aware of these efforts since a number of them may influence specific guidance and recommended code pattern migrations.
+* A number of ongoing efforts are active to make code structure and related improvements to Terra UI.  Developers should be aware of these efforts since a number of them may influence specific guidance and recommended code pattern migrations.  As some of these efforts mature, this guide and related wiki content will be updated accordingly.
     * **Typescript** - Terra UI is now in "Open Adoption" phase of Typescript.  Teams are free to openly and aggressively adopt Typescript in their code 
       areas, and are advised to communicate on terra-ui slack channel on desired TS conversions/improvements in shared code areas.
       * This TS tips/guide doc is [WIP](https://docs.google.com/document/d/17jMMUyBABc6HFCsbfj6MURWHqpFxWC1f0zielaiw73s).
