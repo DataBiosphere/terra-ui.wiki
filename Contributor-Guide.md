@@ -145,8 +145,15 @@ The steps below can substantially reduce the size of an image, which can improve
   * We can take advantage of all existing tools and patterns to enable partitioning and sharing of styles, since they do not require special treatment.
   * This also prevents developers from having to deal with CSS classes and side effects of the cascade.
 
-# Typescript
-This section is [WIP](https://docs.google.com/document/d/17jMMUyBABc6HFCsbfj6MURWHqpFxWC1f0zielaiw73s).
+# Ongoing Efforts
+* A number of ongoing efforts are active to make code structure and related improvements to Terra UI.  Developers should be aware of these efforts since a number of them may influence specific guidance and recommended code pattern migrations.
+    * Typescript - Terra UI is now in "Open Adoption" phase of Typescript.  Teams are free to openly and aggressively adopt Typescript in their code 
+      areas, and are advised to communicate on terra-ui slack channel on desired TS conversions/improvements in shared code areas.
+      * This TS tips/guide doc is [WIP](https://docs.google.com/document/d/17jMMUyBABc6HFCsbfj6MURWHqpFxWC1f0zielaiw73s).
+    * Prettier/TS-Lint - Code auto-formatting and gradual alignment with airbnb style guide is ongoing.
+    * Cross-Team UI Code Sharing - Terra UI is serving as the anchor project to implement DSP-wide cross team ui code sharing
+      * [Code Sharing Architecture Doc](https://docs.google.com/document/d/1GplGhyN415muT2W0HCGjJZ7teOF2aTcmM_GbLgoPOyA/edit#heading=h.w875cryezjqq)
+      * [Cut-and-Paste Confessions/Wishlist](https://docs.google.com/document/d/19NmY_fn5BDhFhkBvsOq44vEvesB8Hm6ATyQSxgnCATQ/edit#)
 
 # Coding Practices
 1. Write unit-testable code
