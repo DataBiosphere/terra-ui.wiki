@@ -21,6 +21,14 @@ Run unit tests with:
 yarn test
 ```
 
+## git
+
+Configure git to ignore formatting changes in `git blame`.
+
+```
+git config blame.ignoreRevsFile /path/to/terra-ui/.git-blame-ignore-revs
+```
+
 ## Code style and linting
 
 - [ESLint](https://eslint.org/) is automatically run on commits via a [pre-commit hook](https://github.com/DataBiosphere/terra-ui/blob/dev/.husky/pre-commit). To skip the pre-commit hook, use `git commit --no-verify`.
