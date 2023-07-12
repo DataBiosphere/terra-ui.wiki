@@ -11,6 +11,12 @@ yarn install
 yarn start
 ```
 
+To ignore lint violations (useful during early development and debugging):
+
+```sh
+ESLINT_NO_DEV_ERRORS=true yarn start
+```
+
 4. Open http://localhost:3000 in a browser.
 
 ## Testing
