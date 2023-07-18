@@ -1,6 +1,6 @@
 ## Failures from `prettier`
 
-You can auto-fix most problems using the lint tool itself:
+You can auto-fix most problems reported by `prettier` by using the lint tool itself:
 `yarn eslint --max-warnings=0 --fix`
 
 If that doesn't work, go to the files themselves and address the concerns manually.
