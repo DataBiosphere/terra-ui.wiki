@@ -1,5 +1,6 @@
 # Developing
 - [[Getting Started]]
+- [[Troubleshooting Build Failures]]
 - [[Contributor Guide]]
 - [[Pull Requests]]
 - [[Editor Configuration]]
