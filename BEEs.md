@@ -1,1 +1,1 @@
-See https://broadworkbench.atlassian.net/wiki/spaces/WOR/pages/2592112655/Notes+on+deploying+a+Terra+UI+branch+to+a+BEE
+[Notes on deploying a Terra UI branch to a BEE](https://broadworkbench.atlassian.net/wiki/spaces/WOR/pages/2592112655/Notes+on+deploying+a+Terra+UI+branch+to+a+BEE)
