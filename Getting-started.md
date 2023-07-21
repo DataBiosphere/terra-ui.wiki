@@ -27,6 +27,8 @@ Run unit tests with:
 yarn test
 ```
 
+By default, tests that write console logs will fail. To avoid this while debugging, use `ALLOW_LOGS=true yarn test`.
+
 ## git
 
 Configure git to ignore formatting changes in `git blame`.
