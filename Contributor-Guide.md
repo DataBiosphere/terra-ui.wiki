@@ -18,7 +18,7 @@ You might start by checking out [this welcome slide show](https://docs.google.co
 3. [Lodash/fp](https://gist.github.com/jfmengels/6b973b69c491375117dc)
 4. [CircleCI](https://circleci.com/)
 5. [yarn](https://yarnpkg.com/)
-6. [create-react-app](https://github.com/facebook/create-react-app) / [react-scripts](https://github.com/facebook/create-react-app/blob/main/packages/cra-template/template/README.md)
+6. [Vite](https://vitejs.dev/)
 
 # Our Coding Philosophy
 We would like our contributors to understand the principles behind our code base. With this information we hope to make it easier for you to contribute and understand why we have made certain decisions in our code. As you read through the document you should see these philosophies emerge in our coding style and practices.
