@@ -8,7 +8,7 @@ git config blame.ignoreRevsFile /path/to/terra-ui/.git-blame-ignore-revs
 
 ## Running Terra UI
 
-1. We use Node.js 18 and Yarn. See https://nodejs.org/en/download/ for options for installing Node.js.
+1. Install Node.js 18 and Yarn. See https://nodejs.org/en/download/ for options for installing Node.js.
 2. Install "unplugged" dependencies.
    ```sh
    yarn install
