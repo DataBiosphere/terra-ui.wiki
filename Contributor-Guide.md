@@ -16,6 +16,7 @@ You might start by checking out [this welcome slide show](https://docs.google.co
 - [React](https://reactjs.org/docs/getting-started.html)
 - [react-hyperscript-helpers](https://github.com/Jador/react-hyperscript-helpers)
 - [Lodash/fp](https://gist.github.com/jfmengels/6b973b69c491375117dc)
+- [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/)
 - [Jest](https://jestjs.io/) (test runner)
 - [Yarn](https://yarnpkg.com/) (package manager)
 - [Vite](https://vitejs.dev/) (build tool)
