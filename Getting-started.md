@@ -5,16 +5,12 @@
 yarn install
 ```
 
+Terra UI uses yarn's ["Plug'n'Play"](https://yarnpkg.com/features/pnp), so most dependencies are checked into git in `.yarn/cache`. "Unplugged" dependencies are those with native components.
+
 3. Start development server, which will report any lint violations as well:
 
 ```sh
 yarn start
-```
-
-To ignore lint violations (useful during early development and debugging):
-
-```sh
-ESLINT_NO_DEV_ERRORS=true yarn start
 ```
 
 4. Open http://localhost:3000 in a browser.
