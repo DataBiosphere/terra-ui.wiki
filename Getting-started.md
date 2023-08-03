@@ -1,6 +1,6 @@
 ## Initial setup
 
-Configure git to ignore formatting changes in `git blame`.
+Configure git to ignore some commits (containing large formatting changes) in `git blame`.
 
 ```
 git config blame.ignoreRevsFile /path/to/terra-ui/.git-blame-ignore-revs
