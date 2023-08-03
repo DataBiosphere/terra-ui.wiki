@@ -4,11 +4,12 @@ Pull requests must be approved by at least two people. You can request review fr
 
 ## Tests
 
+### Unit tests
 Unit tests are run on PR creation and follow-up PR commits.  They must pass before merging.  Code/Branch coverage should be 80%/80% or above for new code.  A best effort is expected for existing code.
 
-More info in:
-  * [Unit Testing Guide - Typescript](https://docs.google.com/document/d/1bZ1uc6uSQ-CzydcVRDhcKpAqFIGh13yZNzu_lrSffqM/edit#)
-  * [Unit Testing Guide - JavaScript](https://docs.google.com/document/d/1IUk0OfVs1C6FTrbHFEpim_u3UJWcdHONpX5f59tNp3Q/edit#)
+[More info](https://github.com/DataBiosphere/terra-ui/wiki/Unit-tests)
+
+### Integration tests
 
 Integration tests against the staging environment will automatically be run when a branch is pushed. Currently, branch protection rules do not require integration tests to pass in order for a PR to be merged. However, the general expectation is that tests should pass before merging. In the case of flaky test failures that are apparently unrelated to the PR, re-running the tests a few times is preferred over merging with failing tests.
 
