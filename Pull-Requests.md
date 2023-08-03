@@ -24,6 +24,8 @@ If you do not have permission to rerun workflows on CircleCI, login to CircleCI 
 Occasionally, a change in dev causes one or more tests to consistently fail. Usually these are announced in the terra-ui Slack channel.
 In these cases, it's ok to merge a PR with those tests failing. If an apparently unrelated test consistently fails on a PR after a few re-runs, post in the terra-ui Slack channel.
 
+[More information on integration tests](https://github.com/DataBiosphere/terra-ui/wiki/Integration-tests)
+
 ## Other Requirements and Guidelines
 
 ### For Authors
