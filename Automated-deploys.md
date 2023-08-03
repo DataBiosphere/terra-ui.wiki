@@ -1,12 +1,14 @@
 Terra's deploys are handled by CircleCI.
 
-## Dev
-Dev is deployed after every merge. Branches are deployed if they have an open PR.  
+## Pre-production
+Every commit merged to the `dev` branched is deployed to the dev, alpha, and staging environments.
+
+Opening or updating a PR deploys the PR branch to a preview environment.
 
 CircleCI configuration: https://github.com/DataBiosphere/terra-ui/blob/dev/.circleci/config.yml
 
-## Prod
-Prod is deployed every weekday morning, by finding the artifact in Circle from the most recent Dev deploy.  
+## Production
+Production deploys happen every weekday morning ~11am. The most recent commit on the `dev` branch that passed the `build-deploy` workflow in CircleCI is deployed to production.
 
 CircleCI configuration: https://github.com/DataBiosphere/saturn-ui-prod-deploy/blob/dev/.circleci/config.yml
 
