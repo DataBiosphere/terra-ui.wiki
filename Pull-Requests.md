@@ -66,6 +66,7 @@ In these cases, it's ok to merge a PR with those tests failing. If an apparently
 * It’s okay to approve a PR without waiting for a comment to be addressed, to speed things up, when one or both of the following apply:
   * You didn't consider not addressing the comment a blocker to merge the PR.
   * You trust that the author will address the comment prior to merging, and if they happen to not, it wouldn't be a huge deal.
+* [A preview site is automatically deployed for PRs](https://github.com/DataBiosphere/terra-ui/wiki/How-to-find-a-PR-site).
 
 ### References
 * [A Pull Request is a Conversation](https://medium.com/@_heathercodes/a-pull-request-is-a-conversation-8ab467c17b6b)
