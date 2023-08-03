@@ -34,6 +34,8 @@ yarn test
 
 By default, tests that write console logs will fail. To avoid this while debugging, use `ALLOW_LOGS=true yarn test`.
 
+[More information on unit tests](https://github.com/DataBiosphere/terra-ui/wiki/Unit-tests)
+
 ## Code style and linting
 
 - [ESLint](https://eslint.org/) is automatically run on commits via a [pre-commit hook](https://github.com/DataBiosphere/terra-ui/blob/dev/.husky/pre-commit). To skip the pre-commit hook, use `git commit --no-verify`.
