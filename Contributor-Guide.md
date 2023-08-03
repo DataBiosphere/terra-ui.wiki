@@ -67,8 +67,6 @@ We would like our contributors to understand the principles behind our code base
   * Hyperscript helpers allow developers to remain in a Javascript context rather than having to make a mental context switch to an XML templating language while developing.
 * Prefer `const` over `var` or `let`
   * Re-assignable variables introduce additional state and potentially side effects into a function. This can make it difficult to reason about the code and increases the likelihood of bugs.
-* Try to limit line length to 120.
-  * Line length is inversely correlated with readability and not all tools have acceptable soft-wrapping support.
 * Use `!!` when a non-boolean constant is used in a logical operation
   * e.g. `!!myObjects && doSomethingWith(myObjects))`
   * Note that `!!0 === false` evaluates to `true`, so this is not a workaround for JavaScript's poor decisions around falsy values.
@@ -117,27 +115,6 @@ The steps below can substantially reduce the size of an image, which can improve
     * Custom hooks will be prefixed with `use` (e.g. `useOnMount`).
 * Reduce the amount of state in your functions and components - what is the minimum state needed?
   * Don't save derived state: retain a single source of truth.
-* Conserve vertical space. For example, prefer:
-  ```
-  h(MyComponent, {
-    …
-  }, [
-    …
-  ])
-  ```
-  to:
-  ```
-  h(
-    MyComponent,
-    {
-      …
-    },
-    [
-      …
-    ]
-  )
-  ```
-  * Concision improves macro-readability by maximizing the amount of context visible in a given screen area.
 * Use CSS-native functions (e.g. calc) only when Javascript functions aren’t sufficient (e.g. when one needs to use a relative value like ‘rem’ as part of a calculation).
   * This helps to limit the expertise required to be productive in the codebase.
 
