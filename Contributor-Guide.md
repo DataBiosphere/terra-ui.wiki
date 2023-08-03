@@ -13,12 +13,13 @@
 You might start by checking out [this welcome slide show](https://docs.google.com/presentation/d/1gFVLen5aweGUW_WDg-tDLNlLouvOIO2EIAVWYIlY_Ig/edit?usp=sharing) and the other contents of [this Google Drive folder](https://drive.google.com/drive/folders/1YrxHZ6PlsT1aGQqhd-F-xmSesGG70U7a?usp=sharing).
 
 # Libraries and Technologies
-1. [React](https://reactjs.org/docs/getting-started.html)
-2. [react-hyperscript-helpers](https://github.com/Jador/react-hyperscript-helpers)
-3. [Lodash/fp](https://gist.github.com/jfmengels/6b973b69c491375117dc)
-4. [Yarn](https://yarnpkg.com/)
-5. [Vite](https://vitejs.dev/)
-6. [CircleCI](https://circleci.com/)
+- [React](https://reactjs.org/docs/getting-started.html)
+- [react-hyperscript-helpers](https://github.com/Jador/react-hyperscript-helpers)
+- [Lodash/fp](https://gist.github.com/jfmengels/6b973b69c491375117dc)
+- [Jest](https://jestjs.io/) (test runner)
+- [Yarn](https://yarnpkg.com/) (package manager)
+- [Vite](https://vitejs.dev/) (build tool)
+- [CircleCI](https://circleci.com/) (CI platform)
 
 # Our Coding Philosophy
 We would like our contributors to understand the principles behind our code base. With this information we hope to make it easier for you to contribute and understand why we have made certain decisions in our code. As you read through the document you should see these philosophies emerge in our coding style and practices.
