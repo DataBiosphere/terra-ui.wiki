@@ -1,3 +1,13 @@
+## Initial setup
+
+Configure git to ignore formatting changes in `git blame`.
+
+```
+git config blame.ignoreRevsFile /path/to/terra-ui/.git-blame-ignore-revs
+```
+
+## Running Terra UI
+
 1. We use Node.js 18 and Yarn. See https://nodejs.org/en/download/ for options for installing Node.js.
 2. Install "unplugged" dependencies.
    ```sh
@@ -23,14 +33,6 @@ yarn test
 ```
 
 By default, tests that write console logs will fail. To avoid this while debugging, use `ALLOW_LOGS=true yarn test`.
-
-## git
-
-Configure git to ignore formatting changes in `git blame`.
-
-```
-git config blame.ignoreRevsFile /path/to/terra-ui/.git-blame-ignore-revs
-```
 
 ## Code style and linting
 
