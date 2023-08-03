@@ -1,17 +1,16 @@
 1. We use Node.js 18 and Yarn. See https://nodejs.org/en/download/ for options for installing Node.js.
 2. Install "unplugged" dependencies.
-
-```sh
-yarn install
-```
-
-Terra UI uses yarn's ["Plug'n'Play"](https://yarnpkg.com/features/pnp), so most dependencies are checked into git in `.yarn/cache`. "Unplugged" dependencies are those with native components.
+   ```sh
+   yarn install
+   ```
+   
+   Terra UI uses yarn's ["Plug'n'Play"](https://yarnpkg.com/features/pnp), so most dependencies are checked into git in `.yarn/cache`. "Unplugged" dependencies are those with native components.
 
 3. Start development server, which will report any lint violations as well:
 
-```sh
-yarn start
-```
+   ```sh
+   yarn start
+   ```
 
 4. Open http://localhost:3000 in a browser.
 
