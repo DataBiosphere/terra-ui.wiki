@@ -35,6 +35,7 @@ git config blame.ignoreRevsFile /path/to/terra-ui/.git-blame-ignore-revs
 ## Code style and linting
 
 - [ESLint](https://eslint.org/) is automatically run on commits via a [pre-commit hook](https://github.com/DataBiosphere/terra-ui/blob/dev/.husky/pre-commit). To skip the pre-commit hook, use `git commit --no-verify`.
+- ESLint runs [Prettier](https://prettier.io/) to format code.
 - To attempt to automatically resolve lint issues, run `yarn lint` from the repo's root directory. ESLint will fix whatever issues it can and report any that must be manually resolved.
 - In an IDE other than IntelliJ (VS Code, etc): install the eslint plugin from your package manager, and there should be a command to fix issues at any time.
 - In IntelliJ:
