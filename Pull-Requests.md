@@ -7,7 +7,7 @@ Pull requests must be approved by at least two people. You can request review fr
 ### Unit tests
 Unit tests are run on PR creation and follow-up PR commits.  They must pass before merging.  Code/Branch coverage should be 80%/80% or above for new code.  A best effort is expected for existing code.
 
-[More info](https://github.com/DataBiosphere/terra-ui/wiki/Unit-tests)
+[More information on unit tests](https://github.com/DataBiosphere/terra-ui/wiki/Unit-tests)
 
 ### Integration tests
 
