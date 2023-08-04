@@ -14,8 +14,8 @@ go to `File -> Settings -> Editor -> Code Style -> Javascript`, click the gear n
 
 In order to correctly format a file at any time, run the IntelliJ `Reformat Code` action, and then
 right-click in a window and click `Fix ESLint Problems`. You could also
-[create a macro](https://www.jetbrains.com/help/idea/using-macros-in-the-editor.html) to do this
-for you.
+[create a macro](https://www.jetbrains.com/help/idea/using-macros-in-the-editor.html#reformat_on_save) to do this
+for you, and map running of the macro to a keyboard shortcut for convenience.
 
 ### Debugging
 Ensure that you've started a local development server (see [README.md](https://github.com/DataBiosphere/terra-ui/blob/dev/README.md)
