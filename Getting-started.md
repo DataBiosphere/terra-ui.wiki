@@ -43,3 +43,17 @@ By default, tests that write console logs will fail. To avoid this while debuggi
 ESLint runs [Prettier](https://prettier.io/) to format code. You may want to [[configure your editor|Editor Configuration]] to format on save.
 
 To attempt to automatically resolve lint issues, run `yarn lint` from the repo's root directory. ESLint will fix whatever issues it can and report any that must be manually resolved. Consider [[configuring your editor|Editor Configuration]] to show lint warnings so they can be resolved during development.
+
+## Code organization
+
+Terra UI is split into multiple packages (the [packages](https://github.com/DataBiosphere/terra-ui/tree/dev/packages) directory) and the application itself (the [src](https://github.com/DataBiosphere/terra-ui/tree/dev/src) directory).
+
+The application depends on packages via [Yarn workspaces](https://yarnpkg.com/features/workspaces).
+
+Each package has its own set of scripts (`test`, etc).
+
+Scripts at the workspace root generally refer to the Terra UI application. For example, to run tests for the application, run `yarn test`.
+
+To run a script for a specific package, use [`yarn workspace`](https://yarnpkg.com/cli/workspace). For example, to run tests for the `core-utils` package, run `yarn workspace '@terra-ui-packages/core-utils' test.
+
+To run a script for all packages, use [`yarn workspaces foreach`](https://yarnpkg.com/cli/workspaces/foreach). For example, to run unit tests for all packages and Terra UI, use `yarn workspaces foreach --exclude terra-integration-tests run test`.
