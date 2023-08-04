@@ -54,6 +54,6 @@ Each package has its own set of scripts (`test`, etc).
 
 Scripts at the workspace root generally refer to the Terra UI application. For example, to run tests for the application, run `yarn test`.
 
-To run a script for a specific package, use [`yarn workspace`](https://yarnpkg.com/cli/workspace). For example, to run tests for the `core-utils` package, run `yarn workspace '@terra-ui-packages/core-utils' test.
+To run a script for a specific package, use [`yarn workspace`](https://yarnpkg.com/cli/workspace). For example, to run tests for the `core-utils` package, run `yarn workspace '@terra-ui-packages/core-utils' test`.
 
 To run a script for all packages, use [`yarn workspaces foreach`](https://yarnpkg.com/cli/workspaces/foreach). For example, to run unit tests for all packages and Terra UI, use `yarn workspaces foreach --exclude terra-integration-tests run test`.
