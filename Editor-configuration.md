@@ -3,11 +3,12 @@
 - [IntelliJ Ultimate](#intellij-ultimate)
 - [Visual Studio Code](#visual-studio-code)
 
-## Intellij Ultimate
+## IntelliJ Ultimate
 
 ### Code Style and Linting
-Right-click [.eslintrc.js](https://github.com/DataBiosphere/terra-ui/blob/dev/.eslintrc.js),
-click `Apply Eslint Code Style Rules`, and select `Automatic ESLint Configuration`.
+Styles should be automatically applied by [.editorconfig](.editorconfig).
+
+[Configure ESLint automatically](https://www.jetbrains.com/help/idea/eslint.html#ws_js_eslint_automatic_configuration).
 
 In order to correctly format a file at any time, run the IntelliJ `Reformat Code` action, and then
 right-click in a window and click `Fix ESLint Problems`. You could also
