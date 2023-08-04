@@ -1,3 +1,8 @@
+## Table of Contents
+
+- [IntelliJ Ultimate](#intellij-ultimate)
+- [Visual Studio Code](#visual-studio-code)
+
 ## Intellij Ultimate
 
 ### Code Style and Linting
