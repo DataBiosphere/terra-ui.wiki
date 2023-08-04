@@ -48,7 +48,7 @@ To attempt to automatically resolve lint issues, run `yarn lint` from the repo's
 
 Terra UI is split into multiple packages (the [packages](https://github.com/DataBiosphere/terra-ui/tree/dev/packages) directory) and the application itself (the [src](https://github.com/DataBiosphere/terra-ui/tree/dev/src) directory).
 
-The application depends on packages via [Yarn workspaces](https://yarnpkg.com/features/workspaces).
+The application depends on packages via [Yarn workspaces](https://yarnpkg.com/features/workspaces). See [PR #3992](https://github.com/DataBiosphere/terra-ui/pull/3992) for more details.
 
 Each package has its own set of scripts (`test`, etc).
 
