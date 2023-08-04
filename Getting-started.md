@@ -38,7 +38,8 @@ By default, tests that write console logs will fail. To avoid this while debuggi
 
 ## Code style and linting
 
-- [ESLint](https://eslint.org/) is automatically run on commits via a [pre-commit hook](https://github.com/DataBiosphere/terra-ui/blob/dev/.husky/pre-commit). To skip the pre-commit hook, use `git commit --no-verify`.
-- ESLint runs [Prettier](https://prettier.io/) to format code.
-- To attempt to automatically resolve lint issues, run `yarn lint` from the repo's root directory. ESLint will fix whatever issues it can and report any that must be manually resolved.
-- [[Configure your editor|Editor Configuration]] to show lint warnings and format on save.
+[ESLint](https://eslint.org/) is automatically run on commits via a [pre-commit hook](https://github.com/DataBiosphere/terra-ui/blob/dev/.husky/pre-commit). To skip the pre-commit hook, use `git commit --no-verify`.
+
+ESLint runs [Prettier](https://prettier.io/) to format code. You may want to [[configure your editor|Editor Configuration]] to format on save.
+
+To attempt to automatically resolve lint issues, run `yarn lint` from the repo's root directory. ESLint will fix whatever issues it can and report any that must be manually resolved. Consider [[configuring your editor|Editor Configuration]] to show lint warnings so they can be resolved during development.
