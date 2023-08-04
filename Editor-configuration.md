@@ -33,8 +33,4 @@ in the Intellij React help for more information.
 
 ## Visual Studio Code
 
-### Code Style and Linting
-Install the [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) plugin.
-
-### Debugging
-Install the [JavaScript Debugger](https://marketplace.visualstudio.com/items?itemName=ms-vscode.js-debug) plugin.
+Suggested configuration for VSCode is checked into the repo (in the [`.vscode`](https://github.com/DataBiosphere/terra-ui/tree/dev/.vscode) folder).
