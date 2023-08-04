@@ -7,10 +7,7 @@
 
 ### Code Style and Linting
 Right-click [.eslintrc.js](https://github.com/DataBiosphere/terra-ui/blob/dev/.eslintrc.js),
-click `Apply Eslint Code Style Rules`, and select `Automatic ESLint Configuration`; then
-go to `File -> Settings -> Editor -> Code Style -> Javascript`, click the gear next to
-`Scheme` -> `Import Scheme` -> `Intellij IDEA code style XML`, then select 
-[js-style.xml](https://github.com/DataBiosphere/terra-ui/blob/dev/js-style.xml).
+click `Apply Eslint Code Style Rules`, and select `Automatic ESLint Configuration`.
 
 In order to correctly format a file at any time, run the IntelliJ `Reformat Code` action, and then
 right-click in a window and click `Fix ESLint Problems`. You could also
@@ -18,7 +15,7 @@ right-click in a window and click `Fix ESLint Problems`. You could also
 for you, and map running of the macro to a keyboard shortcut for convenience.
 
 ### Debugging
-Ensure that you've started a local development server (see [README.md](https://github.com/DataBiosphere/terra-ui/blob/dev/README.md)
+Ensure that you've started a local development server (see [[Getting started]]
 for details).
 
 In Intellij, go to `Run -> Edit Configuations...`; click `+` and select `JavaScript Debug`. Paste
