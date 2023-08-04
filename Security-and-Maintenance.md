@@ -47,7 +47,7 @@ A lot of the Dependabot alerts can be safely dismissed. These are all valid reas
 
 If the library version does need to be upgraded because it is exposed to users in Terra's UI, these are the recommended steps:
   * If the library is one of our direct dependencies, update the version in `package.json` and generate an updated `yarn.lock` file as detailed below.
-  * If the library is a transitive dependency, delete entries in `yarn.lock` file that reference the library with the security update .
+  * If the library is a transitive dependency, delete the entries for the library in `yarn.lock`.
   * Make sure running `yarn --version` outputs the same version as the one [here](https://github.com/DataBiosphere/terra-ui/blob/dev/.yarnrc.yml#L56).
   * Run `yarn install` to generate the new content in `yarn.lock`. Verify the library versions satisfy the security update.
   * Run `yarn dedupe` to remove duplicated content from the `yarn.lock` file.
