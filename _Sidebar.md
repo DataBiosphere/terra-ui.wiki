@@ -1,13 +1,19 @@
 # Developing
 - [[Getting Started]]
-- [[Troubleshooting Build Failures]]
 - [[Contributor Guide]]
-- [[Pull Requests]]
-- [[Editor Configuration]]
-- [[How to Find a PR Site]]
-- [[Feature Flags]]
-- [[BEEs]]
 - [[Intro to UI Development]]
+- [[Troubleshooting Build Failures]]
+- [[Editor Configuration]]
+- [[BEEs]]
+
+<br/>
+
+- [[Pull Requests]]
+- [[How to Find a PR Site]]
+   
+<br/>
+
+- [[Feature Flags]]
 - [[Mixpanel]]
 
 # UX Considerations
