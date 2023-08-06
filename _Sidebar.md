@@ -5,16 +5,11 @@
 - [[Troubleshooting Build Failures]]
 - [[Editor Configuration]]
 - [[BEEs]]
-
-<br/>
-
 - [[Pull Requests]]
 - [[How to Find a PR Site]]
-   
-<br/>
-
 - [[Feature Flags]]
 - [[Mixpanel]]
+- [[Using Terra UI packages]]
 
 # UX Considerations
 - [[Input Validation]]
