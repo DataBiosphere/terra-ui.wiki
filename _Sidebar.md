@@ -11,13 +11,6 @@
 - [[Mixpanel]]
 - [[Using Terra UI packages]]
 
-# UX Considerations
-- [[Input Validation]]
-- [[Writing Guidelines]]
-
-# Using Terra
-- [[Importing Tools and Data]]
-
 # Testing
 - Running Tests
   - [[Unit tests]]
@@ -27,6 +20,13 @@
 - [[Mocking API Responses]]
 - [[Test Failure Notifications]]
 - [[Running e2e Tests against Alpha and Staging]]
+
+# UX Considerations
+- [[Input Validation]]
+- [[Writing Guidelines]]
+
+# Using Terra
+- [[Importing Tools and Data]]
 
 # Deploying
 - [[Automated Deploys]]
