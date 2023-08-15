@@ -22,6 +22,8 @@ git config blame.ignoreRevsFile /path/to/terra-ui/.git-blame-ignore-revs
    yarn start
    ```
 
+   This watches for changes and automatically rebuilds Terra UI application code in the `src` directory. It does _not_ watch for changes to packages. After editing a package, it must be built with `yarn workspace '@terra-ui-packages/<package>' run build`. Or a package can be watched/automatically rebuilt with `yarn workspace '@terra-ui-packages/<package>' run dev`.
+
 4. Open http://localhost:3000 in a browser.
 
 ## Testing
