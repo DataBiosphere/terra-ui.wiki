@@ -33,13 +33,15 @@ git config blame.ignoreRevsFile /path/to/terra-ui/.git-blame-ignore-revs
 
 ## Testing
 
-Run unit tests with:
+Run Terra UI unit tests with:
 
 ```sh
 yarn test
 ```
 
 By default, tests that write console logs will fail. To avoid this while debugging, use `ALLOW_LOGS=true yarn test`.
+
+To run tests for a package, use `yarn workspace '@terra-ui-packages/<package>' run test`.
 
 [More information on unit tests](https://github.com/DataBiosphere/terra-ui/wiki/Unit-tests)
 
