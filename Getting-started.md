@@ -16,7 +16,12 @@ git config blame.ignoreRevsFile /path/to/terra-ui/.git-blame-ignore-revs
    
    Terra UI uses yarn's ["Plug'n'Play"](https://yarnpkg.com/features/pnp), so most dependencies are checked into git in `.yarn/cache`. "Unplugged" dependencies are those with native components.
 
-3. Start development server.
+3. Build packages
+   ```sh
+   yarn build-packages
+   ```
+
+4. Start development server.
 
    ```sh
    yarn start
@@ -24,7 +29,7 @@ git config blame.ignoreRevsFile /path/to/terra-ui/.git-blame-ignore-revs
 
    This watches for changes and automatically rebuilds Terra UI application code in the `src` directory. It does _not_ watch for changes to packages. After editing a package, it must be built with `yarn workspace '@terra-ui-packages/<package>' run build`. Or a package can be watched/automatically rebuilt with `yarn workspace '@terra-ui-packages/<package>' run dev`.
 
-4. Open http://localhost:3000 in a browser.
+5. Open http://localhost:3000 in a browser.
 
 ## Testing
 
