@@ -1,4 +1,4 @@
-Unit tests are located side by side with the module that they test (the test for `some-module.js` should be named `some-module.test.js` and be located in the same directory as `some-module.js`).
+## Running tests
 
 To run tests for Terra UI, run `yarn test` from the root directory.
 
@@ -7,6 +7,10 @@ Each package also has its own set of scripts (`test`, etc).
 To run tests for a specific package, use [`yarn workspace`](https://yarnpkg.com/cli/workspace). For example, to run tests for the `core-utils` package, run `yarn workspace '@terra-ui-packages/core-utils' test`.
 
 To watch for changes in files and automatically re-run tests after a file is changed, use `yarn test --watch`.
+
+## Writing tests
+
+Unit tests are located side by side with the module that they test (the test for `some-module.js` should be named `some-module.test.js` and be located in the same directory as `some-module.js`).
 
 As part of the IRWG’s (Independent Release Working Group’s) effort to improve testing confidence, Terra UI is also shifting to greatly invest in unit tests, and reduce the reliance on end-to-end UI tests.  
 
