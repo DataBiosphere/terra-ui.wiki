@@ -16,12 +16,7 @@ git config blame.ignoreRevsFile /path/to/terra-ui/.git-blame-ignore-revs
    
    Terra UI uses yarn's ["Plug'n'Play"](https://yarnpkg.com/features/pnp), so most dependencies are checked into git in `.yarn/cache`. "Unplugged" dependencies are those with native components.
 
-3. Build packages
-   ```sh
-   yarn build-packages
-   ```
-
-4. Start development server.
+3. Start development server.
 
    ```sh
    yarn start
