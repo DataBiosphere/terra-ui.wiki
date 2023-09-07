@@ -21,7 +21,7 @@ window.ajaxOverridesStore.set([
     filter: { url: /api\/billing\/v2$/ },
     fn: window.ajaxOverrideUtils.makeSuccess(projectListResult)
   }
-]
+]);
 ```
 
 `window.ajaxOverrideUtils` contains a few helpers for creating the `fn` function.
