@@ -5,8 +5,10 @@ Integration and end to end tests are located in the `integration-tests` director
 Run tests (from within the `integration-tests` folder) against a local UI:
 
 ```sh
+cd integration-tests
 yarn test-local
 ```
+(alternatively, run within the integration-tests workspace with `yarn workspace terra-integration-tests run test-local`)
 
 To rerun failed tests:
 
