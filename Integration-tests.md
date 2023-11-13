@@ -38,6 +38,10 @@ ENVIRONMENT=staging yarn test-local
 
 ### Configuration
 
+#### Azure Configuration
+
+To run Azure integration tests, in addition to the below configurations, the `terra-envs` file must include a parameter `billingProjectAzure` under the appropriate environment's key. This Azure billing project must already exist on the target environment, and the test user must have a reader or owner role on the billing project.
+
 The following environment variables are parsed by the tests:
 
 - Service account credentials **(required)**:
