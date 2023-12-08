@@ -38,4 +38,5 @@
 - [[Service Account Key Rotation|Security and Maintenance#service-account-key-rotation]]
 - [[Cleaning up App Engine Versions|Security and Maintenance#cleaning-up-old-non-prod-app-engine-versions]]
 - [[Adjusting Scheduled Deploy Time for DST|Security and Maintenance#adjusting-prod-deploy-time-for-daylight-savings-time-changes]]
+- [[Adjusting Production Deploy Schedule for Holidays|Security and Maintenance#adjusting-production-deploy-schedule-for-holidays]]
 - [[Integration Tests' Service Accounts]]
