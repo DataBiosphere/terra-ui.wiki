@@ -59,6 +59,11 @@ Compliance timeframe for addressing security alerts can be found in [Terra Vulne
 # Adjusting Prod Deploy Time for Daylight Savings Time Changes
 Prod deploy time has been chosen as `11am Eastern Time`. See [this PR](https://github.com/DataBiosphere/saturn-ui-prod-deploy/pull/14/files) for start of DST and [this PR](https://github.com/DataBiosphere/saturn-ui-prod-deploy/pull/17) for end of DST.
 
+# Adjusting Production Deploy Schedule for Holidays
+To reduce the chance of an incident over a holiday, we avoid releasing Terra UI on Broad holidays. The list of holidays in the [production deploy workflow configuration](https://github.com/DataBiosphere/saturn-ui-prod-deploy/blob/dev/.circleci/config.yml) needs to be updated each year since some holidays will fall on different dates.
+
+For reference, see PRs from [2022](https://github.com/DataBiosphere/saturn-ui-prod-deploy/pull/29) and [2023](https://github.com/DataBiosphere/saturn-ui-prod-deploy/pull/37).
+
 # Cleaning up old non-prod App Engine versions
 
 Terra UI is a Google App Engine application. Every time CircleCI deploys Terra UI, it creates a new version. App Engine allows a maximum of 210 versions of any app. Therefore, we must periodically clean up old versions.
