@@ -70,8 +70,7 @@ We would like our contributors to understand the principles behind our code base
     * **Prettier/TS-Lint** - Code auto-formatting and gradual alignment with airbnb style guide is ongoing.
     * **JSX/TSX Adoption** - visual code using react-hyperscript-helpers is slowly being migrated to more standard TSX.  This is a desired, but low-priority migration that should be done AFTER Typescript conversion of a file, and 80% or better unit test coverage is achieved.
     * **Cross-Team UI Code Sharing** - Terra UI is serving as the anchor project to implement DSP-wide cross team ui code sharing
-      * [Code Sharing Architecture Doc](https://docs.google.com/document/d/1GplGhyN415muT2W0HCGjJZ7teOF2aTcmM_GbLgoPOyA/edit#heading=h.w875cryezjqq)
-      * [Cut-and-Paste Confessions/Wishlist](https://docs.google.com/document/d/19NmY_fn5BDhFhkBvsOq44vEvesB8Hm6ATyQSxgnCATQ/edit#)
+      * [Code Sharing Implementation Plan](https://docs.google.com/document/d/1BxIWgIlSrHW93x6sz86WoTxuQPIzEtphV5Sc6ZlyX5E/edit#heading=h.msdfjk8ch1u)
 
 # Coding Guidelines
 ## General
