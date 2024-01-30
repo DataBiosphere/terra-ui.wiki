@@ -31,6 +31,7 @@
 # Deploying
 - [[Automated Deploys]]
 - [[Manual Deploys to Production]]
+- [[Forcing Updates]]
 
 # Security and Maintenance
 - [[Updating Dependencies]]
