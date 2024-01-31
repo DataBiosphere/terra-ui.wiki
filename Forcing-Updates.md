@@ -1,6 +1,6 @@
 Since Terra UI runs in users' browsers, when a new version of Terra UI is deployed, any users who are using Terra at that time don't immediately update to the new version. They keep on running the version of Terra UI that was loaded when they first opened the tab. They'll only update if they refresh their browser or open Terra in a new tab.
 
-To encourage users to update to the latest version of Terra UI once it's available, Terra UI polls [/build-info.json](https://app.terra.bio/build-info.json) for the latest version available. If the latest version is different than the version currently running, Terra UI shows a notification nudging the user to refresh/update.
+To encourage users to update to the latest version of Terra UI once it's available, Terra UI polls [/build-info.json](https://app.terra.bio/build-info.json) every 15 minutes for the latest version available. If the latest version is different than the version currently running, Terra UI shows a notification nudging the user to refresh/update.
 
 ![Screenshot 2024-01-30 at 5 28 25 PM](https://github.com/DataBiosphere/terra-ui/assets/1156625/e4ef9f99-89a0-41db-85a5-dec60e27b3b4)
 
