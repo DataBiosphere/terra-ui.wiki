@@ -19,7 +19,7 @@
 - [[Testing Thoughts]]
 - [[Mocking API Responses]]
 - [[Test Failure Notifications]]
-- [[Running e2e Tests against Alpha and Staging]]
+- [[Running e2e Tests against Staging]]
 
 # UX Considerations
 - [[Input Validation]]
