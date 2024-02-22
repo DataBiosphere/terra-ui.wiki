@@ -8,15 +8,21 @@ git config blame.ignoreRevsFile /path/to/terra-ui/.git-blame-ignore-revs
 
 ## Running Terra UI
 
-1. Install Node.js 18 and Yarn. See https://nodejs.org/en/download/ for options for installing Node.js.
-2. Install "unplugged" dependencies.
+1. Install Node.js 18. See https://nodejs.org/en/download/ for options for installing Node.js.
+
+2. Enable corepack to use Yarn. See https://yarnpkg.com/getting-started/install.
+   ```sh
+   corepack enable
+   ```
+
+3. Install "unplugged" dependencies.
    ```sh
    yarn install
    ```
    
    Terra UI uses yarn's ["Plug'n'Play"](https://yarnpkg.com/features/pnp), so most dependencies are checked into git in `.yarn/cache`. "Unplugged" dependencies are those with native components.
 
-3. Start development server.
+4. Start development server.
 
    ```sh
    yarn start
