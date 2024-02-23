@@ -8,7 +8,7 @@ git config blame.ignoreRevsFile /path/to/terra-ui/.git-blame-ignore-revs
 
 ## Running Terra UI
 
-1. Install Node.js 18. See https://nodejs.org/en/download/ for options for installing Node.js.
+1. Install Node.js 20. See https://nodejs.org/en/download/ for options for installing Node.js.
 
 2. Enable corepack to use Yarn. See https://yarnpkg.com/getting-started/install.
    ```sh
