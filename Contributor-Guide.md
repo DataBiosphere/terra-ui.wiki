@@ -69,6 +69,11 @@ We would like our contributors to understand the principles behind our code base
       * This TS tips/guide doc is [WIP](https://docs.google.com/document/d/17jMMUyBABc6HFCsbfj6MURWHqpFxWC1f0zielaiw73s).
     * **Prettier/TS-Lint** - Code auto-formatting and gradual alignment with airbnb style guide is ongoing.
     * **JSX/TSX Adoption** - visual code using react-hyperscript-helpers is slowly being migrated to more standard TSX.  This is a desired, but low-priority migration that should be done AFTER Typescript conversion of a file, and 80% or better unit test coverage is achieved.
+    * **lodash/fp migration** - lodash/fp will be replaced with a modern Typescript-first fp library
+      * We will be vetting [Remeda](https://github.com/remeda/remeda) as our top candidate.
+      * We will stop using _.curry and instead align with data-first, data-last, or both forms in Remeda for custom HoF's
+      * We will continue to use flow() for folks that like the pattern, but must have strong type-safety.
+      * doc: [Lodash/FP Future](https://docs.google.com/document/d/1HhV4mX7SlqdcOICzJnM8uS-W0iyJ6AUvppTQ_UztqDE/edit#heading=h.13kfxcnt9k5y)
     * **Cross-Team UI Code Sharing** - Terra UI is serving as the anchor project to implement DSP-wide cross team ui code sharing
       * [Code Sharing Implementation Plan](https://docs.google.com/document/d/1BxIWgIlSrHW93x6sz86WoTxuQPIzEtphV5Sc6ZlyX5E/edit#heading=h.msdfjk8ch1u)
 
