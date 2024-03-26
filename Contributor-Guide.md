@@ -6,7 +6,7 @@
 - [Coding Guidelines](#coding-guidelines)
 - [Coding Practices](#coding-practices)
 - [Accessibility](#accessibility)
-- [Visual Design Notes](#visual-design-notes)
+- [Visual Design Library and Notes](#visual-design-library-and-notes)
 - [Other Resources](#other-resources)
 
 # TL;DR
@@ -235,11 +235,11 @@ Automated testing options (automated testing can catch about half of all accessi
 1. Integration tests can call [verifyAccessibility](https://github.com/DataBiosphere/terra-ui/pull/3432/files#diff-3d37ab22f3f62488a5f2e31af2af8c2a5cfca845fdc4bf5c8195c6d5815de442R271) to check for accessibility errors anywhere on the current page. This will verify color contrast of enabled items, among catching other issues that can be statically detected.
 1. Unit tests that render components can use [toHaveNoViolations](https://github.com/DataBiosphere/terra-ui/pull/3449/files#diff-7d4292861b3947131d3928fff833cd84c19d84eae01bc3c90f467633d9129d0fR64) to look for accessibility issues in the rendered component. Note that color contrast _cannot_ be verified with this type of test, as the component is rendered in a virtual DOM.  
 
-# Visual Design Library Notes
+# Visual Design Library and Notes
 
 We are using [Chromatic](https://www.chromatic.com/storybook) to publish our Storybook [library](https://www.chromatic.com/library?appId=65fc89c9335768720ff8605a). We are still in the early days of writing stories, and certainly encourage contributions in this area! 
 
-Noes: this section is a work in progress. We will add notes on visual design preferences as questions come up from contributors.
+Notes: this section is a work in progress. We will add notes on visual design preferences as questions come up from contributors.
 
 1. Minimum width
    * The application has a minimum width defined in the [style.css](https://github.com/DataBiosphere/terra-ui/blob/dev/src/style.css) file. This width was determined from the real world screen sizes we were seeing from users of the app.
