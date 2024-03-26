@@ -21,6 +21,7 @@ You might start by checking out [this welcome slide show](https://docs.google.co
 - [Yarn](https://yarnpkg.com/) (package manager)
 - [Vite](https://vitejs.dev/) (build tool)
 - [CircleCI](https://circleci.com/) (CI platform)
+- [Storybook](https://storybook.js.org/) and [Chromatic](https://www.chromatic.com/storybook) (Library of visual components)
 
 # Our Coding Philosophy
 We would like our contributors to understand the principles behind our code base. With this information we hope to make it easier for you to contribute and understand why we have made certain decisions in our code. As you read through the document you should see these philosophies emerge in our coding style and practices.
@@ -79,8 +80,8 @@ We would like our contributors to understand the principles behind our code base
 
 # Coding Guidelines
 ## General
-* Use [react-hyperscript-helpers](https://github.com/Jador/react-hyperscript-helpers) rather than JSX or TSX.
-  * Hyperscript helpers allow developers to remain in a Javascript context rather than having to make a mental context switch to an XML templating language while developing.
+* Use TSX instead of [react-hyperscript-helpers](https://github.com/Jador/react-hyperscript-helpers).
+  * We are moving away from react-hyperscript-helpers and encourage new code to be written in TSX.
 * Prefer `const` over `var` or `let`
   * Re-assignable variables introduce additional state and potentially side effects into a function. This can make it difficult to reason about the code and increases the likelihood of bugs.
 * Use `!!` when a non-boolean constant is used in a logical operation
