@@ -1,12 +1,14 @@
 To add a feature flag, add an entry to the list in [src/libs/feature-previews-config.ts](https://github.com/DataBiosphere/terra-ui/blob/dev/src/libs/feature-previews-config.ts).
 
 Each entry should contain an object with the keys:
-- id: A unique ID for the feature
-- title: A short label for the feature
-- description: A longer description for the feature
-- groups (optional): A list containing names of Terra groups for which the feature is available
-- documentationUrl (optional): Link to documentation for the feature
-- feedbackUrl (optional): Link to submit feedback for the feature
+| Key | Required | Description |
+| --- | --- | --- |
+| id | yes | A unique ID for the feature. |
+| title | yes | A short label for the feature. |
+| description | yes | A longer description for the feature. |
+| groups | no | A list containing names of Terra groups for which the feature is available. A user with membership in **any** of these groups will see the feature on the [feature preview page](https://app.terra.bio/#feature-preview). For flexibility in managing access, suggest creating a dedicated group for the feature and adding other groups to it. |
+| documentationUrl | no | Link to documentation for the feature. |
+| feedbackUrl | no | Link to submit feedback for the feature. |
 
 
 To check if a feature preview is enabled, call `isFeaturePreviewEnabled` (imported from src/libs/feature-previews.js) and pass it the ID of the feature.
