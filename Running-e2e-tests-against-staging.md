@@ -1,6 +1,6 @@
 Manually running tests against staging is mostly useful for smoke testing after an update to one or more backend services in that environment. For changes to Terra UI, e2e tests are automatically run against staging on every commit to the `dev` branch.
 
-Login to CircleCI.
+[Login to CircleCI using the GitHub OAuth flow](https://circleci.com/docs/invite-your-team/#invite-team-github-oauth-bitbucket).
 
 Navigate to https://app.circleci.com/pipelines/github/DataBiosphere/terra-ui?branch=dev and click the "Trigger Pipeline" button.
 
