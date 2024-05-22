@@ -22,11 +22,19 @@ Every three months, the service account key used by CircleCI to deploy Terra UI 
 * Observe on the [saturn-ui-prod-deploy CircleCI page](https://app.circleci.com/pipelines/github/DataBiosphere/saturn-ui-prod-deploy) that the job has succeeded.
 * Go to https://app.terra.bio/#workspaces; click on the hamburger menu on the upper left; click on the link to the right of `Built on:` on the buttom; verify that the latest GitHub commit is on the new tab that pops up.
 
-## Disable the old deployment key
+## Disable and delete the old deployment key
 
-* Now you can disable the old key(s). It's not possible to disable a SA key on the GCP console. You will need to use `gcloud` on your local system (e.g. `Terminal` on MacOS). After making sure you're authenticated with your `@firecloud.org` account on your local system, run `gcloud iam service-accounts keys disable <service_account_key_name> --iam-account=circleci@bvdp-saturn-prod.iam.gserviceaccount.com --project bvdp-saturn-prod`. Substitute into that command, the key obtained from `Key` column on the [GCP console page for SA keys](https://console.cloud.google.com/iam-admin/serviceaccounts/details/114370214435665611415/keys?project=bvdp-saturn-prod). More details on disabling service account keys can be found [here](https://cloud.google.com/iam/docs/creating-managing-service-account-keys#disabling). If you get `ERROR: (gcloud.iam.service-accounts.keys) Invalid choice: 'disable'.`, try upgrading your SDK via `gcloud components update`. Verify on the GCP console page that the key's `Status` is now `Disabled` (as opposed to `Active`).
-* To be sure, rerun the prod deploy job and verify that everything still works.
-* Finally, delete the old key using the trash can icon in the UI. This is an important step to make sure that the key being retired can’t accidentally be re-enabled.
+The recommended flow here is:
+
+* Disable the old key
+  * See note below
+* Test that circle CI still works
+* Delete the old key
+  * Use the trash can icon in the GCP console
+
+### Disabling the old key
+
+It's not possible to disable a SA key on the GCP console. You will need to use `gcloud` on your local system (e.g. `Terminal` on MacOS). After making sure you're authenticated with your `@firecloud.org` account on your local system, run `gcloud iam service-accounts keys disable <service_account_key_name> --iam-account=circleci@bvdp-saturn-prod.iam.gserviceaccount.com --project bvdp-saturn-prod`. Substitute into that command, the key obtained from `Key` column on the [GCP console page for SA keys](https://console.cloud.google.com/iam-admin/serviceaccounts/details/114370214435665611415/keys?project=bvdp-saturn-prod). More details on disabling service account keys can be found [here](https://cloud.google.com/iam/docs/creating-managing-service-account-keys#disabling). If you get `ERROR: (gcloud.iam.service-accounts.keys) Invalid choice: 'disable'.`, try upgrading your SDK via `gcloud components update`. Verify on the GCP console page that the key's `Status` is now `Disabled` (as opposed to `Active`).
 
 ## Prepare for the next rotation
 
