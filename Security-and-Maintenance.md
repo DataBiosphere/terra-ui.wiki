@@ -42,7 +42,9 @@ It's not possible to disable a SA key on the GCP console. You will need to use `
 
 ## Update Vault with the new key
 
-* Add the new `.json` key file (that you downloaded at the beginning) to `Vault` (e.g. `vault write secret/dsp/service-accts/bvdp-saturn-prod-sa-2021-12-14.json @/Users/<your username>/Downloads/<new sa file name>.json`).
+Note: This step is not required and may even be an anti-pattern. If a new CI key is required, it is better to follow these steps to generate a new one rather than try to recover one out of some cold-storage.
+
+~Add the new `.json` key file (that you downloaded at the beginning) to `Vault` (e.g. `vault write secret/dsp/service-accts/bvdp-saturn-prod-sa-2021-12-14.json @/Users/<your username>/Downloads/<new sa file name>.json`).~
 
 # Dependabot Security Updates
 Anyone with write access to Terra UI should be able to view [Dependabot alerts](https://github.com/DataBiosphere/terra-ui/security/dependabot). To receive notifications for new Dependabot alerts, you must have [notifications](https://github.com/settings/notifications) for alerts turned on and must be watching the Terra UI repository (either all activity or custom events including security alerts). See [Access to Dependabot alerts](https://docs.github.com/en/code-security/dependabot/dependabot-alerts/about-dependabot-alerts#access-to--dependabot-alerts) for more information.
