@@ -10,7 +10,7 @@
 - [[Feature Flags]]
 - [[Mixpanel]]
 - [[Using Terra UI packages]]
-- [Cobranding and White-Label Sites](https://broadworkbench.atlassian.net/wiki/spaces/WOR/pages/2369388553/Cobranding+and+White+Label+Sites)
+- [[Cobranding and White-Label Sites]]
 
 # Testing
 - Running Tests
