@@ -18,7 +18,7 @@ yarn test-local --onlyFailures
 
 To run a specific test, pass the test name as an argument (for example: `yarn test-local workspace-dashboard`).
 
-The `test-local` script wraps `test` and automatically reads service account keys from Vault. Alternatively, those keys can be provided as environment variables and `yarn test` run directly.
+The `test-local` script wraps `test` and automatically reads service account keys from Google Secret Manager. Alternatively, those keys can be provided as environment variables and `yarn test` run directly.
 
 ```sh
 TERRA_SA_KEY=$(...) \
