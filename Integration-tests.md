@@ -21,8 +21,8 @@ To run a specific test, pass the test name as an argument (for example: `yarn te
 The `test-local` script wraps `test` and automatically reads service account keys from Vault. Alternatively, those keys can be provided as environment variables and `yarn test` run directly.
 
 ```sh
-TERRA_SA_KEY=$(vault read --format=json secret/dsde/firecloud/alpha/common/firecloud-account.json | jq .data) \
-LYLE_SA_KEY=$(vault read --format=json secret/dsde/terra/envs/common/lyle-user-service-account-key | jq .data) \
+TERRA_SA_KEY=$(...) \
+LYLE_SA_KEY=$(...) \
 yarn test
 ```
 
@@ -45,10 +45,8 @@ To run Azure integration tests, in addition to the below configurations, the `te
 The following environment variables are parsed by the tests:
 
 - Service account credentials **(required)**:
-  - `TERRA_SA_KEY`: service account key for creating access tokens for test user. Can be found in vault
-    at `secret/dsde/alpha/common/firecloud-account.pem`
-  - `LYLE_SA_KEY`: service account key to access Lyle. Can be found in vault
-    at `secret/dsde/terra/envs/common/lyle-user-service-account-key`
+  - `TERRA_SA_KEY`: service account key for creating access tokens for test user.
+  - `LYLE_SA_KEY`: service account key to access Lyle.
 
 - `ENVIRONMENT`: Terra UI instance to test. Options: `dev`, `alpha`, `perf`, `staging`
   * _Default `dev`_, which sets:
@@ -73,8 +71,8 @@ The following environment variables are parsed by the tests:
 To open a debug port into the jest tests run the following in the integration-tests folder
 
 ```sh
-TERRA_SA_KEY=$(vault read --format=json secret/dsde/firecloud/alpha/common/firecloud-account.json | jq .data) \
-LYLE_SA_KEY=$(vault read --format=json secret/dsde/terra/envs/common/lyle-user-service-account-key | jq .data) \
+TERRA_SA_KEY=$(...) \
+LYLE_SA_KEY=$(...) \
 node --inspect-brk node_modules/.bin/jest [test name] --runInBand
 ```
 
@@ -82,8 +80,8 @@ To disable headless mode while debugging
 
 ```sh
 HEADLESS=false \
-TERRA_SA_KEY=$(vault read --format=json secret/dsde/firecloud/alpha/common/firecloud-account.json | jq .data) \
-LYLE_SA_KEY=$(vault read --format=json secret/dsde/terra/envs/common/lyle-user-service-account-key | jq .data) \
+TERRA_SA_KEY=$(...) \
+LYLE_SA_KEY=$(...) \
 node --inspect-brk node_modules/.bin/jest [test name] --runInBand
 ```
 
