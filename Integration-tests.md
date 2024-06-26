@@ -45,14 +45,10 @@ To run Azure integration tests, in addition to the below configurations, the `te
 The following environment variables are parsed by the tests:
 
 - Service account credentials **(required)**:
-  - Both of:
-    - `TERRA_SA_KEY`: service account key for creating access tokens for test user. Can be found in vault
-      at `secret/dsde/alpha/common/firecloud-account.pem`
-    - `LYLE_SA_KEY`: service account key to access Lyle. Can be found in vault
-      at `secret/dsde/terra/envs/common/lyle-user-service-account-key`
-  - Or both of:
-    - `GCP_PROJECT`: GCP project containing the above secrets in Secret Manager, i.e. `terra-bueller`
-    - `GOOGLE_APPLICATION_CREDENTIALS`: key file for Google App Engine default service account for `GCP_PROJECT`
+  - `TERRA_SA_KEY`: service account key for creating access tokens for test user. Can be found in vault
+    at `secret/dsde/alpha/common/firecloud-account.pem`
+  - `LYLE_SA_KEY`: service account key to access Lyle. Can be found in vault
+    at `secret/dsde/terra/envs/common/lyle-user-service-account-key`
 
 - `ENVIRONMENT`: Terra UI instance to test. Options: `dev`, `alpha`, `perf`, `staging`
   * _Default `dev`_, which sets:
