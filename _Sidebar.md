@@ -9,8 +9,8 @@
 - [[How to Find a PR Site]]
 - [[Feature Flags]]
 - [[Mixpanel]]
-- [[Using Terra UI packages in other projects]]
 - [[Cobranding and White-Label Sites]]
+- [[Using Terra UI packages in other projects]]
 
 # Testing
 - Running Tests
