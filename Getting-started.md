@@ -9,6 +9,7 @@ git config blame.ignoreRevsFile /path/to/terra-ui/.git-blame-ignore-revs
 ## Running Terra UI
 
 1. Install Node.js 20. See https://nodejs.org/en/download/ for options for installing Node.js.
+   - Until we upgrade Yarn, 20.11 is the highest working Node version due to an [incompatibility](https://github.com/yarnpkg/berry/issues/6247).
 
 2. Enable corepack to use Yarn. See https://yarnpkg.com/getting-started/install.
    ```sh
