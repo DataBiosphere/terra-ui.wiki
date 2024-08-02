@@ -35,7 +35,7 @@
 * Specific technologies:
   * JSON file, JSON formatted data
   * .ipynb file 
-* Use the string `OK` instead of `Ok` or `ok`.
+* Button labels are no longer all-caps (so "Ok" instead of "OK").
 
 ### Commas
 * Oxford comma 
