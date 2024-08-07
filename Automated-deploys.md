@@ -1,7 +1,7 @@
 Terra's deploys are handled by CircleCI.
 
 ## Pre-production
-Every commit merged to the `dev` branched is deployed to the dev, alpha, and staging environments.
+Every commit merged to the `dev` branched is deployed to the dev, and staging environments.
 
 Opening or updating a PR deploys the PR branch to a preview environment.
 
