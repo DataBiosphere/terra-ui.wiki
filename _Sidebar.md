@@ -33,6 +33,7 @@
 - [[Automated Deploys]]
 - [[Manual Deploys to Production]]
 - [[Forcing Updates]]
+- [[Hotfix Manual Rollback Process]]
 
 # Security and Maintenance
 - [[Updating Dependencies]]
