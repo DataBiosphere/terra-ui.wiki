@@ -20,7 +20,7 @@ Every three months, the service account key used by CircleCI to deploy Terra UI 
   * `Value` is supposed to be the text content of the `.json` file you had downloaded.
 * Manually redeploy to `prod` to verify the new SA key works by following the instructions[here](https://github.com/DataBiosphere/terra-ui/wiki/Deploying#manual-deploys-prod).
 * Observe on the [saturn-ui-prod-deploy CircleCI page](https://app.circleci.com/pipelines/github/DataBiosphere/saturn-ui-prod-deploy) that the job has succeeded.
-* Go to https://app.terra.bio/#workspaces; click on the hamburger menu on the upper left; click on the link to the right of `Built on:` on the buttom; verify that the latest GitHub commit is on the new tab that pops up.
+* Go to https://app.terra.bio/#workspaces; click on the hamburger menu on the upper left; click on the link to the right of `Built on:` on the bottom; verify that the latest GitHub commit is on the new tab that pops up.
 
 ## Disable and delete the old deployment key
 
