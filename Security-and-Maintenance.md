@@ -3,7 +3,7 @@ Please refer to [Terra UI Maintenance](https://docs.google.com/document/d/1Wc4Mz
 # Service Account Key Rotation
 Every three months, the service account key **used by CircleCI to deploy Terra UI to `prod`** needs to be rotated for security purposes, by the maintaining team. Follow the steps below to create a new key and deploy it.
 
-NOTE: This is different from the TERRA_SA_KEY used in the integration tests, if this needs to be rotated, follow the same steps as below to create a new key, but for the [firecloud-dev SA](https://console.cloud.google.com/iam-admin/serviceaccounts/details/101291953224627454160/keys?invt=AbsRvQ&project=broad-dsde-dev). Full list of CircleCi vars can be found [here](https://docs.google.com/document/d/1SjkH2MJbPtwU2VodLD7AyDMXOPN3dEcryCZ1os9vSvY/edit?tab=t.0)
+NOTE: This is different from the TERRA_SA_KEY used in the integration tests, if this needs to be rotated, follow the same steps as below to create a new key, but for the [firecloud-dev SA](https://console.cloud.google.com/iam-admin/serviceaccounts/details/101291953224627454160/keys?invt=AbsRvQ&project=broad-dsde-dev) and [the general Terra-UI env variables](https://app.circleci.com/settings/project/github/DataBiosphere/terra-ui/environment-variables?return-to=https%3A%2F%2Fapp.circleci.com%2Fprojects%2Fgithub%2FDataBiosphere%2Fterra-ui). Full list of CircleCi vars can be found [here](https://docs.google.com/document/d/1SjkH2MJbPtwU2VodLD7AyDMXOPN3dEcryCZ1os9vSvY/edit?tab=t.0)
 
 ## Create new key in Google Cloud Console
 
