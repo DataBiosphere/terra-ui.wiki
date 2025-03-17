@@ -1,11 +1,9 @@
 Please refer to [Terra UI Maintenance](https://docs.google.com/document/d/1Wc4Mz6JV6OyoiTWnCfkFG_wrsUTyMEUx9cIi7oKt0QI) regarding the maintenance rotation and the related responsibilities.
 
 # Service Account Key Rotation
-Every three months, the service account key **used by CircleCI to deploy Terra UI to `prod`** needs to be rotated for security purposes, by the maintaining team. 
+Every three months, the service account key **used by CircleCI to deploy Terra UI to `prod`** needs to be rotated for security purposes, by the maintaining team. Follow the steps below to create a new key and deploy it.
 
-NOTE: This is different from the TERRA_SA_KEY used in the integration tests
-
-The steps below describe the process:
+NOTE: This is different from the TERRA_SA_KEY used in the integration tests, if this needs to be rotated, follow the same steps as below to create a new key, but for the [firecloud-dev SA](https://console.cloud.google.com/iam-admin/serviceaccounts/details/101291953224627454160/keys?invt=AbsRvQ&project=broad-dsde-dev). Full list of CircleCi vars can be found [here](https://docs.google.com/document/d/1SjkH2MJbPtwU2VodLD7AyDMXOPN3dEcryCZ1os9vSvY/edit?tab=t.0)
 
 ## Create new key in Google Cloud Console
 
