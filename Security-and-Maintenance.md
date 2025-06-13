@@ -15,7 +15,7 @@ NOTE: This is different from the TERRA_SA_KEY used in the integration tests, if 
 
 ## Update Circle CI's GCP_SA_KEY environment Variable
 
-* Create a new browser tab, and go to CircleCI's [Environment Variables page](https://app.circleci.com/settings/project/github/DataBiosphere/saturn-ui-prod-deploy/environment-variables?return-to=https%3A%2F%2Fapp.circleci.com%2Fprojects%2Fgithub%2FDataBiosphere%2Fsaturn-ui-prod-deploy). If you can't view this page, ask on `#terra-ui` Slack channel to be added to GitHub team [SaturnDeployers](https://github.com/orgs/DataBiosphere/teams/saturndeployers).
+* Create a new browser tab, and go to CircleCI page for [saturn-ui-prod-deploy](https://app.circleci.com/projects/github/DataBiosphere/saturn-ui-prod-deploy) project. In here you can find Environment Variables under Settings. If you can't view this page, ask on `#terra-ui` Slack channel to be added to GitHub team [SaturnDeployers](https://github.com/orgs/DataBiosphere/teams/saturndeployers).
 * Delete the environment variable named `GCP_SA_KEY` by clicking on `X` to the right of it.
 * Click on the button `Add Environment Variable` and fill out `Name` and `Value` on the dialog that pops up. 
   * `Name` should be `GCP_SA_KEY`
